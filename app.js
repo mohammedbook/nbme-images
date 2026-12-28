@@ -48,7 +48,9 @@
   const eraTabs = $("eraTabs");
   const newEraCountEl = $("newEraCount");
   const classicEraCountEl = $("classicEraCount");
+  const systemEraCountEl = $("systemEraCount");
   const blockTabs = $("blockTabs");
+  const systemModeBar = $("systemModeBar");
   const drawerFormTitle = $("drawerFormTitle");
   const itemGrid = $("itemGrid");
   const revealModeToggle = $("revealModeToggle");
@@ -72,6 +74,7 @@
   const toastEl = $("toast");
 
   let blocks = [];
+  let systems = [];
   let cards = [];
   let shuffledCards = [];
   let newCount = 155;
@@ -81,9 +84,11 @@
   let labsData = [];
   let activeLabTab = "serum";
 
-  let drawerEra = "new";      // "new" | "classic"
+  let drawerEra = "new";         // "new" | "classic" | "system"
   let drawerBlock = 1;
-  let drawerFilter = "all";   // "all" | "repeats" | "starred" | "missed"
+  let drawerSystem = "renal";
+  let drawerSystemMode = "split"; // "split" | "mixed" | "repeats"
+  let drawerFilter = "all";       // "all" | "repeats" | "starred" | "missed" | "system"
   let currentRevealedId = null;
 
   let pendingSelection = null;   // { zone, start, end }
@@ -104,6 +109,8 @@
     shuffle: false,
     shuffleSeed: 0,
     activeFilter: "all",
+    activeSystem: "renal",
+    systemMode: "split", // "split" | "mixed" | "repeats"
     reviewed: {},   // { [cid]: true }
     starred: {},    // { [cid]: true }
     missed: {},     // { [cid]: true }
@@ -111,7 +118,12 @@
   };
 
   const VALID_COLORS = new Set(["y", "g", "b", "p"]);
-  const VALID_FILTERS = new Set(["all", "repeats", "starred", "missed"]);
+  const VALID_FILTERS = new Set(["all", "repeats", "starred", "missed", "system"]);
+  const VALID_SYSTEM_MODES = new Set(["split", "mixed", "repeats"]);
+  const VALID_SYSTEM_IDS = new Set([
+    "neuro", "renal", "micro", "gi", "derm", "pulm",
+    "cardio", "heme", "msk", "repro", "endo", "genpath",
+  ]);
   const CID_RE = /^i([1-9]|[1-9][0-9]|[12][0-9]{2}|3[0-4][0-9]|35[01])$/;
   const IMG_PATH_RE = /^assets\/img\/[a-zA-Z0-9_.-]+\.(?:webp|png|jpe?g)$/;
   const MAX_BACKUP_BYTES = 512 * 1024;
@@ -176,6 +188,8 @@
       shuffle: false,
       shuffleSeed: 0,
       activeFilter: "all",
+      activeSystem: "renal",
+      systemMode: "split",
       reviewed: {},
       starred: {},
       missed: {},
@@ -193,6 +207,12 @@
     if (Number.isInteger(seed) && seed >= 1 && seed <= 0x7fffffff) clean.shuffleSeed = seed;
     if (typeof raw.activeFilter === "string" && VALID_FILTERS.has(raw.activeFilter)) {
       clean.activeFilter = raw.activeFilter;
+    }
+    if (typeof raw.activeSystem === "string" && VALID_SYSTEM_IDS.has(raw.activeSystem)) {
+      clean.activeSystem = raw.activeSystem;
+    }
+    if (typeof raw.systemMode === "string" && VALID_SYSTEM_MODES.has(raw.systemMode)) {
+      clean.systemMode = raw.systemMode;
     }
 
     clean.reviewed = sanitizeFlagMap(raw.reviewed);
@@ -239,6 +259,10 @@
     return blocks.find((b) => b.id === blockId) || blocks[0];
   }
 
+  function getSystem(sysId) {
+    return systems.find((s) => s.id === sysId) || systems[0];
+  }
+
   function getCurrentCard() {
     return cards.find((c) => c.qnum === state.qnum) || cards[0];
   }
@@ -271,8 +295,24 @@
       });
   }
 
+  function getSystemCards(baseList, sysId, mode) {
+    const sysCards = baseList.filter((c) => c.system === sysId);
+    if (mode === "repeats") {
+      return state.shuffle ? sysCards.filter(isRepeatCard) : getSortedRepeats(sysCards);
+    }
+    if (mode === "split" && !state.shuffle) {
+      const reps = getSortedRepeats(sysCards);
+      const others = sysCards.filter((c) => !isRepeatCard(c));
+      return reps.concat(others);
+    }
+    return sysCards;
+  }
+
   function getActiveQueue() {
     const base = getOrderedBase();
+    if (state.activeFilter === "system") {
+      return getSystemCards(base, state.activeSystem, state.systemMode);
+    }
     if (state.activeFilter === "repeats") {
       return state.shuffle ? base.filter(isRepeatCard) : getSortedRepeats(base);
     }
@@ -672,6 +712,9 @@
   function formatCardMeta(card, blk, nav, blindShuffle) {
     if (blindShuffle) {
       const idxText = nav.pos >= 0 ? `${nav.pos + 1} of ${nav.queue.length}` : `of ${nav.queue.length}`;
+      if (state.activeFilter === "system") {
+        return `SHUFFLED · SYSTEM · Card ${idxText} · Hidden until reveal`;
+      }
       if (state.activeFilter === "repeats") {
         return `SHUFFLED · \u21bb REPEATS · Card ${idxText}`;
       }
@@ -682,6 +725,17 @@
         return `SHUFFLED · MISSED · Card ${idxText}`;
       }
       return `SHUFFLED DECK · Card ${idxText} · Form hidden until reveal`;
+    }
+    if (state.activeFilter === "system") {
+      const sys = getSystem(state.activeSystem);
+      const modeLbl =
+        state.systemMode === "repeats"
+          ? "REPEATS ONLY"
+          : state.systemMode === "split"
+          ? "REPEATS FIRST"
+          : "MIXED";
+      const formShort = blk ? blk.short : `NBME ${card.nbme}`;
+      return `${(sys ? sys.short : "SYSTEM").toUpperCase()} · ${modeLbl} · ${formShort} #${card.blockQnum}`;
     }
     if (state.activeFilter === "repeats") {
       const eraText = card.era === "new" ? "NEW" : "CLASSIC";
@@ -720,6 +774,13 @@
         blockLabel.textContent = blk ? blk.short : `NBME ${card.nbme}`;
         counterText.textContent = `${card.blockQnum} of ${blk ? blk.count : cards.length}`;
       }
+    } else if (state.activeFilter === "system") {
+      const sys = getSystem(state.activeSystem);
+      const sysLabel = blindShuffle
+        ? "Shuffled"
+        : `${sys ? sys.short : "System"}${state.systemMode === "repeats" ? " \u21bb" : ""}`;
+      blockLabel.textContent = sysLabel;
+      counterText.textContent = nav.pos >= 0 ? `${nav.pos + 1}/${nav.queue.length}` : `0/${nav.queue.length}`;
     } else {
       const prefix =
         state.activeFilter === "repeats"
@@ -913,14 +974,23 @@
     renderCard(true);
   }
 
-  // ---------- Drawer (Item Review & Era / NBME Form Picker) ----------
+  // ---------- Drawer (Item Review & Era / System Picker) ----------
   function openDrawer() {
     const cur = getCurrentCard();
-    if (cur) {
-      drawerEra = cur.era || "new";
-      drawerBlock = cur.block || 1;
+    if (state.activeFilter === "system") {
+      drawerEra = "system";
+      drawerSystem = state.activeSystem || (cur && cur.system) || "renal";
+      drawerSystemMode = state.systemMode || "split";
+      drawerFilter = "all";
+    } else {
+      if (cur) {
+        drawerEra = cur.era || "new";
+        drawerBlock = cur.block || 1;
+        drawerSystem = cur.system || state.activeSystem || "renal";
+      }
+      drawerSystemMode = state.systemMode || "split";
+      drawerFilter = state.activeFilter || "all";
     }
-    drawerFilter = state.activeFilter || "all";
     revealModeToggle.checked = state.revealMode;
     shuffleModeToggle.checked = state.shuffle;
     reshuffleBtn.classList.toggle("hidden", !state.shuffle);
@@ -934,6 +1004,35 @@
     drawer.classList.add("hidden");
   }
 
+  function renderGridCell(c, showFormLabel, hideRepPip) {
+    const cell = document.createElement("button");
+    cell.type = "button";
+    cell.className = "grid-item";
+    if (state.missed[c.id]) {
+      cell.classList.add("is-wrong-ans");
+    } else if (state.reviewed[c.id]) {
+      cell.classList.add("is-done");
+    }
+    if (c.qnum === state.qnum) cell.classList.add("is-current");
+
+    const chl = state.highlights[c.id];
+    const hasHl = chl && ((chl.headline && chl.headline.length) || (chl.notes && chl.notes.length));
+    const isStarred = Boolean(state.starred[c.id]);
+    const isRep = isRepeatCard(c);
+    const label = showFormLabel ? `N${c.nbme} #${c.blockQnum}` : String(c.blockQnum);
+    const repPip =
+      isRep && !hideRepPip
+        ? `<span class="rep-pip" aria-label="Repeated ${c.repeatCount} times">\u21bb</span>` +
+          (c.repeatCount >= 3 ? `<span class="rep-cnt-pip">${c.repeatCount}\u00d7</span>` : "")
+        : "";
+    cell.innerHTML =
+      `${isStarred ? '<span class="star-pip" aria-hidden="true">&#9733;</span>' : ""}` +
+      `${escapeHtml(label)}` +
+      `${hasHl ? '<span class="hl-pip" aria-hidden="true"></span>' : ""}` +
+      repPip;
+    return cell;
+  }
+
   function renderDrawer() {
     const totalDone = Object.values(state.reviewed).filter(Boolean).length;
     const totalStarred = Object.values(state.starred).filter(Boolean).length;
@@ -945,57 +1044,174 @@
     missedCountEl.textContent = String(totalMissed);
     newEraCountEl.textContent = `(${newCount})`;
     classicEraCountEl.textContent = `(${classicCount})`;
+    if (systemEraCountEl) systemEraCountEl.textContent = `(${systems.length})`;
 
     drawerFilters.querySelectorAll(".filter-pill").forEach((pill) => {
       pill.classList.toggle("active", pill.dataset.filter === drawerFilter);
     });
 
-    const showFiltered = drawerFilter !== "all";
-    eraTabs.classList.toggle("hidden", showFiltered);
-    blockTabs.classList.toggle("hidden", showFiltered);
-    drawerFormTitle.classList.toggle("hidden", showFiltered);
-    itemGrid.classList.toggle("is-filtered", showFiltered);
+    const showTopFiltered = drawerFilter !== "all";
+    const showSystemView = !showTopFiltered && drawerEra === "system";
+    eraTabs.classList.toggle("hidden", showTopFiltered);
+    blockTabs.classList.toggle("hidden", showTopFiltered);
+    systemModeBar?.classList.toggle("hidden", !showSystemView);
+    drawerFormTitle.classList.toggle("hidden", showTopFiltered);
+    itemGrid.classList.toggle("is-filtered", showTopFiltered || showSystemView);
 
-    if (!showFiltered) {
+    if (!showTopFiltered) {
       eraTabs.querySelectorAll(".era-tab").forEach((tab) => {
         tab.classList.toggle("active", tab.dataset.era === drawerEra);
       });
 
-      const eraBlocks = blocks.filter((b) => b.era === drawerEra);
-      if (!eraBlocks.some((b) => b.id === drawerBlock) && eraBlocks.length) {
-        drawerBlock = eraBlocks[0].id;
-      }
+      if (showSystemView) {
+        if (!systems.some((s) => s.id === drawerSystem) && systems.length) {
+          drawerSystem = systems[0].id;
+        }
+        blockTabs.innerHTML = "";
+        for (const sys of systems) {
+          const sCards = cards.filter((c) => c.system === sys.id);
+          const sDone = sCards.filter((c) => state.reviewed[c.id]).length;
+          const isComplete = sCards.length > 0 && sDone === sCards.length;
+          const tab = document.createElement("button");
+          tab.type = "button";
+          tab.className = `block-tab${sys.id === drawerSystem ? " active" : ""}${isComplete ? " is-complete" : ""}`;
+          const repMeta = sys.repeatCount > 0 ? ` · <span class="bt-rep">\u21bb${sys.repeatCount}</span>` : "";
+          tab.innerHTML = `<span class="bt-name">${escapeHtml(sys.short)}</span><span class="bt-meta">${sDone}/${sCards.length}${repMeta}</span>`;
+          tab.addEventListener("click", () => {
+            drawerSystem = sys.id;
+            renderDrawer();
+          });
+          blockTabs.appendChild(tab);
+        }
 
-      blockTabs.innerHTML = "";
-      for (const blk of eraBlocks) {
-        const bCards = cards.filter((c) => c.block === blk.id);
-        const bDone = bCards.filter((c) => state.reviewed[c.id]).length;
-        const isComplete = bCards.length > 0 && bDone === bCards.length;
-        const tab = document.createElement("button");
-        tab.type = "button";
-        tab.className = `block-tab${blk.id === drawerBlock ? " active" : ""}${isComplete ? " is-complete" : ""}`;
-        tab.innerHTML = `<span class="bt-name">${escapeHtml(blk.short)}</span><span class="bt-meta">${bDone}/${bCards.length}</span>`;
-        tab.addEventListener("click", () => {
-          drawerBlock = blk.id;
-          renderDrawer();
+        systemModeBar?.querySelectorAll(".sys-mode-btn").forEach((btn) => {
+          btn.classList.toggle("active", btn.dataset.sysMode === drawerSystemMode);
         });
-        blockTabs.appendChild(tab);
-      }
 
-      const activeBlk = getBlock(drawerBlock);
-      if (activeBlk) {
-        const activeDone = cards.filter((c) => c.block === activeBlk.id && state.reviewed[c.id]).length;
-        drawerFormTitle.textContent = `${activeBlk.name} · ${activeDone}/${activeBlk.count} done`;
+        const activeSys = getSystem(drawerSystem);
+        if (activeSys) {
+          const sCards = cards.filter((c) => c.system === activeSys.id);
+          const sDone = sCards.filter((c) => state.reviewed[c.id]).length;
+          drawerFormTitle.textContent = `${activeSys.name} · ${sDone}/${sCards.length} done · \u21bb ${activeSys.repeatCount}`;
+        } else {
+          drawerFormTitle.textContent = "";
+        }
       } else {
-        drawerFormTitle.textContent = "";
+        const eraBlocks = blocks.filter((b) => b.era === drawerEra);
+        if (!eraBlocks.some((b) => b.id === drawerBlock) && eraBlocks.length) {
+          drawerBlock = eraBlocks[0].id;
+        }
+
+        blockTabs.innerHTML = "";
+        for (const blk of eraBlocks) {
+          const bCards = cards.filter((c) => c.block === blk.id);
+          const bDone = bCards.filter((c) => state.reviewed[c.id]).length;
+          const isComplete = bCards.length > 0 && bDone === bCards.length;
+          const tab = document.createElement("button");
+          tab.type = "button";
+          tab.className = `block-tab${blk.id === drawerBlock ? " active" : ""}${isComplete ? " is-complete" : ""}`;
+          tab.innerHTML = `<span class="bt-name">${escapeHtml(blk.short)}</span><span class="bt-meta">${bDone}/${bCards.length}</span>`;
+          tab.addEventListener("click", () => {
+            drawerBlock = blk.id;
+            renderDrawer();
+          });
+          blockTabs.appendChild(tab);
+        }
+
+        const activeBlk = getBlock(drawerBlock);
+        if (activeBlk) {
+          const activeDone = cards.filter((c) => c.block === activeBlk.id && state.reviewed[c.id]).length;
+          drawerFormTitle.textContent = `${activeBlk.name} · ${activeDone}/${activeBlk.count} done`;
+        } else {
+          drawerFormTitle.textContent = "";
+        }
       }
     }
 
     itemGrid.innerHTML = "";
+
+    // By System view (Split / Mixed / Repeats Only)
+    if (showSystemView) {
+      const sysAll = cards.filter((c) => c.system === drawerSystem);
+      const sysReps = getSortedRepeats(sysAll);
+      const sysOthers = sysAll.filter((c) => !isRepeatCard(c));
+
+      if (drawerSystemMode === "repeats") {
+        if (!sysReps.length) {
+          itemGrid.innerHTML = `<div class="grid-empty">No repeated images in this system. Switch to Split or Mixed to review all ${sysAll.length}.</div>`;
+          return;
+        }
+        for (const c of sysReps) {
+          const cell = renderGridCell(c, true, false);
+          cell.addEventListener("click", () => {
+            state.activeFilter = "system";
+            state.activeSystem = drawerSystem;
+            state.systemMode = "repeats";
+            navigateTo(c.qnum, false);
+            closeDrawer();
+          });
+          itemGrid.appendChild(cell);
+        }
+        return;
+      }
+
+      if (drawerSystemMode === "split") {
+        if (sysReps.length) {
+          const repHead = document.createElement("div");
+          repHead.className = "grid-group-head";
+          repHead.innerHTML = `<span class="ggh-name">\u21bb Repeated</span><span class="ggh-cnt">${sysReps.length}</span>`;
+          itemGrid.appendChild(repHead);
+          for (const c of sysReps) {
+            const cell = renderGridCell(c, true, false);
+            cell.addEventListener("click", () => {
+              state.activeFilter = "system";
+              state.activeSystem = drawerSystem;
+              state.systemMode = "split";
+              navigateTo(c.qnum, false);
+              closeDrawer();
+            });
+            itemGrid.appendChild(cell);
+          }
+        }
+        if (sysOthers.length) {
+          const othHead = document.createElement("div");
+          othHead.className = "grid-group-head is-other";
+          othHead.innerHTML = `<span class="ggh-name">Other Images</span><span class="ggh-cnt">${sysOthers.length}</span>`;
+          itemGrid.appendChild(othHead);
+          for (const c of sysOthers) {
+            const cell = renderGridCell(c, true, false);
+            cell.addEventListener("click", () => {
+              state.activeFilter = "system";
+              state.activeSystem = drawerSystem;
+              state.systemMode = "split";
+              navigateTo(c.qnum, false);
+              closeDrawer();
+            });
+            itemGrid.appendChild(cell);
+          }
+        }
+        return;
+      }
+
+      // Mixed mode (all cards together in deck order, repeats still show amber ↻ dot)
+      for (const c of sysAll) {
+        const cell = renderGridCell(c, true, false);
+        cell.addEventListener("click", () => {
+          state.activeFilter = "system";
+          state.activeSystem = drawerSystem;
+          state.systemMode = "mixed";
+          navigateTo(c.qnum, false);
+          closeDrawer();
+        });
+        itemGrid.appendChild(cell);
+      }
+      return;
+    }
+
     const list =
       drawerFilter === "repeats"
         ? getSortedRepeats(cards)
-        : showFiltered
+        : showTopFiltered
         ? cards.filter((c) => (drawerFilter === "starred" ? state.starred[c.id] : state.missed[c.id]))
         : cards.filter((c) => c.block === drawerBlock);
 
@@ -1023,32 +1239,7 @@
         itemGrid.appendChild(gHead);
       }
 
-      const cell = document.createElement("button");
-      cell.type = "button";
-      cell.className = "grid-item";
-      const isCurrent = c.qnum === state.qnum;
-      if (state.missed[c.id]) {
-        cell.classList.add("is-wrong-ans");
-      } else if (state.reviewed[c.id]) {
-        cell.classList.add("is-done");
-      }
-      if (isCurrent) cell.classList.add("is-current");
-
-      const chl = state.highlights[c.id];
-      const hasHl = chl && ((chl.headline && chl.headline.length) || (chl.notes && chl.notes.length));
-      const isStarred = Boolean(state.starred[c.id]);
-      const isRep = isRepeatCard(c);
-      const label = showFiltered ? `N${c.nbme} #${c.blockQnum}` : String(c.blockQnum);
-      const repPip =
-        isRep && drawerFilter !== "repeats"
-          ? `<span class="rep-pip" aria-label="Repeated ${c.repeatCount} times">\u21bb</span>` +
-            (c.repeatCount >= 3 ? `<span class="rep-cnt-pip">${c.repeatCount}\u00d7</span>` : "")
-          : "";
-      cell.innerHTML =
-        `${isStarred ? '<span class="star-pip" aria-hidden="true">&#9733;</span>' : ""}` +
-        `${escapeHtml(label)}` +
-        `${hasHl ? '<span class="hl-pip" aria-hidden="true"></span>' : ""}` +
-        repPip;
+      const cell = renderGridCell(c, showTopFiltered, drawerFilter === "repeats");
       cell.addEventListener("click", () => {
         state.activeFilter = drawerFilter;
         navigateTo(c.qnum, false);
@@ -1231,15 +1422,38 @@
 
   eraTabs?.querySelectorAll(".era-tab").forEach((tab) => {
     tab.addEventListener("click", () => {
-      const era = tab.dataset.era === "classic" ? "classic" : "new";
+      const era = tab.dataset.era;
+      if (era !== "new" && era !== "classic" && era !== "system") return;
       if (drawerEra === era) return;
       drawerEra = era;
       const cur = getCurrentCard();
-      if (cur && cur.era === era) {
+      if (era === "system") {
+        drawerSystem = state.activeSystem || (cur && cur.system) || "renal";
+      } else if (cur && cur.era === era) {
         drawerBlock = cur.block;
       } else {
         const firstBlk = blocks.find((b) => b.era === era);
         if (firstBlk) drawerBlock = firstBlk.id;
+      }
+      renderDrawer();
+    });
+  });
+
+  systemModeBar?.querySelectorAll(".sys-mode-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const mode = btn.dataset.sysMode;
+      if (!VALID_SYSTEM_MODES.has(mode)) return;
+      drawerSystemMode = mode;
+      if (state.activeFilter === "system" && state.activeSystem === drawerSystem) {
+        state.systemMode = mode;
+        const queue = getActiveQueue();
+        const cur = getCurrentCard();
+        if (queue.length && (!cur || !queue.some((c) => c.id === cur.id))) {
+          state.qnum = queue[0].qnum;
+          currentRevealedId = null;
+        }
+        saveState();
+        renderCard(false);
       }
       renderDrawer();
     });
@@ -1447,6 +1661,7 @@
       if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
       const payload = await resp.json();
       blocks = payload.blocks || [];
+      systems = payload.systems || [];
       cards = payload.cards || [];
       newCount = Number.isInteger(payload.newCount)
         ? payload.newCount

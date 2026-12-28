@@ -278,7 +278,8 @@
       "height": 344,
       "headline": "Given Brain biopsy; RCC – metastasis to brain – Paraneoplastic – polycythemia & hypercalcemia",
       "notes": [],
-      "rawText": "Given Brain biopsy; RCC – metastasis to brain –\nParaneoplastic – polycythemia & hypercalcemia"
+      "rawText": "Given Brain biopsy; RCC – metastasis to brain –\nParaneoplastic – polycythemia & hypercalcemia",
+      "system": "renal"
     },
     {
       "id": "i2",
@@ -293,7 +294,8 @@
       "height": 382,
       "headline": "Old Age – Osteoporosis – Imbalance between Osteoblast & Osteoclasts – Increase in IL-1 (Osteoclast Activating Factor)",
       "notes": [],
-      "rawText": "Old Age – Osteoporosis – Imbalance between Osteoblast &\nOsteoclasts – Increase in IL-1 (Osteoclast Activating Factor)"
+      "rawText": "Old Age – Osteoporosis – Imbalance between Osteoblast &\nOsteoclasts – Increase in IL-1 (Osteoclast Activating Factor)",
+      "system": "msk"
     },
     {
       "id": "i3",
@@ -312,7 +314,8 @@
         "- C and D: Medial longitudinal fasciculus",
         "- E and F: Pyramidal tract decussation"
       ],
-      "rawText": "Acoustic Neuroma compressing on which part of brainstem –\nA – Inferior cerebellar peduncle\nC and D: Medial longitudinal fasciculus\nE and F: Pyramidal tract decussation"
+      "rawText": "Acoustic Neuroma compressing on which part of brainstem –\nA – Inferior cerebellar peduncle\nC and D: Medial longitudinal fasciculus\nE and F: Pyramidal tract decussation",
+      "system": "neuro"
     },
     {
       "id": "i4",
@@ -338,7 +341,8 @@
           "blockQnum": 5,
           "era": "classic"
         }
-      ]
+      ],
+      "system": "micro"
     },
     {
       "id": "i5",
@@ -353,7 +357,8 @@
       "height": 198,
       "headline": "Medial Border of Direct Inguinal Hernia is formed by – Rectus Abdominis muscle",
       "notes": [],
-      "rawText": "Medial Border of Direct Inguinal Hernia is formed by – Rectus\nAbdominis muscle"
+      "rawText": "Medial Border of Direct Inguinal Hernia is formed by – Rectus\nAbdominis muscle",
+      "system": "gi"
     },
     {
       "id": "i6",
@@ -379,7 +384,8 @@
           "blockQnum": 4,
           "era": "classic"
         }
-      ]
+      ],
+      "system": "micro"
     },
     {
       "id": "i7",
@@ -394,7 +400,8 @@
       "height": 521,
       "headline": "Where will allopurinol act? - Ans: G",
       "notes": [],
-      "rawText": "Where will allopurinol act ? - Ans: G"
+      "rawText": "Where will allopurinol act ? - Ans: G",
+      "system": "endo"
     },
     {
       "id": "i8",
@@ -409,7 +416,8 @@
       "height": 503,
       "headline": "Young boy - microcytic anemia - TARGET CELLS - Molecular cause of defect - Beta thalassemia major - beta globin mutation",
       "notes": [],
-      "rawText": "Young boy - microcytic anemia - TARGET CELLS - Molecular\ncause of defect - Beta thalassemia major -beta globin\nmutation"
+      "rawText": "Young boy - microcytic anemia - TARGET CELLS - Molecular\ncause of defect - Beta thalassemia major -beta globin\nmutation",
+      "system": "heme"
     },
     {
       "id": "i9",
@@ -435,7 +443,8 @@
           "blockQnum": 4,
           "era": "classic"
         }
-      ]
+      ],
+      "system": "cardio"
     },
     {
       "id": "i10",
@@ -450,7 +459,8 @@
       "height": 529,
       "headline": "Patient with Chronic Hep B - Mixed cryoglobulinemia (triad of Arthralgias, Palpable purpura & peripheral neuropathy) - Increased amt of cryoglobulin C",
       "notes": [],
-      "rawText": "Patient with Chronic Hep B - Mixed cryoglobulinemia (triad of\nArthralgias, Palpable purpura & peripheral neuropathy) -\nIncreased amt of cryoglobulin C"
+      "rawText": "Patient with Chronic Hep B - Mixed cryoglobulinemia (triad of\nArthralgias, Palpable purpura & peripheral neuropathy) -\nIncreased amt of cryoglobulin C",
+      "system": "cardio"
     },
     {
       "id": "i11",
@@ -465,7 +475,8 @@
       "height": 453,
       "headline": "History of Staph infection - Taking TMP-SMX - adverse drug reaction - not itchy - morbilliform rash",
       "notes": [],
-      "rawText": "History of Staph infection - Taking TMP-SMX - adverse drug\nreaction - not itchy- morbilliform rash"
+      "rawText": "History of Staph infection - Taking TMP-SMX - adverse drug\nreaction - not itchy- morbilliform rash",
+      "system": "derm"
     },
     {
       "id": "i12",
@@ -491,7 +502,8 @@
           "blockQnum": 11,
           "era": "new"
         }
-      ]
+      ],
+      "system": "gi"
     },
     {
       "id": "i13",
@@ -506,7 +518,8 @@
       "height": 368,
       "headline": "Malaria infection treated with Chloroquine + Primaquine - what is the use of Primaquine? - kills exoerythrocytic phase of disease (Hypnozoites) (Vivax & ovale)",
       "notes": [],
-      "rawText": "Malaria infection treated with Chloroquine +Primaquine -\nwhat is the use of Primaquine ? - kills exoerythrocytic phase\nof disease (Hypnozoites) (Vivax & ovale)"
+      "rawText": "Malaria infection treated with Chloroquine +Primaquine -\nwhat is the use of Primaquine ? - kills exoerythrocytic phase\nof disease (Hypnozoites) (Vivax & ovale)",
+      "system": "micro"
     },
     {
       "id": "i14",
@@ -521,7 +534,8 @@
       "height": 835,
       "headline": "Patient with loss of motor & sensory sensation from Left lower extremities - location of lesion? - G",
       "notes": [],
-      "rawText": "Patient with loss of motor & sensory sensation from Left\nlower extremities - location of lesion ? - G"
+      "rawText": "Patient with loss of motor & sensory sensation from Left\nlower extremities - location of lesion ? - G",
+      "system": "neuro"
     },
     {
       "id": "i15",
@@ -553,7 +567,8 @@
           "blockQnum": 10,
           "era": "classic"
         }
-      ]
+      ],
+      "system": "renal"
     },
     {
       "id": "i16",
@@ -568,7 +583,8 @@
       "height": 607,
       "headline": "White matter hyperintensities with Periventricular lesions - Dx: Multiple sclerosis",
       "notes": [],
-      "rawText": "White matter hyperintensities with Periventricular lesions -\nDx. Multiple sclerosis"
+      "rawText": "White matter hyperintensities with Periventricular lesions -\nDx. Multiple sclerosis",
+      "system": "neuro"
     },
     {
       "id": "i17",
@@ -594,7 +610,8 @@
           "blockQnum": 11,
           "era": "classic"
         }
-      ]
+      ],
+      "system": "cardio"
     },
     {
       "id": "i18",
@@ -609,7 +626,8 @@
       "height": 589,
       "headline": "Patient with crohn's disease - treated with Monoclonal antibody - targeted against TNF-alpha - Causing Reactivation TB",
       "notes": [],
-      "rawText": "Patient with crohn's disease -treated with Monoclonal\nantibody -targeted against TNF-alpha - Causing Reactivation\nTB"
+      "rawText": "Patient with crohn's disease -treated with Monoclonal\nantibody -targeted against TNF-alpha - Causing Reactivation\nTB",
+      "system": "genpath"
     },
     {
       "id": "i19",
@@ -624,7 +642,8 @@
       "height": 713,
       "headline": "Zenker diverticulum - present between defect in which muscles? - Cricopharyngeal & Inferior pharyngeal constrictor muscle",
       "notes": [],
-      "rawText": "Zenker diverticulum - present between defect in which\nmuscles ? - Cricopharyngeal & Inferior pharyngeal\nconstrictor muscle"
+      "rawText": "Zenker diverticulum - present between defect in which\nmuscles ? - Cricopharyngeal & Inferior pharyngeal\nconstrictor muscle",
+      "system": "gi"
     },
     {
       "id": "i20",
@@ -650,7 +669,8 @@
           "blockQnum": 12,
           "era": "classic"
         }
-      ]
+      ],
+      "system": "renal"
     },
     {
       "id": "i21",
@@ -676,7 +696,8 @@
           "blockQnum": 6,
           "era": "classic"
         }
-      ]
+      ],
+      "system": "cardio"
     },
     {
       "id": "i22",
@@ -732,7 +753,8 @@
           "blockQnum": 5,
           "era": "classic"
         }
-      ]
+      ],
+      "system": "renal"
     },
     {
       "id": "i23",
@@ -747,7 +769,8 @@
       "height": 585,
       "headline": "Cerebral infarction - location on left (Myelin stains black) - Upper motor symptoms on right side (contralateral) - spastic hemiparesis on right side",
       "notes": [],
-      "rawText": "Cerebral infarction -location on left (Myelin stains black) -\nUpper motor symptoms on right side(contralateral) - spastic\nhemiparesis on right side"
+      "rawText": "Cerebral infarction -location on left (Myelin stains black) -\nUpper motor symptoms on right side(contralateral) - spastic\nhemiparesis on right side",
+      "system": "neuro"
     },
     {
       "id": "i24",
@@ -762,7 +785,8 @@
       "height": 663,
       "headline": "Inferior thoracic part of esophagus blood supply - directly from Aorta thru esophageal branches - must be ligated during esophagectomy. (learn blood supply of esophagus)",
       "notes": [],
-      "rawText": "Inferior thoracic part of esophagus blood supply- directly\nfrom Aorta thru esophageal branches -must be ligated during\nesophagectomy. (learn blood supply of esophagus)"
+      "rawText": "Inferior thoracic part of esophagus blood supply- directly\nfrom Aorta thru esophageal branches -must be ligated during\nesophagectomy. (learn blood supply of esophagus)",
+      "system": "gi"
     },
     {
       "id": "i25",
@@ -777,7 +801,8 @@
       "height": 441,
       "headline": "Patient with a variety of analgesic abuse - changes in urine after administering ADH? Dx: Renal papillary necrosis - damaged CT - No effect on urine osmolality & volume",
       "notes": [],
-      "rawText": "Patient with a variety of analgesic abuse - changes in urine\nafter administering ADH ? Dx.Renal papillary necrosis -\ndamaged CT - No effect on urine osmolality & volume"
+      "rawText": "Patient with a variety of analgesic abuse - changes in urine\nafter administering ADH ? Dx.Renal papillary necrosis -\ndamaged CT - No effect on urine osmolality & volume",
+      "system": "renal"
     },
     {
       "id": "i26",
@@ -794,7 +819,8 @@
       "notes": [
         "NBME Explanation: The patient presents with subacute low-grade fever, night sweats, back pain, and weight loss, with difficulty ambulating which should raise suspicion for an inflammatory, malignant, or infectious process. The CT scan shows a loculated, enhancing, heterogeneous mass within the left psoas major muscle, consistent in this setting with a psoas abscess. The psoas originates from the lateral margins of the lumbar vertebrae, courses anterior to the ilium within the iliac fossa and inserts on the lesser trochanter of the femur. It is innervated via the lumbar plexus and has the prime action of flexion at the hip, which would be limited in the case of a psoas abscess."
       ],
-      "rawText": "Patient with inoculated mass on left psoas muscle -\nDx.Psoas abscess - difficulty in flexion\nNBME Explanation: The patient presents with subacute low-grade fever, night sweats, back pain, and weight loss, with difficulty ambulating which should raise suspicion for an inflammatory, malignant, or infectious process. The CT scan shows a loculated, enhancing, heterogeneous mass within the left psoas major muscle, consistent in this setting with a psoas abscess. The psoas originates from the lateral margins of the lumbar vertebrae, courses anterior to the ilium within the iliac fossa and inserts on the lesser trochanter of the femur. It is innervated via the lumbar plexus and has the prime action of flexion at the hip, which would be limited in the case of a psoas abscess."
+      "rawText": "Patient with inoculated mass on left psoas muscle -\nDx.Psoas abscess - difficulty in flexion\nNBME Explanation: The patient presents with subacute low-grade fever, night sweats, back pain, and weight loss, with difficulty ambulating which should raise suspicion for an inflammatory, malignant, or infectious process. The CT scan shows a loculated, enhancing, heterogeneous mass within the left psoas major muscle, consistent in this setting with a psoas abscess. The psoas originates from the lateral margins of the lumbar vertebrae, courses anterior to the ilium within the iliac fossa and inserts on the lesser trochanter of the femur. It is innervated via the lumbar plexus and has the prime action of flexion at the hip, which would be limited in the case of a psoas abscess.",
+      "system": "msk"
     },
     {
       "id": "i27",
@@ -811,7 +837,8 @@
       "notes": [
         "A: Greater mucosal surface area - jejunum has prominent plicae circulares"
       ],
-      "rawText": "Why is X feathery compared to Y?\nA: Greater mucosal surface area - jejunum has prominent plicae circulares"
+      "rawText": "Why is X feathery compared to Y?\nA: Greater mucosal surface area - jejunum has prominent plicae circulares",
+      "system": "gi"
     },
     {
       "id": "i28",
@@ -828,7 +855,8 @@
       "notes": [
         "A: Autoimmune haemolysis (warm AIHA a/w CLL bc autoantibodies)"
       ],
-      "rawText": "65 yo pt w CLL + sudden onset fatigue/SOB. Labs = low Hb, high leukocytes, high reticulocytes,\nand high total bilirubin.\nA: Autoimmune haemolysis (warm AIHA a/w CLL bc autoantibodies)"
+      "rawText": "65 yo pt w CLL + sudden onset fatigue/SOB. Labs = low Hb, high leukocytes, high reticulocytes,\nand high total bilirubin.\nA: Autoimmune haemolysis (warm AIHA a/w CLL bc autoantibodies)",
+      "system": "heme"
     },
     {
       "id": "i29",
@@ -845,7 +873,8 @@
       "notes": [
         "A: placenta accreta"
       ],
-      "rawText": "Pt w postpartum hemorrhage, previous C section. Hysterectomy performed. Cause?\nA: placenta accreta"
+      "rawText": "Pt w postpartum hemorrhage, previous C section. Hysterectomy performed. Cause?\nA: placenta accreta",
+      "system": "repro"
     },
     {
       "id": "i30",
@@ -862,7 +891,8 @@
       "notes": [
         "A: Anemia of chronic disease (see increased iron stores)"
       ],
-      "rawText": "Pt w hx of RA. Prussian blue stained bone marrow aspirate. What is cause of anemia?\nA: Anemia of chronic disease (see increased iron stores)"
+      "rawText": "Pt w hx of RA. Prussian blue stained bone marrow aspirate. What is cause of anemia?\nA: Anemia of chronic disease (see increased iron stores)",
+      "system": "heme"
     },
     {
       "id": "i31",
@@ -879,7 +909,8 @@
       "notes": [
         "A: IL-12 (secreted by macrophages, acts on NK + CD8+ cells which then causes IFN-y release.)"
       ],
-      "rawText": "Prison pt, PPD shows 14mm induration. IFN-y + which other cytokine are activated?\nA: IL-12 (secreted by macrophages, acts on NK + CD8+ cells which then causes IFN-y release.)"
+      "rawText": "Prison pt, PPD shows 14mm induration. IFN-y + which other cytokine are activated?\nA: IL-12 (secreted by macrophages, acts on NK + CD8+ cells which then causes IFN-y release.)",
+      "system": "micro"
     },
     {
       "id": "i32",
@@ -896,7 +927,8 @@
       "notes": [
         "A: C = limbic system is located in mesial temporal lobe + is commonly damaged by radiation/chemo"
       ],
-      "rawText": "56yo dies 1 mo after onset of sx (short term memory loss + anxiety). PMH = resection of small\ncell carcinoma 1y ago. Where are degenerative changes going to occur?\nA: C = limbic system is located in mesial temporal lobe + is commonly damaged by\nradiation/chemo"
+      "rawText": "56yo dies 1 mo after onset of sx (short term memory loss + anxiety). PMH = resection of small\ncell carcinoma 1y ago. Where are degenerative changes going to occur?\nA: C = limbic system is located in mesial temporal lobe + is commonly damaged by\nradiation/chemo",
+      "system": "neuro"
     },
     {
       "id": "i33",
@@ -924,7 +956,8 @@
           "blockQnum": 1,
           "era": "classic"
         }
-      ]
+      ],
+      "system": "msk"
     },
     {
       "id": "i34",
@@ -941,7 +974,8 @@
       "notes": [
         "A: D = lamina"
       ],
-      "rawText": "Where should you enter to access neural canal in surgery?\nA: D = lamina"
+      "rawText": "Where should you enter to access neural canal in surgery?\nA: D = lamina",
+      "system": "msk"
     },
     {
       "id": "i35",
@@ -956,7 +990,8 @@
       "height": 297,
       "headline": "A: follicular epidermal hyperproliferation w XS sebum production",
       "notes": [],
-      "rawText": "A: follicular epidermal hyperproliferation w XS sebum production"
+      "rawText": "A: follicular epidermal hyperproliferation w XS sebum production",
+      "system": "derm"
     },
     {
       "id": "i36",
@@ -973,7 +1008,8 @@
       "notes": [
         "A: CMV pneumonitis w diffuse alveolar damage"
       ],
-      "rawText": "Pt post kidney transplant on immunosuppressant therapy\nA: CMV pneumonitis w diffuse alveolar damage"
+      "rawText": "Pt post kidney transplant on immunosuppressant therapy\nA: CMV pneumonitis w diffuse alveolar damage",
+      "system": "micro"
     },
     {
       "id": "i37",
@@ -988,7 +1024,8 @@
       "height": 420,
       "headline": "spleen rupture from motor vehicle collision",
       "notes": [],
-      "rawText": "spleen rupture from motor vehicle collision"
+      "rawText": "spleen rupture from motor vehicle collision",
+      "system": "heme"
     },
     {
       "id": "i38",
@@ -1016,7 +1053,8 @@
           "blockQnum": 8,
           "era": "classic"
         }
-      ]
+      ],
+      "system": "cardio"
     },
     {
       "id": "i39",
@@ -1031,7 +1069,8 @@
       "height": 397,
       "headline": "Calcified congenital bicuspid valve - can lead to sudden cardiac death",
       "notes": [],
-      "rawText": "Calcified congenital bicuspid valve - can lead to sudden cardiac death"
+      "rawText": "Calcified congenital bicuspid valve - can lead to sudden cardiac death",
+      "system": "cardio"
     },
     {
       "id": "i40",
@@ -1046,7 +1085,8 @@
       "height": 416,
       "headline": "Lesion = Inability to abduct ipsilateral eye (CN 6)",
       "notes": [],
-      "rawText": "Lesion = Inability to abduct ipsilateral eye (CN 6)"
+      "rawText": "Lesion = Inability to abduct ipsilateral eye (CN 6)",
+      "system": "neuro"
     },
     {
       "id": "i41",
@@ -1074,7 +1114,8 @@
           "blockQnum": 6,
           "era": "classic"
         }
-      ]
+      ],
+      "system": "genpath"
     },
     {
       "id": "i42",
@@ -1091,7 +1132,8 @@
       "notes": [
         "A: myasthenic lambert eaton syndrome (anti vgCa2+ channels on presynaptic neuron)"
       ],
-      "rawText": "Autoimmune disorder w proximal muscle weakness of lower extremities\nA: myasthenic lambert eaton syndrome (anti vgCa2+ channels on presynaptic neuron)"
+      "rawText": "Autoimmune disorder w proximal muscle weakness of lower extremities\nA: myasthenic lambert eaton syndrome (anti vgCa2+ channels on presynaptic neuron)",
+      "system": "neuro"
     },
     {
       "id": "i43",
@@ -1106,7 +1148,8 @@
       "height": 376,
       "headline": "Malassezia furfur",
       "notes": [],
-      "rawText": "Malassezia furfur"
+      "rawText": "Malassezia furfur",
+      "system": "micro"
     },
     {
       "id": "i44",
@@ -1121,7 +1164,8 @@
       "height": 591,
       "headline": "Fracture of distal radius",
       "notes": [],
-      "rawText": "Fracture of distal radius"
+      "rawText": "Fracture of distal radius",
+      "system": "msk"
     },
     {
       "id": "i45",
@@ -1138,7 +1182,8 @@
       "notes": [
         "A: COPD (causes polycythemia)"
       ],
-      "rawText": "Hb = 18.5 in 57yo man\nA: COPD (causes polycythemia)"
+      "rawText": "Hb = 18.5 in 57yo man\nA: COPD (causes polycythemia)",
+      "system": "pulm"
     },
     {
       "id": "i46",
@@ -1155,7 +1200,8 @@
       "notes": [
         "A: Type 2 pneumocyte"
       ],
-      "rawText": "ARDS pt, which cell would undergo hyperplasia during recovery?\nA: Type 2 pneumocyte"
+      "rawText": "ARDS pt, which cell would undergo hyperplasia during recovery?\nA: Type 2 pneumocyte",
+      "system": "pulm"
     },
     {
       "id": "i47",
@@ -1187,7 +1233,8 @@
           "blockQnum": 6,
           "era": "classic"
         }
-      ]
+      ],
+      "system": "renal"
     },
     {
       "id": "i48",
@@ -1204,7 +1251,8 @@
       "notes": [
         "A: B - right anterolateral parietal lobe (sensory cortex in postcentral gyrus)"
       ],
-      "rawText": "Numbness of fingers of left hand, loss of touch graphesthesia, loss of 2 point discrimination in\nleft hand\nA: B - right anterolateral parietal lobe (sensory cortex in postcentral gyrus)"
+      "rawText": "Numbness of fingers of left hand, loss of touch graphesthesia, loss of 2 point discrimination in\nleft hand\nA: B - right anterolateral parietal lobe (sensory cortex in postcentral gyrus)",
+      "system": "neuro"
     },
     {
       "id": "i49",
@@ -1221,7 +1269,8 @@
       "notes": [
         "A: B - lesion caused horner syndrome"
       ],
-      "rawText": "Ptosis of left eyelid + miosis of pupil. Diminished flushing + sweating on left half of face.\nA: B - lesion caused horner syndrome"
+      "rawText": "Ptosis of left eyelid + miosis of pupil. Diminished flushing + sweating on left half of face.\nA: B - lesion caused horner syndrome",
+      "system": "neuro"
     },
     {
       "id": "i50",
@@ -1238,7 +1287,8 @@
       "notes": [
         "A: Duodenum (2nd-4th segments bc retroperitoneal)"
       ],
-      "rawText": "Findings caused by perforation of what structure?\nA: Duodenum (2nd-4th segments bc retroperitoneal)"
+      "rawText": "Findings caused by perforation of what structure?\nA: Duodenum (2nd-4th segments bc retroperitoneal)",
+      "system": "gi"
     },
     {
       "id": "i51",
@@ -1255,7 +1305,8 @@
       "notes": [
         "A: T lymphocytes - mycosis fungoides cutaneous T cell lymphoma"
       ],
-      "rawText": "Old man comes in w 7y history of red, dry, itchy skin - corticosteroids don’t help. Labs show\neosinophilia + increased IgA + IgE. WHich other cell type is involved?\nA: T lymphocytes - mycosis fungoides cutaneous T cell lymphoma"
+      "rawText": "Old man comes in w 7y history of red, dry, itchy skin - corticosteroids don’t help. Labs show\neosinophilia + increased IgA + IgE. WHich other cell type is involved?\nA: T lymphocytes - mycosis fungoides cutaneous T cell lymphoma",
+      "system": "derm"
     },
     {
       "id": "i52",
@@ -1270,7 +1321,8 @@
       "height": 532,
       "headline": "Left thrombotic (ischemic) stroke: Global aphasia",
       "notes": [],
-      "rawText": "Left thrombotic (ischemic) stroke: Global aphasia"
+      "rawText": "Left thrombotic (ischemic) stroke: Global aphasia",
+      "system": "neuro"
     },
     {
       "id": "i53",
@@ -1285,7 +1337,8 @@
       "height": 457,
       "headline": "Cellulitis: Streptococcus pyogenes (group A)",
       "notes": [],
-      "rawText": "Cellulitis: Streptococcus pyogenes (group A)"
+      "rawText": "Cellulitis: Streptococcus pyogenes (group A)",
+      "system": "micro"
     },
     {
       "id": "i54",
@@ -1306,7 +1359,8 @@
         "- D. Vascular endothelial cell",
         "- E. Perivascular fibroblast"
       ],
-      "rawText": "A.\nGastric mucous neck cells\nB.\nParietal cells\nC.\nChief cells\nD. Vascular endothelial cell\nE.\nPerivascular fibroblast"
+      "rawText": "A.\nGastric mucous neck cells\nB.\nParietal cells\nC.\nChief cells\nD. Vascular endothelial cell\nE.\nPerivascular fibroblast",
+      "system": "gi"
     },
     {
       "id": "i55",
@@ -1321,7 +1375,8 @@
       "height": 498,
       "headline": "Atrophic cerebellar vermis (Gait ataxia)",
       "notes": [],
-      "rawText": "Atrophic cerebellar vermis (Gait ataxia)"
+      "rawText": "Atrophic cerebellar vermis (Gait ataxia)",
+      "system": "neuro"
     },
     {
       "id": "i56",
@@ -1341,7 +1396,8 @@
         "- C. Tricuspid valve (most common affected valve in Endocarditis from IVDU)",
         "- D. Mitral valve"
       ],
-      "rawText": "A.\nAortic valve\nB.\nPulmonic valve\nC.\nTricuspid valve (most common affected valve in Endocarditis from IVDU)\nD. Mitral valve"
+      "rawText": "A.\nAortic valve\nB.\nPulmonic valve\nC.\nTricuspid valve (most common affected valve in Endocarditis from IVDU)\nD. Mitral valve",
+      "system": "cardio"
     },
     {
       "id": "i57",
@@ -1356,7 +1412,8 @@
       "height": 531,
       "headline": "Round oocysts on the colonic epithelial surface, consistent with cryptosporidiosis (Cryptosporidium parvum), an AIDS defining illness.",
       "notes": [],
-      "rawText": "Round oocysts on the colonic epithelial surface, consistent with cryptosporidiosis (Cryptosporidium\nparvum), an AIDS defining illness."
+      "rawText": "Round oocysts on the colonic epithelial surface, consistent with cryptosporidiosis (Cryptosporidium\nparvum), an AIDS defining illness.",
+      "system": "micro"
     },
     {
       "id": "i58",
@@ -1388,7 +1445,8 @@
           "blockQnum": 11,
           "era": "classic"
         }
-      ]
+      ],
+      "system": "renal"
     },
     {
       "id": "i59",
@@ -1405,7 +1463,8 @@
       "notes": [
         "Visual symptoms include: Cortical blindness, contralateral homonymous hemianopsia with macular sparing, visual agnosia, and prosopagnosia."
       ],
-      "rawText": "Occlusion of the Posterior Cerebral Artery (PCA), causing Contralateral visual field deficit\nVisual symptoms include: Cortical blindness, contralateral homonymous hemianopsia with macular\nsparing, visual agnosta, and prosopagnosia."
+      "rawText": "Occlusion of the Posterior Cerebral Artery (PCA), causing Contralateral visual field deficit\nVisual symptoms include: Cortical blindness, contralateral homonymous hemianopsia with macular\nsparing, visual agnosta, and prosopagnosia.",
+      "system": "neuro"
     },
     {
       "id": "i60",
@@ -1420,7 +1479,8 @@
       "height": 588,
       "headline": "Roseola (Human herpesvirus 6)",
       "notes": [],
-      "rawText": "Roseola (Human herpesvirus 6)"
+      "rawText": "Roseola (Human herpesvirus 6)",
+      "system": "micro"
     },
     {
       "id": "i61",
@@ -1446,7 +1506,8 @@
           "blockQnum": 1,
           "era": "classic"
         }
-      ]
+      ],
+      "system": "msk"
     },
     {
       "id": "i62",
@@ -1474,7 +1535,8 @@
           "blockQnum": 8,
           "era": "classic"
         }
-      ]
+      ],
+      "system": "derm"
     },
     {
       "id": "i63",
@@ -1530,7 +1592,8 @@
           "blockQnum": 5,
           "era": "classic"
         }
-      ]
+      ],
+      "system": "renal"
     },
     {
       "id": "i64",
@@ -1545,7 +1608,8 @@
       "height": 612,
       "headline": "Actinic keratosis",
       "notes": [],
-      "rawText": "Actinic keratosis"
+      "rawText": "Actinic keratosis",
+      "system": "derm"
     },
     {
       "id": "i65",
@@ -1560,7 +1624,8 @@
       "height": 729,
       "headline": "Testosterone and estrogen regulate the rate of physeal growth, ossification, and closure. Closure occurs in adolescence and is marked by ossification of the radiolucent physis on x-rays.",
       "notes": [],
-      "rawText": "Testosterone and estrogen regulate the rate of physeal growth, ossification, and closure. Closure occurs\nin adolescence and is marked by ossification of the radiolucent physis on x-rays."
+      "rawText": "Testosterone and estrogen regulate the rate of physeal growth, ossification, and closure. Closure occurs\nin adolescence and is marked by ossification of the radiolucent physis on x-rays.",
+      "system": "endo"
     },
     {
       "id": "i66",
@@ -1575,7 +1640,8 @@
       "height": 542,
       "headline": "Hemochromatosis",
       "notes": [],
-      "rawText": "Hemochromatosis"
+      "rawText": "Hemochromatosis",
+      "system": "gi"
     },
     {
       "id": "i67",
@@ -1590,7 +1656,8 @@
       "height": 532,
       "headline": "Immune thrombocytopenic purpura. Bone marrow biopsy (below) will demonstrate increased megakaryocytes.",
       "notes": [],
-      "rawText": "Immune thrombocytopenic purpura. Bone marrow biopsy (below) will demonstrate increased\nmegakaryocytes."
+      "rawText": "Immune thrombocytopenic purpura. Bone marrow biopsy (below) will demonstrate increased\nmegakaryocytes.",
+      "system": "heme"
     },
     {
       "id": "i68",
@@ -1605,7 +1672,8 @@
       "height": 467,
       "headline": "Pituitary adenoma. Can cause visual field deficit (bitemporal hemianopsia)",
       "notes": [],
-      "rawText": "Pituitary adenoma. Can cause visual field deficit (bitemporal hemianopsia)"
+      "rawText": "Pituitary adenoma. Can cause visual field deficit (bitemporal hemianopsia)",
+      "system": "endo"
     },
     {
       "id": "i69",
@@ -1631,7 +1699,8 @@
           "blockQnum": 4,
           "era": "classic"
         }
-      ]
+      ],
+      "system": "micro"
     },
     {
       "id": "i70",
@@ -1646,7 +1715,8 @@
       "height": 361,
       "headline": "Musculocutaneous nerve (C5-C7)",
       "notes": [],
-      "rawText": "Musculocutaneous nerve (C5-C7)"
+      "rawText": "Musculocutaneous nerve (C5-C7)",
+      "system": "msk"
     },
     {
       "id": "i71",
@@ -1663,7 +1733,8 @@
       "notes": [
         "The secretory endometrium (below) is characterized by dilated, tortuous endometrial glands with large intracytoplasmic vacuoles containing secretory material."
       ],
-      "rawText": "The endometrium goes through three stages each menstrual cycle: proliferative, secretory, and menses.\nThe secretory endometrium (below) is characterized by dilated, tortuous endometrial glands with large\nintracytoplasmic vacuoles containing secretory material"
+      "rawText": "The endometrium goes through three stages each menstrual cycle: proliferative, secretory, and menses.\nThe secretory endometrium (below) is characterized by dilated, tortuous endometrial glands with large\nintracytoplasmic vacuoles containing secretory material",
+      "system": "repro"
     },
     {
       "id": "i72",
@@ -1678,7 +1749,8 @@
       "height": 772,
       "headline": "Pneumothorax. Visceral pleura (arrow)",
       "notes": [],
-      "rawText": "Pneumothorax. Visceral pleura (arrow)"
+      "rawText": "Pneumothorax. Visceral pleura (arrow)",
+      "system": "pulm"
     },
     {
       "id": "i73",
@@ -1693,7 +1765,8 @@
       "height": 614,
       "headline": "Hemolytic Uremic Syndrome (HUS). MAHA",
       "notes": [],
-      "rawText": "Hemolytic Uremic Syndrome (HUS). MAHA"
+      "rawText": "Hemolytic Uremic Syndrome (HUS). MAHA",
+      "system": "renal"
     },
     {
       "id": "i74",
@@ -1710,7 +1783,8 @@
       "notes": [
         "A: Unconscious proprioception (anterior lobe of cerebellum)"
       ],
-      "rawText": "What sensory information is compromised by lesion to X?\nA: Unconscious proprioception (anterior lobe of cerebellum)"
+      "rawText": "What sensory information is compromised by lesion to X?\nA: Unconscious proprioception (anterior lobe of cerebellum)",
+      "system": "neuro"
     },
     {
       "id": "i75",
@@ -1725,7 +1799,8 @@
       "height": 333,
       "headline": "Aphthous ulcers. Exacerbated by spicy, salty, and acidic food and drinks",
       "notes": [],
-      "rawText": "Aphthous ulcers. Exacerbated by spicy, salty, and acidic food\nand drinks"
+      "rawText": "Aphthous ulcers. Exacerbated by spicy, salty, and acidic food\nand drinks",
+      "system": "derm"
     },
     {
       "id": "i76",
@@ -1742,7 +1817,8 @@
       "notes": [
         "A: Barrett esophagus (intestinal metaplasia of squamous epithelium)"
       ],
-      "rawText": "Patient with difficulty swallowing and history of regurgitation of gastric\ncontents. Biopsy from lower ⅓ of esophagus.\nA: Barrett esophagus (intestinal metaplasia of squamous epithelium)"
+      "rawText": "Patient with difficulty swallowing and history of regurgitation of gastric\ncontents. Biopsy from lower ⅓ of esophagus.\nA: Barrett esophagus (intestinal metaplasia of squamous epithelium)",
+      "system": "gi"
     },
     {
       "id": "i77",
@@ -1770,7 +1846,8 @@
           "blockQnum": 8,
           "era": "classic"
         }
-      ]
+      ],
+      "system": "gi"
     },
     {
       "id": "i78",
@@ -1787,7 +1864,8 @@
       "notes": [
         "A: Achalasia (MOA: inflammatory degeneration of esophageal neurons)"
       ],
-      "rawText": "X-ray of esophagus. Patient choking on both solids and liquids.\nA: Achalasia (MOA: inflammatory degeneration of esophageal neurons)"
+      "rawText": "X-ray of esophagus. Patient choking on both solids and liquids.\nA: Achalasia (MOA: inflammatory degeneration of esophageal neurons)",
+      "system": "gi"
     },
     {
       "id": "i79",
@@ -1804,7 +1882,8 @@
       "notes": [
         "Answer: Dysfunction of atrial septum"
       ],
-      "rawText": "21-year-old woman with shortness of breath. Widely split S2 and holosystolic murmur on\nleft lower sternal border. Essentially has increased right heart volume and atrial septal\ndefect. ECG shows right bundle branch block (deep S-wave on V6 and double-R wave on\nV1 that looks like an M with the second R being large). Answer: Dysfunction of atrial\nseptum"
+      "rawText": "21-year-old woman with shortness of breath. Widely split S2 and holosystolic murmur on\nleft lower sternal border. Essentially has increased right heart volume and atrial septal\ndefect. ECG shows right bundle branch block (deep S-wave on V6 and double-R wave on\nV1 that looks like an M with the second R being large). Answer: Dysfunction of atrial\nseptum",
+      "system": "cardio"
     },
     {
       "id": "i80",
@@ -1821,7 +1900,8 @@
       "notes": [
         "A: C (pre-central gyrus)"
       ],
-      "rawText": "Patient has weakness of the right lower two thirds of the face. Where is the lesion? A: C\n(pre-central gyrus)"
+      "rawText": "Patient has weakness of the right lower two thirds of the face. Where is the lesion? A: C\n(pre-central gyrus)",
+      "system": "neuro"
     },
     {
       "id": "i81",
@@ -1838,7 +1918,8 @@
       "notes": [
         "A: Buccal branch of the facial nerve"
       ],
-      "rawText": "Patient is in an MVC. Soft-tissue injury of face that restricts her ability to\ndrink water from a glass. Attempting to purse lips in photo. What nerve is\ninjured? A: Buccal branch of the facial nerve"
+      "rawText": "Patient is in an MVC. Soft-tissue injury of face that restricts her ability to\ndrink water from a glass. Attempting to purse lips in photo. What nerve is\ninjured? A: Buccal branch of the facial nerve",
+      "system": "neuro"
     },
     {
       "id": "i82",
@@ -1855,7 +1936,8 @@
       "notes": [
         "A: D (corpora cavernosa; inhibits PDE-5 and increases NO)"
       ],
-      "rawText": "Man with erectile dysfunction. Sildenafil corrects the dysfunction by acting at\nwhich of the corresponding structures? A: D (corpora cavernosa; inhibits PDE-5\nand increases NO)"
+      "rawText": "Man with erectile dysfunction. Sildenafil corrects the dysfunction by acting at\nwhich of the corresponding structures? A: D (corpora cavernosa; inhibits PDE-5\nand increases NO)",
+      "system": "repro"
     },
     {
       "id": "i83",
@@ -1872,7 +1954,8 @@
       "notes": [
         "A: right phrenic nerve"
       ],
-      "rawText": "Woman has carcinoma of the breast. Q stem mentions that an X-ray shows tumor next to\nright side of heart. Q stem mentions that THIS CT SCAN with the tumor invading the\nPERICADIUM is shown. Question: What structure is most likely involved? A: right\nphrenic nerve"
+      "rawText": "Woman has carcinoma of the breast. Q stem mentions that an X-ray shows tumor next to\nright side of heart. Q stem mentions that THIS CT SCAN with the tumor invading the\nPERICADIUM is shown. Question: What structure is most likely involved? A: right\nphrenic nerve",
+      "system": "pulm"
     },
     {
       "id": "i84",
@@ -1900,7 +1983,8 @@
           "blockQnum": 14,
           "era": "classic"
         }
-      ]
+      ],
+      "system": "gi"
     },
     {
       "id": "i85",
@@ -1917,7 +2001,8 @@
       "notes": [
         "A: Strep mitis"
       ],
-      "rawText": "Patient undergoes root\ncanal before she had\ntaken a dose of\namoxicillin. Has a\nblowing murmur under\nleft axilla. Organism\nshows alpha-hemolysis. What is organism? A: Strep mitis"
+      "rawText": "Patient undergoes root\ncanal before she had\ntaken a dose of\namoxicillin. Has a\nblowing murmur under\nleft axilla. Organism\nshows alpha-hemolysis. What is organism? A: Strep mitis",
+      "system": "micro"
     },
     {
       "id": "i86",
@@ -1934,7 +2019,8 @@
       "notes": [
         "A: Anal fissure"
       ],
-      "rawText": "Woman has rectal pain made more severe by defecation. Occasional blood on\ntoilet tissue. Diagnosis? A: Anal fissure"
+      "rawText": "Woman has rectal pain made more severe by defecation. Occasional blood on\ntoilet tissue. Diagnosis? A: Anal fissure",
+      "system": "gi"
     },
     {
       "id": "i87",
@@ -1951,7 +2037,8 @@
       "notes": [
         "A: Heterozygous mutation of ankyrin gene (hereditary spherocytosis)"
       ],
-      "rawText": "3-year-old boy comes in with 1 month history of pale skin. Parents of European\ndescent. Physical exam shows pallor. Genetic testing would show what? A:\nHeterozygous mutation of ankyrin gene (hereditary spherocytosis)"
+      "rawText": "3-year-old boy comes in with 1 month history of pale skin. Parents of European\ndescent. Physical exam shows pallor. Genetic testing would show what? A:\nHeterozygous mutation of ankyrin gene (hereditary spherocytosis)",
+      "system": "heme"
     },
     {
       "id": "i88",
@@ -1968,7 +2055,8 @@
       "notes": [
         "A: E (spinothalamic tract)"
       ],
-      "rawText": "Patient with decreased pain and temp in left lower extremity. Lesion? A: E\n(spinothalamic tract)"
+      "rawText": "Patient with decreased pain and temp in left lower extremity. Lesion? A: E\n(spinothalamic tract)",
+      "system": "neuro"
     },
     {
       "id": "i89",
@@ -1996,7 +2084,8 @@
           "blockQnum": 6,
           "era": "classic"
         }
-      ]
+      ],
+      "system": "neuro"
     },
     {
       "id": "i90",
@@ -2030,7 +2119,8 @@
           "blockQnum": 10,
           "era": "classic"
         }
-      ]
+      ],
+      "system": "renal"
     },
     {
       "id": "i91",
@@ -2058,7 +2148,8 @@
           "blockQnum": 3,
           "era": "classic"
         }
-      ]
+      ],
+      "system": "neuro"
     },
     {
       "id": "i92",
@@ -2075,7 +2166,8 @@
       "notes": [
         "A: Amyloidosis. (from multiple myeloma)"
       ],
-      "rawText": "Man dies of renal failure. Labs show positive Bence Jones protein. What is the\nmost likely diagnosis? A: Amyloidosis. (from multiple myeloma)"
+      "rawText": "Man dies of renal failure. Labs show positive Bence Jones protein. What is the\nmost likely diagnosis? A: Amyloidosis. (from multiple myeloma)",
+      "system": "renal"
     },
     {
       "id": "i93",
@@ -2103,7 +2195,8 @@
           "blockQnum": 3,
           "era": "classic"
         }
-      ]
+      ],
+      "system": "micro"
     },
     {
       "id": "i94",
@@ -2120,7 +2213,8 @@
       "notes": [
         "A: Patent processus vaginalis (hydrocele; testes surrounded by fluid in US)"
       ],
-      "rawText": "US of male fetal scrotum. Testes are indicated by the arrows. What is the\nunderlying cause of this finding? A: Patent processus vaginalis (hydrocele;\ntestes surrounded by\nfluid in US)"
+      "rawText": "US of male fetal scrotum. Testes are indicated by the arrows. What is the\nunderlying cause of this finding? A: Patent processus vaginalis (hydrocele;\ntestes surrounded by\nfluid in US)",
+      "system": "repro"
     },
     {
       "id": "i95",
@@ -2135,7 +2229,8 @@
       "height": 252,
       "headline": "Old NBME image. Neisseria gonorrhoeae",
       "notes": [],
-      "rawText": "Old NBME image. Neisseria gonorrhoeae"
+      "rawText": "Old NBME image. Neisseria gonorrhoeae",
+      "system": "micro"
     },
     {
       "id": "i96",
@@ -2163,7 +2258,8 @@
           "blockQnum": 3,
           "era": "classic"
         }
-      ]
+      ],
+      "system": "renal"
     },
     {
       "id": "i97",
@@ -2180,7 +2276,8 @@
       "notes": [
         "A: Inability to learn and recall new facts. (arrowheads pointing at hippocampal cortex which is vulnerable to ischemic damage in anoxic brain injury)"
       ],
-      "rawText": "70-year-old woman brought to ER 30 minutes after being found unresponsive at\nhome. Arrowheads indicate abnormalities. Q: Which of the following would be\npresent 2 months later? A: Inability to learn and recall new facts. (arrowheads\npointing at hippocampal cortex which is vulnerable to ischemic damage in anoxic\nbrain injury)"
+      "rawText": "70-year-old woman brought to ER 30 minutes after being found unresponsive at\nhome. Arrowheads indicate abnormalities. Q: Which of the following would be\npresent 2 months later? A: Inability to learn and recall new facts. (arrowheads\npointing at hippocampal cortex which is vulnerable to ischemic damage in anoxic\nbrain injury)",
+      "system": "neuro"
     },
     {
       "id": "i98",
@@ -2208,7 +2305,8 @@
           "blockQnum": 10,
           "era": "classic"
         }
-      ]
+      ],
+      "system": "gi"
     },
     {
       "id": "i99",
@@ -2236,7 +2334,8 @@
           "blockQnum": 8,
           "era": "classic"
         }
-      ]
+      ],
+      "system": "micro"
     },
     {
       "id": "i100",
@@ -2251,7 +2350,8 @@
       "height": 288,
       "headline": "Photograph of silver-stained specimen. P. jirovecii",
       "notes": [],
-      "rawText": "Photograph of silver-stained specimen. P. jirovecii"
+      "rawText": "Photograph of silver-stained specimen. P. jirovecii",
+      "system": "micro"
     },
     {
       "id": "i101",
@@ -2266,7 +2366,8 @@
       "height": 376,
       "headline": "Giardia",
       "notes": [],
-      "rawText": "Giardia"
+      "rawText": "Giardia",
+      "system": "micro"
     },
     {
       "id": "i102",
@@ -2283,7 +2384,8 @@
       "notes": [
         "A: Treated with drug that inhibits osteoclasts (aka bisphosphonates)"
       ],
-      "rawText": "Patient had 30-pack-year smoking history. Cough productive of blood-tinged\nsputum. Had hypercalcemia. Essentially has squamous cell carcinoma of the\nlung. Q: How is hypercalcemia treated in this patient? A: Treated with drug that\ninhibits osteoclasts (aka bisphosphonates)"
+      "rawText": "Patient had 30-pack-year smoking history. Cough productive of blood-tinged\nsputum. Had hypercalcemia. Essentially has squamous cell carcinoma of the\nlung. Q: How is hypercalcemia treated in this patient? A: Treated with drug that\ninhibits osteoclasts (aka bisphosphonates)",
+      "system": "pulm"
     },
     {
       "id": "i103",
@@ -2300,7 +2402,8 @@
       "notes": [
         "A: Dermatomyositis"
       ],
-      "rawText": "Young woman with 1-week history of fatigue, muscle pain, and weakness. Unable\nto climb stairs. 1 month history of rash shown in the photographs. Diagnosis?\nA: Dermatomyositis"
+      "rawText": "Young woman with 1-week history of fatigue, muscle pain, and weakness. Unable\nto climb stairs. 1 month history of rash shown in the photographs. Diagnosis?\nA: Dermatomyositis",
+      "system": "msk"
     },
     {
       "id": "i104",
@@ -2318,7 +2421,8 @@
         "A- AML",
         "Clue- Auer rods in the image"
       ],
-      "rawText": "Q- Pt with increased leukocyte count\nA- AML\nClue- Auer rods in the image"
+      "rawText": "Q- Pt with increased leukocyte count\nA- AML\nClue- Auer rods in the image",
+      "system": "heme"
     },
     {
       "id": "i105",
@@ -2336,7 +2440,8 @@
         "A- Minimal change disease",
         "Clue- Normal glomerulus on microscopy"
       ],
-      "rawText": "Q- Kid with proteinuria, hypoalbuminemia and periorbital edema\nA- Minimal change disease\nClue- Normal glomerulus on microscopy"
+      "rawText": "Q- Kid with proteinuria, hypoalbuminemia and periorbital edema\nA- Minimal change disease\nClue- Normal glomerulus on microscopy",
+      "system": "renal"
     },
     {
       "id": "i106",
@@ -2354,7 +2459,8 @@
         "A- Peripheral destruction of platelets",
         "Clue- Increased megakaryocytes on biopsy (ITP)"
       ],
-      "rawText": "Q- Middle aged woman with easy bruising after a viral infection\nA- Peripheral destruction of platelets\nClue- Increased megakaryocytes on biopsy (ITP)"
+      "rawText": "Q- Middle aged woman with easy bruising after a viral infection\nA- Peripheral destruction of platelets\nClue- Increased megakaryocytes on biopsy (ITP)",
+      "system": "heme"
     },
     {
       "id": "i107",
@@ -2371,7 +2477,8 @@
       "notes": [
         "A- B (aspirin)"
       ],
-      "rawText": "Q- Kid with nasal polyps and and bronchospasms after taking a drug\nA- B (aspirin)"
+      "rawText": "Q- Kid with nasal polyps and and bronchospasms after taking a drug\nA- B (aspirin)",
+      "system": "pulm"
     },
     {
       "id": "i108",
@@ -2388,7 +2495,8 @@
       "notes": [
         "A- Tubocurarine"
       ],
-      "rawText": "Q- What is X?\nA- Tubocurarine"
+      "rawText": "Q- What is X?\nA- Tubocurarine",
+      "system": "neuro"
     },
     {
       "id": "i109",
@@ -2405,7 +2513,8 @@
       "notes": [
         "A- Sodium monourate"
       ],
-      "rawText": "Q- Joint pain. What is found in the joint?\nA- Sodium monourate"
+      "rawText": "Q- Joint pain. What is found in the joint?\nA- Sodium monourate",
+      "system": "msk"
     },
     {
       "id": "i110",
@@ -2431,7 +2540,8 @@
           "blockQnum": 7,
           "era": "classic"
         }
-      ]
+      ],
+      "system": "derm"
     },
     {
       "id": "i111",
@@ -2448,7 +2558,8 @@
       "notes": [
         "A- a-synuclein"
       ],
-      "rawText": "Q- Presents a pt with parkinson's (classic TRAPS). What is the arrow composed of?\nA- a-synuclein"
+      "rawText": "Q- Presents a pt with parkinson's (classic TRAPS). What is the arrow composed of?\nA- a-synuclein",
+      "system": "neuro"
     },
     {
       "id": "i112",
@@ -2466,7 +2577,8 @@
         "A- Serum sickness",
         "Type III HS"
       ],
-      "rawText": "Q- Present a pt with SLE. What other condition has similar hypersensitivity?\nA- Serum sickness\nType III HS"
+      "rawText": "Q- Present a pt with SLE. What other condition has similar hypersensitivity?\nA- Serum sickness\nType III HS",
+      "system": "msk"
     },
     {
       "id": "i113",
@@ -2483,7 +2595,8 @@
       "notes": [
         "A- GI blood loss (iron deficiency anemia)"
       ],
-      "rawText": "Q- Elderly female with anemia. Cause?\nA- GI blood loss (iron deficiency anemia)"
+      "rawText": "Q- Elderly female with anemia. Cause?\nA- GI blood loss (iron deficiency anemia)",
+      "system": "heme"
     },
     {
       "id": "i114",
@@ -2517,7 +2630,8 @@
           "blockQnum": 11,
           "era": "classic"
         }
-      ]
+      ],
+      "system": "renal"
     },
     {
       "id": "i115",
@@ -2535,7 +2649,8 @@
         "A- Short gastric",
         "Other options- Hepatic, phrenic, renal, suprarenal"
       ],
-      "rawText": "Q- Alcoholic with classic signs of cirrhosis. Arrow indicates a mass. Which vein will have high\npressure? So basically portal HTN leads to back up where?\nA- Short gastric\nOther options- Hepatic, phrenic, renal, suprarenal"
+      "rawText": "Q- Alcoholic with classic signs of cirrhosis. Arrow indicates a mass. Which vein will have high\npressure? So basically portal HTN leads to back up where?\nA- Short gastric\nOther options- Hepatic, phrenic, renal, suprarenal",
+      "system": "gi"
     },
     {
       "id": "i116",
@@ -2564,7 +2679,8 @@
           "blockQnum": 3,
           "era": "classic"
         }
-      ]
+      ],
+      "system": "gi"
     },
     {
       "id": "i117",
@@ -2581,7 +2697,8 @@
       "notes": [
         "A- Inhibition of CYT P450 demethylation reaction (fluconazole)"
       ],
-      "rawText": "Q- Young female took antibiotics for acne and now presents with white vaginal discharge.\nBiopsy shown (candida). MOA of the oral agent used to treat?\nA- Inhibition of CYT P450 demethylation reaction (fluconazole)"
+      "rawText": "Q- Young female took antibiotics for acne and now presents with white vaginal discharge.\nBiopsy shown (candida). MOA of the oral agent used to treat?\nA- Inhibition of CYT P450 demethylation reaction (fluconazole)",
+      "system": "micro"
     },
     {
       "id": "i118",
@@ -2599,7 +2716,8 @@
         "A- Attach keratinocyte to ECM",
         "Bullous pemphigoid; antibody against hemidesmosomes"
       ],
-      "rawText": "Q- Tense blisters. Function of the structure that is targeted by the antibody?\nA- Attach keratinocyte to ECM\nBullous pemphigoid; antibody against hemidesmosomes"
+      "rawText": "Q- Tense blisters. Function of the structure that is targeted by the antibody?\nA- Attach keratinocyte to ECM\nBullous pemphigoid; antibody against hemidesmosomes",
+      "system": "derm"
     },
     {
       "id": "i119",
@@ -2616,7 +2734,8 @@
       "notes": [
         "A- Ulcerative colitis"
       ],
-      "rawText": "Q- Middle aged male with bloody diarrhea and crampy abdominal pain?\nA- Ulcerative colitis"
+      "rawText": "Q- Middle aged male with bloody diarrhea and crampy abdominal pain?\nA- Ulcerative colitis",
+      "system": "gi"
     },
     {
       "id": "i120",
@@ -2633,7 +2752,8 @@
       "notes": [
         "A- H"
       ],
-      "rawText": "Q- Fluent speech but problems with grammar and understanding verbal comments.\nA- H"
+      "rawText": "Q- Fluent speech but problems with grammar and understanding verbal comments.\nA- H",
+      "system": "neuro"
     },
     {
       "id": "i121",
@@ -2651,7 +2771,8 @@
         "A- Retrograde transport",
         "Herpes"
       ],
-      "rawText": "Q- Recurrent painful blister. What transport established latent infection?\nA- Retrograde transport\nHerpes"
+      "rawText": "Q- Recurrent painful blister. What transport established latent infection?\nA- Retrograde transport\nHerpes",
+      "system": "micro"
     },
     {
       "id": "i122",
@@ -2669,7 +2790,8 @@
         "A- Decreased breath sounds on the left",
         "Tension pneumothorax"
       ],
-      "rawText": "Q- Young male with left sided chest pain. What respiratory exam finding?\nA- Decreased breath sounds on the left\nTension pneumothorax"
+      "rawText": "Q- Young male with left sided chest pain. What respiratory exam finding?\nA- Decreased breath sounds on the left\nTension pneumothorax",
+      "system": "pulm"
     },
     {
       "id": "i123",
@@ -2698,7 +2820,8 @@
           "blockQnum": 4,
           "era": "classic"
         }
-      ]
+      ],
+      "system": "micro"
     },
     {
       "id": "i124",
@@ -2715,7 +2838,8 @@
       "notes": [
         "A- D"
       ],
-      "rawText": "Q- Long stem describing prolactinoma. Location?\nA- D"
+      "rawText": "Q- Long stem describing prolactinoma. Location?\nA- D",
+      "system": "endo"
     },
     {
       "id": "i125",
@@ -2732,7 +2856,8 @@
       "notes": [
         "A- Normal"
       ],
-      "rawText": "Q- Reason for the spillage of contrast (arrow)?\nA- Normal"
+      "rawText": "Q- Reason for the spillage of contrast (arrow)?\nA- Normal",
+      "system": "repro"
     },
     {
       "id": "i126",
@@ -2749,7 +2874,8 @@
       "notes": [
         "A- Interstitial fibrosis"
       ],
-      "rawText": "Q- Describe systemic sclerosis. What pulmonary finding?\nA- Interstitial fibrosis"
+      "rawText": "Q- Describe systemic sclerosis. What pulmonary finding?\nA- Interstitial fibrosis",
+      "system": "pulm"
     },
     {
       "id": "i127",
@@ -2766,7 +2892,8 @@
       "notes": [
         "A- Follicular lymphoma"
       ],
-      "rawText": "Q- Enlarged lymph node. Dx?\nA- Follicular lymphoma"
+      "rawText": "Q- Enlarged lymph node. Dx?\nA- Follicular lymphoma",
+      "system": "heme"
     },
     {
       "id": "i128",
@@ -2783,7 +2910,8 @@
       "notes": [
         "A- Langerhans cell histiocytosis"
       ],
-      "rawText": "Q- Young boy, lytic bone lesions. Dx?\nA- Langerhans cell histiocytosis"
+      "rawText": "Q- Young boy, lytic bone lesions. Dx?\nA- Langerhans cell histiocytosis",
+      "system": "heme"
     },
     {
       "id": "i129",
@@ -2800,7 +2928,8 @@
       "notes": [
         "A- Adrenal"
       ],
-      "rawText": "Q- Episodic headaches and hypertension (pheochromocytoma). Location of problem (arrow)?\nA- Adrenal"
+      "rawText": "Q- Episodic headaches and hypertension (pheochromocytoma). Location of problem (arrow)?\nA- Adrenal",
+      "system": "renal"
     },
     {
       "id": "i130",
@@ -2817,7 +2946,8 @@
       "notes": [
         "A- Pityriasis rosea"
       ],
-      "rawText": "Q- Itchy rash\nA- Pityriasis rosea"
+      "rawText": "Q- Itchy rash\nA- Pityriasis rosea",
+      "system": "derm"
     },
     {
       "id": "i131",
@@ -2832,7 +2962,8 @@
       "height": 544,
       "headline": "Photomicrograph of lung tissue from a patient with Chronic Granulomatous Disease",
       "notes": [],
-      "rawText": "Photomicrograph of lung tissue from a patient with Chronic Granulomatous\nDisease"
+      "rawText": "Photomicrograph of lung tissue from a patient with Chronic Granulomatous\nDisease",
+      "system": "pulm"
     },
     {
       "id": "i132",
@@ -2850,7 +2981,8 @@
         "- Gross image = dilated esophagus",
         "- Histo image = dilated submucosal venous plexus"
       ],
-      "rawText": "Esophageal varices d/t portal HTN :\n-\nGross image = dilated esophagus\n-\nHisto image = dilated submucosal venous plexus"
+      "rawText": "Esophageal varices d/t portal HTN :\n-\nGross image = dilated esophagus\n-\nHisto image = dilated submucosal venous plexus",
+      "system": "gi"
     },
     {
       "id": "i133",
@@ -2876,7 +3008,8 @@
           "blockQnum": 1,
           "era": "classic"
         }
-      ]
+      ],
+      "system": "neuro"
     },
     {
       "id": "i134",
@@ -2902,7 +3035,8 @@
           "blockQnum": 5,
           "era": "classic"
         }
-      ]
+      ],
+      "system": "micro"
     },
     {
       "id": "i135",
@@ -2919,7 +3053,8 @@
       "notes": [
         "Contrast with PML (bc HIV encephalopathy is more rapid)"
       ],
-      "rawText": "HIV encephalopathy. Image shows microglial nodules with multinucleated giant cells.\nContrast with PML (bc HIV encephalopathy is more rapid)"
+      "rawText": "HIV encephalopathy. Image shows microglial nodules with multinucleated giant cells.\nContrast with PML (bc HIV encephalopathy is more rapid)",
+      "system": "neuro"
     },
     {
       "id": "i136",
@@ -2936,7 +3071,8 @@
       "notes": [
         "- Inflammation causing fibrosis & calcification of heart valves (mitral)"
       ],
-      "rawText": "Rheumatic heart diseased/t acute rheumatic fever caused by recurrent Group A Strep\ninfection - present w mid diastolic murmur\n-\nInflammation causing fibrosis & calcification of heart valves (mitral)"
+      "rawText": "Rheumatic heart diseased/t acute rheumatic fever caused by recurrent Group A Strep\ninfection - present w mid diastolic murmur\n-\nInflammation causing fibrosis & calcification of heart valves (mitral)",
+      "system": "cardio"
     },
     {
       "id": "i137",
@@ -2954,7 +3090,8 @@
         "- Gross → central cavitation",
         "- Histo → polygonal cells with intercellular bridges, eosinophilic cytoplasm & keratin pearls & extensive necrosis"
       ],
-      "rawText": "Squamous cell carcinoma\n-\nGross → central cavitation\n-\nHisto → polygonal cells with intercellular bridges, eosinophilic cytoplasm &\nkeratin pearls & extensive necrosis"
+      "rawText": "Squamous cell carcinoma\n-\nGross → central cavitation\n-\nHisto → polygonal cells with intercellular bridges, eosinophilic cytoplasm &\nkeratin pearls & extensive necrosis",
+      "system": "pulm"
     },
     {
       "id": "i138",
@@ -2982,7 +3119,8 @@
           "blockQnum": 3,
           "era": "classic"
         }
-      ]
+      ],
+      "system": "gi"
     },
     {
       "id": "i139",
@@ -2997,7 +3135,8 @@
       "height": 511,
       "headline": "Perforated duodenal ulcer → air under diaphragm (pneumoperitoneum)",
       "notes": [],
-      "rawText": "Perforated duodenal ulcer → air under diaphragm (pneumoperitoneum)"
+      "rawText": "Perforated duodenal ulcer → air under diaphragm (pneumoperitoneum)",
+      "system": "gi"
     },
     {
       "id": "i140",
@@ -3012,7 +3151,8 @@
       "height": 516,
       "headline": "Lead poisoning (inhibition of ferrochelatase) → basophilic stippling on blood smear & ringed sideroblast within bone marrow.",
       "notes": [],
-      "rawText": "Lead poisoning ( inhibition of ferrochelatase ) →basophilic stippling on blood smear &\nringed sideroblast within bone marrow."
+      "rawText": "Lead poisoning ( inhibition of ferrochelatase ) →basophilic stippling on blood smear &\nringed sideroblast within bone marrow.",
+      "system": "heme"
     },
     {
       "id": "i141",
@@ -3038,7 +3178,8 @@
           "blockQnum": 12,
           "era": "new"
         }
-      ]
+      ],
+      "system": "gi"
     },
     {
       "id": "i142",
@@ -3058,7 +3199,8 @@
         "- C = patellar ligament",
         "- D = anterior cruciate ligament"
       ],
-      "rawText": "Posterior cruciate ligament → option E\nA = subcutaneous fat\nB = anterior aspect of medial femoral condyle\nC = patellar ligament\nD = anterior cruciate ligament"
+      "rawText": "Posterior cruciate ligament → option E\nA = subcutaneous fat\nB = anterior aspect of medial femoral condyle\nC = patellar ligament\nD = anterior cruciate ligament",
+      "system": "msk"
     },
     {
       "id": "i143",
@@ -3073,7 +3215,8 @@
       "height": 448,
       "headline": "Protease inhibitor deficiency → alpha-1 antitrypsin deficiency, inherited mutations in SERPINA1 gene",
       "notes": [],
-      "rawText": "Protease inhibitor deficiency → alpha-1 antitrypsin deficiency, inherited mutations in\nSERPINA1 gene"
+      "rawText": "Protease inhibitor deficiency → alpha-1 antitrypsin deficiency, inherited mutations in\nSERPINA1 gene",
+      "system": "pulm"
     },
     {
       "id": "i144",
@@ -3090,7 +3233,8 @@
       "notes": [
         "Another NBME has tricuspid but image is different so compare/contrast & don’t mix them up!"
       ],
-      "rawText": "Aortic valve\nAnother nbme has tricuspid but image is different so compare/contrast & don’t mix them\nup!"
+      "rawText": "Aortic valve\nAnother nbme has tricuspid but image is different so compare/contrast & don’t mix them\nup!",
+      "system": "cardio"
     },
     {
       "id": "i145",
@@ -3105,7 +3249,8 @@
       "height": 514,
       "headline": "Malassezia furfur",
       "notes": [],
-      "rawText": "Malassezia furfur"
+      "rawText": "Malassezia furfur",
+      "system": "micro"
     },
     {
       "id": "i146",
@@ -3120,7 +3265,8 @@
       "height": 494,
       "headline": "Immune thrombocytopenic Purpura",
       "notes": [],
-      "rawText": "Immune thrombocytopenic Purpura"
+      "rawText": "Immune thrombocytopenic Purpura",
+      "system": "heme"
     },
     {
       "id": "i147",
@@ -3135,7 +3281,8 @@
       "height": 551,
       "headline": "Testicular carcinoma → q asked where does it drain → para aortic (lumbar) lymph nodes",
       "notes": [],
-      "rawText": "Testicular carcinoma → q asked where does it drain → para aortic (lumbar) lymph nodes"
+      "rawText": "Testicular carcinoma → q asked where does it drain → para aortic (lumbar) lymph nodes",
+      "system": "repro"
     },
     {
       "id": "i148",
@@ -3152,7 +3299,8 @@
       "notes": [
         "Other carcinogens associated = phenacetin, cyclophosphamide & 2-naphthylamine (answer to this q)"
       ],
-      "rawText": "Papillary transitional cell carcinoma → common tumor of urinary tract, can\ndevelop in renal collecting tubules,pelvis, calyxes,urethra, or bladder bc they all\nhave the same embryolgical origin & same epithelium.Smoking is the biggest risk\nfactor\nOther carcinogens associated = phenacetin, cyclophosphamide & 2-napthylamine\n(answer to this q)"
+      "rawText": "Papillary transitional cell carcinoma → common tumor of urinary tract, can\ndevelop in renal collecting tubules,pelvis, calyxes,urethra, or bladder bc they all\nhave the same embryolgical origin & same epithelium.Smoking is the biggest risk\nfactor\nOther carcinogens associated = phenacetin, cyclophosphamide & 2-napthylamine\n(answer to this q)",
+      "system": "renal"
     },
     {
       "id": "i149",
@@ -3178,7 +3326,8 @@
           "blockQnum": 8,
           "era": "classic"
         }
-      ]
+      ],
+      "system": "derm"
     },
     {
       "id": "i150",
@@ -3204,7 +3353,8 @@
           "blockQnum": 9,
           "era": "classic"
         }
-      ]
+      ],
+      "system": "heme"
     },
     {
       "id": "i151",
@@ -3219,7 +3369,8 @@
       "height": 538,
       "headline": "Community acquired bacterial pneumonia, asked whats causing hypoxemia → pulmonary arterial blood traversing poorly aerated alveoli",
       "notes": [],
-      "rawText": "Community acquired bacterial pneumonia, asked whats causing hypoxemia →\npulmonary arterial blood traversing poorly aerated alveoli"
+      "rawText": "Community acquired bacterial pneumonia, asked whats causing hypoxemia →\npulmonary arterial blood traversing poorly aerated alveoli",
+      "system": "pulm"
     },
     {
       "id": "i152",
@@ -3236,7 +3387,8 @@
       "notes": [
         "NBME Explanation: Osteoporosis is a common condition that is characterized by the progressive loss of bone mineral density leading to decreased bone strength. This decreased bone mineral density often leads to fragility fractures, which can greatly decrease mobility and even increase the risk for death in elderly individuals. The disease classically affects postmenopausal women with inflammatory disorders, and individuals with metabolic or endocrine disorders such as hypercortisolism or long-term steroid use, as in this patient with chronic ulcerative colitis. Glucocorticoids significantly alter calcium metabolism by decreasing gastrointestinal calcium absorption, enhancing osteoclastogenesis, and inhibiting osteoblast differentiation. Primary prevention of osteoporosis is indicated in the setting of chronic glucocorticoid use to prevent premature, pathologic fragility fractures. Vitamin D and calcium are recommended for all patients at low risk for fracture. Patients at moderate to high risk for fracture are treated with calcium, vitamin D, and oral bisphosphonates, such as alendronate. Bisphosphonates have been shown to reduce fracture risk and increase bone density and are the mainstay of osteoporosis treatment and prevention in patients that are at moderate to high risk for fracture. In this case, this young patient sustained a fracture during exercise, which for most persons would not present high risk. Her x-ray shows compression fracture deformities of the lumbar spine, an uncommon injury in a young person, suggesting an underlying diagnosis of osteoporosis."
       ],
-      "rawText": "Osteoporosis\nNBME Explanation: Osteoporosis is a common condition that is characterized by the progressive loss of bone mineral density leading to decreased bone strength. This decreased bone mineral density often leads to fragility fractures, which can greatly decrease mobility and even increase the risk for death in elderly individuals. The disease classically affects postmenopausal women with inflammatory disorders, and individuals with metabolic or endocrine disorders such as hypercortisolism or long-term steroid use, as in this patient with chronic ulcerative colitis. Glucocorticoids significantly alter calcium metabolism by decreasing gastrointestinal calcium absorption, enhancing osteoclastogenesis, and inhibiting osteoblast differentiation. Primary prevention of osteoporosis is indicated in the setting of chronic glucocorticoid use to prevent premature, pathologic fragility fractures. Vitamin D and calcium are recommended for all patients at low risk for fracture. Patients at moderate to high risk for fracture are treated with calcium, vitamin D, and oral bisphosphonates, such as alendronate. Bisphosphonates have been shown to reduce fracture risk and increase bone density and are the mainstay of osteoporosis treatment and prevention in patients that are at moderate to high risk for fracture. In this case, this young patient sustained a fracture during exercise, which for most persons would not present high risk. Her x-ray shows compression fracture deformities of the lumbar spine, an uncommon injury in a young person, suggesting an underlying diagnosis of osteoporosis."
+      "rawText": "Osteoporosis\nNBME Explanation: Osteoporosis is a common condition that is characterized by the progressive loss of bone mineral density leading to decreased bone strength. This decreased bone mineral density often leads to fragility fractures, which can greatly decrease mobility and even increase the risk for death in elderly individuals. The disease classically affects postmenopausal women with inflammatory disorders, and individuals with metabolic or endocrine disorders such as hypercortisolism or long-term steroid use, as in this patient with chronic ulcerative colitis. Glucocorticoids significantly alter calcium metabolism by decreasing gastrointestinal calcium absorption, enhancing osteoclastogenesis, and inhibiting osteoblast differentiation. Primary prevention of osteoporosis is indicated in the setting of chronic glucocorticoid use to prevent premature, pathologic fragility fractures. Vitamin D and calcium are recommended for all patients at low risk for fracture. Patients at moderate to high risk for fracture are treated with calcium, vitamin D, and oral bisphosphonates, such as alendronate. Bisphosphonates have been shown to reduce fracture risk and increase bone density and are the mainstay of osteoporosis treatment and prevention in patients that are at moderate to high risk for fracture. In this case, this young patient sustained a fracture during exercise, which for most persons would not present high risk. Her x-ray shows compression fracture deformities of the lumbar spine, an uncommon injury in a young person, suggesting an underlying diagnosis of osteoporosis.",
+      "system": "msk"
     },
     {
       "id": "i153",
@@ -3251,7 +3403,8 @@
       "height": 439,
       "headline": "Leukemoid reaction",
       "notes": [],
-      "rawText": "Leukemoid reaction"
+      "rawText": "Leukemoid reaction",
+      "system": "heme"
     },
     {
       "id": "i154",
@@ -3277,7 +3430,8 @@
           "blockQnum": 5,
           "era": "classic"
         }
-      ]
+      ],
+      "system": "gi"
     },
     {
       "id": "i155",
@@ -3292,7 +3446,8 @@
       "height": 659,
       "headline": "Actinomyces israelii Gram positive branching filamentous rod, resembles fungi but is not, is a component of oral flora",
       "notes": [],
-      "rawText": "Actinomyces israelii Gram positive branching filamentous rod, resembles fungi but is not, is a\ncomponent of oral flora"
+      "rawText": "Actinomyces israelii Gram positive branching filamentous rod, resembles fungi but is not, is a\ncomponent of oral flora",
+      "system": "micro"
     },
     {
       "id": "i156",
@@ -3307,7 +3462,8 @@
       "height": 356,
       "headline": "Toxoplasma gondii",
       "notes": [],
-      "rawText": "Toxoplasma gondii"
+      "rawText": "Toxoplasma gondii",
+      "system": "micro"
     },
     {
       "id": "i157",
@@ -3322,7 +3478,8 @@
       "height": 260,
       "headline": "Cleft lip and palate (Multifactorial inheritance)",
       "notes": [],
-      "rawText": "Cleft lip and palate\n(Multifactorial inheritance)"
+      "rawText": "Cleft lip and palate\n(Multifactorial inheritance)",
+      "system": "genpath"
     },
     {
       "id": "i158",
@@ -3337,7 +3494,8 @@
       "height": 176,
       "headline": "Candida (Vignette mentions vaginal discharge)",
       "notes": [],
-      "rawText": "Candida (Vignette mentions\nvaginal discharge)"
+      "rawText": "Candida (Vignette mentions\nvaginal discharge)",
+      "system": "micro"
     },
     {
       "id": "i159",
@@ -3352,7 +3510,8 @@
       "height": 276,
       "headline": "Esophageal varices",
       "notes": [],
-      "rawText": "Esophageal varices"
+      "rawText": "Esophageal varices",
+      "system": "gi"
     },
     {
       "id": "i160",
@@ -3367,7 +3526,8 @@
       "height": 306,
       "headline": "Abnormality X will cause ataxic limb movements. Something to do with cerebellar vessels, probably related to telangiectasias or the Osler-Weber-Rendu syndrome",
       "notes": [],
-      "rawText": "Abnormality X will cause ataxic\nlimb movements. Something to\ndo with cerebellar vessels,\nprobably related to\ntelangiectasias or the Osler-\nWeber-Rendu syndrome"
+      "rawText": "Abnormality X will cause ataxic\nlimb movements. Something to\ndo with cerebellar vessels,\nprobably related to\ntelangiectasias or the Osler-\nWeber-Rendu syndrome",
+      "system": "neuro"
     },
     {
       "id": "i161",
@@ -3382,7 +3542,8 @@
       "height": 294,
       "headline": "Infantile hemangioma",
       "notes": [],
-      "rawText": "Infantile hemangioma"
+      "rawText": "Infantile hemangioma",
+      "system": "derm"
     },
     {
       "id": "i162",
@@ -3397,7 +3558,8 @@
       "height": 368,
       "headline": "Actinic keratosis. Prevent by sunscreen",
       "notes": [],
-      "rawText": "Actinic keratosis. Prevent by\nsunscreen"
+      "rawText": "Actinic keratosis. Prevent by\nsunscreen",
+      "system": "derm"
     },
     {
       "id": "i163",
@@ -3423,7 +3585,8 @@
           "blockQnum": 19,
           "era": "new"
         }
-      ]
+      ],
+      "system": "derm"
     },
     {
       "id": "i164",
@@ -3438,7 +3601,8 @@
       "height": 194,
       "headline": "Angiofibroma. Case of Tuberous Sclerosis",
       "notes": [],
-      "rawText": "Angiofibroma. Case of\nTuberous Sclerosis"
+      "rawText": "Angiofibroma. Case of\nTuberous Sclerosis",
+      "system": "derm"
     },
     {
       "id": "i165",
@@ -3453,7 +3617,8 @@
       "height": 404,
       "headline": "Gap Junction",
       "notes": [],
-      "rawText": "Gap Junction"
+      "rawText": "Gap Junction",
+      "system": "genpath"
     },
     {
       "id": "i166",
@@ -3468,7 +3633,8 @@
       "height": 336,
       "headline": "Aplastic Anemia",
       "notes": [],
-      "rawText": "Aplastic Anemia"
+      "rawText": "Aplastic Anemia",
+      "system": "heme"
     },
     {
       "id": "i167",
@@ -3483,7 +3649,8 @@
       "height": 384,
       "headline": "Asbestosis",
       "notes": [],
-      "rawText": "Asbestosis"
+      "rawText": "Asbestosis",
+      "system": "pulm"
     },
     {
       "id": "i168",
@@ -3509,7 +3676,8 @@
           "blockQnum": 14,
           "era": "classic"
         }
-      ]
+      ],
+      "system": "pulm"
     },
     {
       "id": "i169",
@@ -3524,7 +3692,8 @@
       "height": 310,
       "headline": "HPV Wart (Thickened stratum corneum and epidermis and vacuolated squamous cells)",
       "notes": [],
-      "rawText": "HPV Wart (Thickened stratum\ncorneum and epidermis and\nvacuolated squamous cells)"
+      "rawText": "HPV Wart (Thickened stratum\ncorneum and epidermis and\nvacuolated squamous cells)",
+      "system": "derm"
     },
     {
       "id": "i170",
@@ -3550,7 +3719,8 @@
           "blockQnum": 6,
           "era": "new"
         }
-      ]
+      ],
+      "system": "micro"
     },
     {
       "id": "i171",
@@ -3565,7 +3735,8 @@
       "height": 206,
       "headline": "Renal Infarct",
       "notes": [],
-      "rawText": "Renal Infarct"
+      "rawText": "Renal Infarct",
+      "system": "renal"
     },
     {
       "id": "i172",
@@ -3580,7 +3751,8 @@
       "height": 212,
       "headline": "Dementia -> Alzheimer’s dz",
       "notes": [],
-      "rawText": "Dementia -> Alzheimer’s dz"
+      "rawText": "Dementia -> Alzheimer’s dz",
+      "system": "neuro"
     },
     {
       "id": "i173",
@@ -3595,7 +3767,8 @@
       "height": 244,
       "headline": "Horseshoe kidney. Associated with NORMAL renal function (Asymptomatic)",
       "notes": [],
-      "rawText": "Horseshoe kidney. Associated\nwith NORMAL renal function\n(Asymptomatic)"
+      "rawText": "Horseshoe kidney. Associated\nwith NORMAL renal function\n(Asymptomatic)",
+      "system": "renal"
     },
     {
       "id": "i174",
@@ -3610,7 +3783,8 @@
       "height": 320,
       "headline": "PSGN",
       "notes": [],
-      "rawText": "PSGN"
+      "rawText": "PSGN",
+      "system": "renal"
     },
     {
       "id": "i175",
@@ -3625,7 +3799,8 @@
       "height": 216,
       "headline": "Opening into parotid duct gland",
       "notes": [],
-      "rawText": "Opening into parotid\nduct gland"
+      "rawText": "Opening into parotid\nduct gland",
+      "system": "gi"
     },
     {
       "id": "i176",
@@ -3640,7 +3815,8 @@
       "height": 312,
       "headline": "Pneumocystis Jirovecii",
       "notes": [],
-      "rawText": "Pneumocystis Jirovecii"
+      "rawText": "Pneumocystis Jirovecii",
+      "system": "micro"
     },
     {
       "id": "i177",
@@ -3655,7 +3831,8 @@
       "height": 228,
       "headline": "Q was testing pernicious anemia",
       "notes": [],
-      "rawText": "Q was testing pernicious\nanemia"
+      "rawText": "Q was testing pernicious\nanemia",
+      "system": "heme"
     },
     {
       "id": "i178",
@@ -3670,7 +3847,8 @@
       "height": 304,
       "headline": "Infectious mononucleosis",
       "notes": [],
-      "rawText": "Infectious mononucleosis"
+      "rawText": "Infectious mononucleosis",
+      "system": "micro"
     },
     {
       "id": "i179",
@@ -3685,7 +3863,8 @@
       "height": 340,
       "headline": "Nerve injured in X -> Dorsiflexion of the foot impaired",
       "notes": [],
-      "rawText": "Nerve injured in X ->\nDorsiflexion of the foot\nimpaired"
+      "rawText": "Nerve injured in X ->\nDorsiflexion of the foot\nimpaired",
+      "system": "msk"
     },
     {
       "id": "i180",
@@ -3717,7 +3896,8 @@
           "blockQnum": 6,
           "era": "classic"
         }
-      ]
+      ],
+      "system": "renal"
     },
     {
       "id": "i181",
@@ -3732,7 +3912,8 @@
       "height": 220,
       "headline": "Psoriasis = hyperplasia of epidermis",
       "notes": [],
-      "rawText": "Psoriasis = hyperplasia\nof epidermis"
+      "rawText": "Psoriasis = hyperplasia\nof epidermis",
+      "system": "derm"
     },
     {
       "id": "i182",
@@ -3747,7 +3928,8 @@
       "height": 206,
       "headline": "Enterobius Vermicularis pinworm. This is from cellophane tape test from perirectal region. You treat by mebendazole",
       "notes": [],
-      "rawText": "Enterobius Vermicularis\npinworm. This is from\ncellophane tape test from\nperirectal region. You\ntreat by mebendazole"
+      "rawText": "Enterobius Vermicularis\npinworm. This is from\ncellophane tape test from\nperirectal region. You\ntreat by mebendazole",
+      "system": "micro"
     },
     {
       "id": "i183",
@@ -3762,7 +3944,8 @@
       "height": 278,
       "headline": "Cystic fibrosis ->> bronchiectasis",
       "notes": [],
-      "rawText": "Cystic fibrosis ->> bronchiectasis"
+      "rawText": "Cystic fibrosis ->> bronchiectasis",
+      "system": "pulm"
     },
     {
       "id": "i184",
@@ -3777,7 +3960,8 @@
       "height": 262,
       "headline": "Cryptococcus neoformans",
       "notes": [],
-      "rawText": "Cryptococcus neoformans"
+      "rawText": "Cryptococcus neoformans",
+      "system": "micro"
     },
     {
       "id": "i185",
@@ -3792,7 +3976,8 @@
       "height": 198,
       "headline": "Lenticulostriate artery hemorrhage",
       "notes": [],
-      "rawText": "Lenticulostriate artery\nhemorrhage"
+      "rawText": "Lenticulostriate artery\nhemorrhage",
+      "system": "neuro"
     },
     {
       "id": "i186",
@@ -3807,7 +3992,8 @@
       "height": 318,
       "headline": "Medial meniscus",
       "notes": [],
-      "rawText": "Medial meniscus"
+      "rawText": "Medial meniscus",
+      "system": "msk"
     },
     {
       "id": "i187",
@@ -3822,7 +4008,8 @@
       "height": 280,
       "headline": "Multiple Myeloma",
       "notes": [],
-      "rawText": "Multiple Myeloma"
+      "rawText": "Multiple Myeloma",
+      "system": "heme"
     },
     {
       "id": "i188",
@@ -3837,7 +4024,8 @@
       "height": 390,
       "headline": "Neisseria gonorrhoeae",
       "notes": [],
-      "rawText": "Neisseria gonorrhoeae"
+      "rawText": "Neisseria gonorrhoeae",
+      "system": "micro"
     },
     {
       "id": "i189",
@@ -3852,7 +4040,8 @@
       "height": 78,
       "headline": "3rd degree AV Block",
       "notes": [],
-      "rawText": "3rd degree AV\nBlock"
+      "rawText": "3rd degree AV\nBlock",
+      "system": "cardio"
     },
     {
       "id": "i190",
@@ -3878,7 +4067,8 @@
           "blockQnum": 11,
           "era": "new"
         }
-      ]
+      ],
+      "system": "gi"
     },
     {
       "id": "i191",
@@ -3893,7 +4083,8 @@
       "height": 166,
       "headline": "Macular degeneration",
       "notes": [],
-      "rawText": "Macular degeneration"
+      "rawText": "Macular degeneration",
+      "system": "neuro"
     },
     {
       "id": "i192",
@@ -3908,7 +4099,8 @@
       "height": 350,
       "headline": "Trichophyton rubrum ->> tinea pedis ->> treat by miconazole",
       "notes": [],
-      "rawText": "Trichophyton rubrum ->>\ntinea pedis ->> treat by\nmiconazole"
+      "rawText": "Trichophyton rubrum ->>\ntinea pedis ->> treat by\nmiconazole",
+      "system": "micro"
     },
     {
       "id": "i193",
@@ -3934,7 +4126,8 @@
           "blockQnum": 23,
           "era": "new"
         }
-      ]
+      ],
+      "system": "renal"
     },
     {
       "id": "i194",
@@ -3960,7 +4153,8 @@
           "blockQnum": 20,
           "era": "new"
         }
-      ]
+      ],
+      "system": "micro"
     },
     {
       "id": "i195",
@@ -3975,7 +4169,8 @@
       "height": 248,
       "headline": "Disease that will affect the primary function of this tissue in the pic ->> lobar pneumonia",
       "notes": [],
-      "rawText": "Disease that will\naffect the primary\nfunction of this tissue\nin the pic ->> lobar\npneumonia"
+      "rawText": "Disease that will\naffect the primary\nfunction of this tissue\nin the pic ->> lobar\npneumonia",
+      "system": "pulm"
     },
     {
       "id": "i196",
@@ -3990,7 +4185,8 @@
       "height": 344,
       "headline": "Renal insufficiency and this structure on urinalysis ->> PSGN",
       "notes": [],
-      "rawText": "Renal insufficiency\nand this structure on\nurinalysis ->> PSGN"
+      "rawText": "Renal insufficiency\nand this structure on\nurinalysis ->> PSGN",
+      "system": "renal"
     },
     {
       "id": "i197",
@@ -4005,7 +4201,8 @@
       "height": 346,
       "headline": "Right ureteral obstruction",
       "notes": [],
-      "rawText": "Right ureteral obstruction"
+      "rawText": "Right ureteral obstruction",
+      "system": "renal"
     },
     {
       "id": "i198",
@@ -4031,7 +4228,8 @@
           "blockQnum": 4,
           "era": "new"
         }
-      ]
+      ],
+      "system": "gi"
     },
     {
       "id": "i199",
@@ -4046,7 +4244,8 @@
       "height": 280,
       "headline": "Burkitt’s Lymphoma",
       "notes": [],
-      "rawText": "Burkitt’s Lymphoma"
+      "rawText": "Burkitt’s Lymphoma",
+      "system": "heme"
     },
     {
       "id": "i200",
@@ -4061,7 +4260,8 @@
       "height": 304,
       "headline": "Subdural Hematoma",
       "notes": [],
-      "rawText": "Subdural Hematoma"
+      "rawText": "Subdural Hematoma",
+      "system": "neuro"
     },
     {
       "id": "i201",
@@ -4093,7 +4293,8 @@
           "blockQnum": 11,
           "era": "new"
         }
-      ]
+      ],
+      "system": "renal"
     },
     {
       "id": "i202",
@@ -4108,7 +4309,8 @@
       "height": 244,
       "headline": "Thymus in 3-yr-old. Can be seen in Wilms tumor",
       "notes": [],
-      "rawText": "Thymus in 3-yr-old. Can\nbe seen in Wilms tumor"
+      "rawText": "Thymus in 3-yr-old. Can\nbe seen in Wilms tumor",
+      "system": "genpath"
     },
     {
       "id": "i203",
@@ -4123,7 +4325,8 @@
       "height": 484,
       "headline": "Osteomyelitis in right thumb (arrow) -> Affect Flexor Pollicis Longus tendon",
       "notes": [],
-      "rawText": "Osteomyelitis in right\nthumb (arrow) -> Affect\nFlexor Pollicis Longus\ntendon"
+      "rawText": "Osteomyelitis in right\nthumb (arrow) -> Affect\nFlexor Pollicis Longus\ntendon",
+      "system": "msk"
     },
     {
       "id": "i204",
@@ -4138,7 +4341,8 @@
       "height": 526,
       "headline": "Axillary nerve injured in this picture",
       "notes": [],
-      "rawText": "Axillary nerve injured in this picture"
+      "rawText": "Axillary nerve injured in this picture",
+      "system": "msk"
     },
     {
       "id": "i205",
@@ -4153,7 +4357,8 @@
       "height": 352,
       "headline": "Pinealoma",
       "notes": [],
-      "rawText": "Pinealoma"
+      "rawText": "Pinealoma",
+      "system": "neuro"
     },
     {
       "id": "i206",
@@ -4168,7 +4373,8 @@
       "height": 304,
       "headline": "HHV-8 in HIV (lesion biopsy from forehead lesion)",
       "notes": [],
-      "rawText": "HHV-8 in HIV (lesion\nbiopsy from forehead\nlesion)"
+      "rawText": "HHV-8 in HIV (lesion\nbiopsy from forehead\nlesion)",
+      "system": "micro"
     },
     {
       "id": "i207",
@@ -4183,7 +4389,8 @@
       "height": 368,
       "headline": "Cutaneous Sarcoidosis manifestation. Vignette gives you hilar lymphadenopathy",
       "notes": [],
-      "rawText": "Cutaneous Sarcoidosis\nmanifestation. Vignette\ngives you hilar\nlymphadenopathy"
+      "rawText": "Cutaneous Sarcoidosis\nmanifestation. Vignette\ngives you hilar\nlymphadenopathy",
+      "system": "derm"
     },
     {
       "id": "i208",
@@ -4209,7 +4416,8 @@
           "blockQnum": 15,
           "era": "new"
         }
-      ]
+      ],
+      "system": "genpath"
     },
     {
       "id": "i209",
@@ -4224,7 +4432,8 @@
       "height": 368,
       "headline": "Gap junctions",
       "notes": [],
-      "rawText": "Gap junctions"
+      "rawText": "Gap junctions",
+      "system": "genpath"
     },
     {
       "id": "i210",
@@ -4239,7 +4448,8 @@
       "height": 300,
       "headline": "Lab that will show earliest response after treatment for this -> reticulocyte count",
       "notes": [],
-      "rawText": "Lab that will show\nearliest response\nafter treatment\nfor this ->\nreticulocyte count"
+      "rawText": "Lab that will show\nearliest response\nafter treatment\nfor this ->\nreticulocyte count",
+      "system": "heme"
     },
     {
       "id": "i211",
@@ -4254,7 +4464,8 @@
       "height": 274,
       "headline": "The legendary photo of Coxsackie virus infection (HFMD).",
       "notes": [],
-      "rawText": "The legendary photo\nof Coxsackie virus\ninfection (HFMD)."
+      "rawText": "The legendary photo\nof Coxsackie virus\ninfection (HFMD).",
+      "system": "micro"
     },
     {
       "id": "i212",
@@ -4269,7 +4480,8 @@
       "height": 360,
       "headline": "Potter Syndrome",
       "notes": [],
-      "rawText": "Pottery Syndrome"
+      "rawText": "Pottery Syndrome",
+      "system": "renal"
     },
     {
       "id": "i213",
@@ -4284,7 +4496,8 @@
       "height": 556,
       "headline": "Crohn’s dz",
       "notes": [],
-      "rawText": "Crohn’s dz"
+      "rawText": "Crohn’s dz",
+      "system": "gi"
     },
     {
       "id": "i214",
@@ -4299,7 +4512,8 @@
       "height": 182,
       "headline": "Atrial flutter",
       "notes": [],
-      "rawText": "Atrial flutter"
+      "rawText": "Atrial flutter",
+      "system": "cardio"
     },
     {
       "id": "i215",
@@ -4314,7 +4528,8 @@
       "height": 458,
       "headline": "Pseudomonas aeruginosa (Culture at autopsy of this bronchiectasis)",
       "notes": [],
-      "rawText": "Pseudomonas aeruginosa\n(Culture at autopsy of this\nbronchiectasis)"
+      "rawText": "Pseudomonas aeruginosa\n(Culture at autopsy of this\nbronchiectasis)",
+      "system": "micro"
     },
     {
       "id": "i216",
@@ -4340,7 +4555,8 @@
           "blockQnum": 2,
           "era": "classic"
         }
-      ]
+      ],
+      "system": "pulm"
     },
     {
       "id": "i217",
@@ -4355,7 +4571,8 @@
       "height": 444,
       "headline": "Emphysema",
       "notes": [],
-      "rawText": "Emphysema"
+      "rawText": "Emphysema",
+      "system": "pulm"
     },
     {
       "id": "i218",
@@ -4370,7 +4587,8 @@
       "height": 482,
       "headline": "Monochorionic monoamniotic",
       "notes": [],
-      "rawText": "Monochorionic\nmonoamniotic"
+      "rawText": "Monochorionic\nmonoamniotic",
+      "system": "genpath"
     },
     {
       "id": "i219",
@@ -4385,7 +4603,8 @@
       "height": 242,
       "headline": "Mass resected from head of pancreas ->> the patient has gastrinoma",
       "notes": [],
-      "rawText": "Mass resected from\nhead of pancreas ->>\nthe patient has\ngastrinoma"
+      "rawText": "Mass resected from\nhead of pancreas ->>\nthe patient has\ngastrinoma",
+      "system": "gi"
     },
     {
       "id": "i220",
@@ -4443,7 +4662,8 @@
           "blockQnum": 5,
           "era": "classic"
         }
-      ]
+      ],
+      "system": "renal"
     },
     {
       "id": "i221",
@@ -4458,7 +4678,8 @@
       "height": 328,
       "headline": "Nodular glomerulosclerosis (Diabetic)",
       "notes": [],
-      "rawText": "Nodular glomerulosclerosis\n(Diabetic)"
+      "rawText": "Nodular glomerulosclerosis\n(Diabetic)",
+      "system": "renal"
     },
     {
       "id": "i222",
@@ -4473,7 +4694,8 @@
       "height": 334,
       "headline": "From esophagus ->> adenocarcinoma",
       "notes": [],
-      "rawText": "From esophagus ->>\nadenocarcinoma"
+      "rawText": "From esophagus ->>\nadenocarcinoma",
+      "system": "gi"
     },
     {
       "id": "i223",
@@ -4488,7 +4710,8 @@
       "height": 278,
       "headline": "Crohn’s dz",
       "notes": [],
-      "rawText": "Crohn’s dz"
+      "rawText": "Crohn’s dz",
+      "system": "gi"
     },
     {
       "id": "i224",
@@ -4503,7 +4726,8 @@
       "height": 232,
       "headline": "Caused by systemic HTN",
       "notes": [],
-      "rawText": "Caused by\nsystemic HTN"
+      "rawText": "Caused by\nsystemic HTN",
+      "system": "cardio"
     },
     {
       "id": "i225",
@@ -4518,7 +4742,8 @@
       "height": 234,
       "headline": "Coagulative necrosis",
       "notes": [],
-      "rawText": "Coagulative necrosis"
+      "rawText": "Coagulative necrosis",
+      "system": "genpath"
     },
     {
       "id": "i226",
@@ -4533,7 +4758,8 @@
       "height": 256,
       "headline": "Malaria",
       "notes": [],
-      "rawText": "Malaria"
+      "rawText": "Malaria",
+      "system": "micro"
     },
     {
       "id": "i227",
@@ -4548,7 +4774,8 @@
       "height": 250,
       "headline": "Problem with collagen synthesis (man with bleeding gums, loose teeth, bruises on legs). Vit C deficiency",
       "notes": [],
-      "rawText": "Problem with collagen\nsynthesis (man with\nbleeding gums, loose\nteeth, bruises on legs).\nVit C deficiency"
+      "rawText": "Problem with collagen\nsynthesis (man with\nbleeding gums, loose\nteeth, bruises on legs).\nVit C deficiency",
+      "system": "endo"
     },
     {
       "id": "i228",
@@ -4563,7 +4790,8 @@
       "height": 226,
       "headline": "Invasion of submucosa and muscular layer by malignant neoplasm in colon",
       "notes": [],
-      "rawText": "Invasion of submucosa\nand muscular layer by\nmalignant neoplasm in\ncolon"
+      "rawText": "Invasion of submucosa\nand muscular layer by\nmalignant neoplasm in\ncolon",
+      "system": "gi"
     },
     {
       "id": "i229",
@@ -4578,7 +4806,8 @@
       "height": 250,
       "headline": "Epidural hematoma. This pic sucks, but vignette helps",
       "notes": [],
-      "rawText": "Epidural hematoma.\nThis pic sucks, but\nvignette helps"
+      "rawText": "Epidural hematoma.\nThis pic sucks, but\nvignette helps",
+      "system": "neuro"
     },
     {
       "id": "i230",
@@ -4593,7 +4822,8 @@
       "height": 362,
       "headline": "Molluscum Bodies",
       "notes": [],
-      "rawText": "Molluscum Bodies"
+      "rawText": "Molluscum Bodies",
+      "system": "micro"
     },
     {
       "id": "i231",
@@ -4608,7 +4838,8 @@
       "height": 202,
       "headline": "Papilledema",
       "notes": [],
-      "rawText": "Papilledema"
+      "rawText": "Papilledema",
+      "system": "neuro"
     },
     {
       "id": "i232",
@@ -4623,7 +4854,8 @@
       "height": 306,
       "headline": "Radial nerve at greatest risk of injury here",
       "notes": [],
-      "rawText": "Radial nerve at greatest risk\nof injury here"
+      "rawText": "Radial nerve at greatest risk\nof injury here",
+      "system": "msk"
     },
     {
       "id": "i233",
@@ -4638,7 +4870,8 @@
       "height": 902,
       "headline": "Primordial germ cell migration defect. This is the legendary pic of sacrococcygeal teratoma",
       "notes": [],
-      "rawText": "Primordial germ cell\nmigration defect. This is the\nlegendary pic of\nsacrococcygeal teratoma"
+      "rawText": "Primordial germ cell\nmigration defect. This is the\nlegendary pic of\nsacrococcygeal teratoma",
+      "system": "repro"
     },
     {
       "id": "i234",
@@ -4653,7 +4886,8 @@
       "height": 566,
       "headline": "Parvovirus B19. This is from BM smear.",
       "notes": [],
-      "rawText": "Parvovirus B19. This is from\nBM smear."
+      "rawText": "Parvovirus B19. This is from\nBM smear.",
+      "system": "micro"
     },
     {
       "id": "i235",
@@ -4668,7 +4902,8 @@
       "height": 474,
       "headline": "Left Pneumothorax",
       "notes": [],
-      "rawText": "Left Pneumothorax"
+      "rawText": "Left Pneumothorax",
+      "system": "pulm"
     },
     {
       "id": "i236",
@@ -4683,7 +4918,8 @@
       "height": 352,
       "headline": "Neonatal respiratory distress syndrome",
       "notes": [],
-      "rawText": "Neonatal respiratory\ndistress syndrome"
+      "rawText": "Neonatal respiratory\ndistress syndrome",
+      "system": "pulm"
     },
     {
       "id": "i237",
@@ -4698,7 +4934,8 @@
       "height": 412,
       "headline": "Membranous nephropathy (Spike and dome)",
       "notes": [],
-      "rawText": "Membranous nephropathy\n(Spike and dome)"
+      "rawText": "Membranous nephropathy\n(Spike and dome)",
+      "system": "renal"
     },
     {
       "id": "i238",
@@ -4713,7 +4950,8 @@
       "height": 458,
       "headline": "Ossification of MCL",
       "notes": [],
-      "rawText": "Ossification of MCL"
+      "rawText": "Ossification of MCL",
+      "system": "msk"
     },
     {
       "id": "i239",
@@ -4728,7 +4966,8 @@
       "height": 172,
       "headline": "Molluscum Contagiosum",
       "notes": [],
-      "rawText": "Molluscum Contagiosum"
+      "rawText": "Molluscum Contagiosum",
+      "system": "micro"
     },
     {
       "id": "i240",
@@ -4743,7 +4982,8 @@
       "height": 242,
       "headline": "This mass will be causing hearing loss.",
       "notes": [],
-      "rawText": "This mass will be\ncausing hearing loss."
+      "rawText": "This mass will be\ncausing hearing loss.",
+      "system": "neuro"
     },
     {
       "id": "i241",
@@ -4758,7 +4998,8 @@
       "height": 302,
       "headline": "Patient at risk of choriocarcinoma. Complete Hydatidiform mole",
       "notes": [],
-      "rawText": "Patient at risk of\nchoriocarcinoma.\nComplete Hydatidiform\nmole"
+      "rawText": "Patient at risk of\nchoriocarcinoma.\nComplete Hydatidiform\nmole",
+      "system": "repro"
     },
     {
       "id": "i242",
@@ -4790,7 +5031,8 @@
           "blockQnum": 17,
           "era": "new"
         }
-      ]
+      ],
+      "system": "renal"
     },
     {
       "id": "i243",
@@ -4805,7 +5047,8 @@
       "height": 426,
       "headline": "Strep Pneumonia",
       "notes": [],
-      "rawText": "Strep Pneumonia"
+      "rawText": "Strep Pneumonia",
+      "system": "micro"
     },
     {
       "id": "i244",
@@ -4831,7 +5074,8 @@
           "blockQnum": 20,
           "era": "new"
         }
-      ]
+      ],
+      "system": "renal"
     },
     {
       "id": "i245",
@@ -4846,7 +5090,8 @@
       "height": 312,
       "headline": "Urothelial cancer",
       "notes": [],
-      "rawText": "Urothelial cancer"
+      "rawText": "Urothelial cancer",
+      "system": "renal"
     },
     {
       "id": "i246",
@@ -4861,7 +5106,8 @@
       "height": 424,
       "headline": "Oral Thrush -> Candida",
       "notes": [],
-      "rawText": "Oral Thrush -> Candida"
+      "rawText": "Oral Thrush -> Candida",
+      "system": "micro"
     },
     {
       "id": "i247",
@@ -4887,7 +5133,8 @@
           "blockQnum": 18,
           "era": "new"
         }
-      ]
+      ],
+      "system": "neuro"
     },
     {
       "id": "i248",
@@ -4902,7 +5149,8 @@
       "height": 360,
       "headline": "External Hemorrhoids. Vignette tells patient feels pain",
       "notes": [],
-      "rawText": "External\nHemorrhoids.\nVignette tells\npatient feels pain"
+      "rawText": "External\nHemorrhoids.\nVignette tells\npatient feels pain",
+      "system": "gi"
     },
     {
       "id": "i249",
@@ -4928,7 +5176,8 @@
           "blockQnum": 4,
           "era": "new"
         }
-      ]
+      ],
+      "system": "micro"
     },
     {
       "id": "i250",
@@ -4954,7 +5203,8 @@
           "blockQnum": 16,
           "era": "new"
         }
-      ]
+      ],
+      "system": "neuro"
     },
     {
       "id": "i251",
@@ -4969,7 +5219,8 @@
       "height": 302,
       "headline": "Liver cirrhosis",
       "notes": [],
-      "rawText": "Liver cirrhosis"
+      "rawText": "Liver cirrhosis",
+      "system": "gi"
     },
     {
       "id": "i252",
@@ -4995,7 +5246,8 @@
           "blockQnum": 26,
           "era": "new"
         }
-      ]
+      ],
+      "system": "micro"
     },
     {
       "id": "i253",
@@ -5021,7 +5273,8 @@
           "blockQnum": 20,
           "era": "new"
         }
-      ]
+      ],
+      "system": "heme"
     },
     {
       "id": "i254",
@@ -5036,7 +5289,8 @@
       "height": 292,
       "headline": "Which valve is replaced here -> Tricuspid",
       "notes": [],
-      "rawText": "Which valve is\nreplaced here ->\nTricuspid"
+      "rawText": "Which valve is\nreplaced here ->\nTricuspid",
+      "system": "cardio"
     },
     {
       "id": "i255",
@@ -5051,7 +5305,8 @@
       "height": 214,
       "headline": "Chancre -> Syphilis",
       "notes": [],
-      "rawText": "Chancre -> Syphilis"
+      "rawText": "Chancre -> Syphilis",
+      "system": "micro"
     },
     {
       "id": "i256",
@@ -5066,7 +5321,8 @@
       "height": 222,
       "headline": "Defect in fibrillar collagen synthesis",
       "notes": [],
-      "rawText": "Defect in fibrillar\ncollagen synthesis"
+      "rawText": "Defect in fibrillar\ncollagen synthesis",
+      "system": "genpath"
     },
     {
       "id": "i257",
@@ -5081,7 +5337,8 @@
       "height": 414,
       "headline": "Neisseria Meningitidis/gonorrhea",
       "notes": [],
-      "rawText": "Neisseria Meningitidis/gonorrhea"
+      "rawText": "Neisseria Meningitidis/gonorrhea",
+      "system": "micro"
     },
     {
       "id": "i258",
@@ -5096,7 +5353,8 @@
       "height": 516,
       "headline": "Uterine Leiomyoma",
       "notes": [],
-      "rawText": "Uterine Leiomyoma"
+      "rawText": "Uterine Leiomyoma",
+      "system": "repro"
     },
     {
       "id": "i259",
@@ -5122,7 +5380,8 @@
           "blockQnum": 13,
           "era": "new"
         }
-      ]
+      ],
+      "system": "gi"
     },
     {
       "id": "i260",
@@ -5137,7 +5396,8 @@
       "height": 274,
       "headline": "RCC",
       "notes": [],
-      "rawText": "RCC"
+      "rawText": "RCC",
+      "system": "renal"
     },
     {
       "id": "i261",
@@ -5152,7 +5412,8 @@
       "height": 318,
       "headline": "Cutaneous larva migrans -> Ancylostoma sp, Necator americanus (hookworms)",
       "notes": [],
-      "rawText": "Cutaneous larva migrans\n-> Ancylostoma sp,\nNecator americanus\n(hookworms)"
+      "rawText": "Cutaneous larva migrans\n-> Ancylostoma sp,\nNecator americanus\n(hookworms)",
+      "system": "micro"
     },
     {
       "id": "i262",
@@ -5167,7 +5428,8 @@
       "height": 430,
       "headline": "Cryptococcus",
       "notes": [],
-      "rawText": "Cryptococcus"
+      "rawText": "Cryptococcus",
+      "system": "micro"
     },
     {
       "id": "i263",
@@ -5182,7 +5444,8 @@
       "height": 186,
       "headline": "SLE",
       "notes": [],
-      "rawText": "SLE"
+      "rawText": "SLE",
+      "system": "msk"
     },
     {
       "id": "i264",
@@ -5197,7 +5460,8 @@
       "height": 288,
       "headline": "Lesion in vocal cords -> Squamous cell carcinoma",
       "notes": [],
-      "rawText": "Lesion in vocal\ncords ->\nSquamous cell\ncarcinoma"
+      "rawText": "Lesion in vocal\ncords ->\nSquamous cell\ncarcinoma",
+      "system": "pulm"
     },
     {
       "id": "i265",
@@ -5212,7 +5476,8 @@
       "height": 456,
       "headline": "Chronic Graft rejection",
       "notes": [],
-      "rawText": "Chronic Graft rejection"
+      "rawText": "Chronic Graft rejection",
+      "system": "renal"
     },
     {
       "id": "i266",
@@ -5238,7 +5503,8 @@
           "blockQnum": 25,
           "era": "new"
         }
-      ]
+      ],
+      "system": "gi"
     },
     {
       "id": "i267",
@@ -5264,7 +5530,8 @@
           "blockQnum": 17,
           "era": "new"
         }
-      ]
+      ],
+      "system": "cardio"
     },
     {
       "id": "i268",
@@ -5279,7 +5546,8 @@
       "height": 274,
       "headline": "Chest tube inserted through serratus anterior",
       "notes": [],
-      "rawText": "Chest tube inserted\nthrough serratus\nanterior"
+      "rawText": "Chest tube inserted\nthrough serratus\nanterior",
+      "system": "pulm"
     },
     {
       "id": "i269",
@@ -5305,7 +5573,8 @@
           "blockQnum": 10,
           "era": "new"
         }
-      ]
+      ],
+      "system": "msk"
     },
     {
       "id": "i270",
@@ -5320,7 +5589,8 @@
       "height": 220,
       "headline": "Vascular malformation (AVMs)",
       "notes": [],
-      "rawText": "Vascular malformation\n(AVMs)"
+      "rawText": "Vascular malformation\n(AVMs)",
+      "system": "neuro"
     },
     {
       "id": "i271",
@@ -5335,7 +5605,8 @@
       "height": 334,
       "headline": "Malformation of paramesonephric ducts -> Unicornuate uterus",
       "notes": [],
-      "rawText": "Malformation of\nparamesonephric ducts -\n> Unicornuate uterus"
+      "rawText": "Malformation of\nparamesonephric ducts -\n> Unicornuate uterus",
+      "system": "repro"
     },
     {
       "id": "i272",
@@ -5350,7 +5621,8 @@
       "height": 300,
       "headline": "Listeria. Vignette about pregnant woman",
       "notes": [],
-      "rawText": "Listeria. Vignette about\npregnant woman"
+      "rawText": "Listeria. Vignette about\npregnant woman",
+      "system": "micro"
     },
     {
       "id": "i273",
@@ -5365,7 +5637,8 @@
       "height": 304,
       "headline": "Multiple myeloma",
       "notes": [],
-      "rawText": "Multiple myeloma"
+      "rawText": "Multiple myeloma",
+      "system": "heme"
     },
     {
       "id": "i274",
@@ -5380,7 +5653,8 @@
       "height": 340,
       "headline": "Subarachnoid hemorrhage",
       "notes": [],
-      "rawText": "Subarachnoid hemorrhage"
+      "rawText": "Subarachnoid hemorrhage",
+      "system": "neuro"
     },
     {
       "id": "i275",
@@ -5395,7 +5669,8 @@
       "height": 254,
       "headline": "Paraganglioma -> In bifurcation of carotid arteries",
       "notes": [],
-      "rawText": "Paraganglioma -> In\nbifurcation of carotid\narteries"
+      "rawText": "Paraganglioma -> In\nbifurcation of carotid\narteries",
+      "system": "cardio"
     },
     {
       "id": "i276",
@@ -5410,7 +5685,8 @@
       "height": 394,
       "headline": "Pneumocystis Jirovecii",
       "notes": [],
-      "rawText": "Pneumocystis Jirovecii"
+      "rawText": "Pneumocystis Jirovecii",
+      "system": "micro"
     },
     {
       "id": "i277",
@@ -5425,7 +5701,8 @@
       "height": 268,
       "headline": "Dermatitis Herpetiformis",
       "notes": [],
-      "rawText": "Dermatitis Herpetiformis"
+      "rawText": "Dermatitis Herpetiformis",
+      "system": "derm"
     },
     {
       "id": "i278",
@@ -5440,7 +5717,8 @@
       "height": 290,
       "headline": "Sickle cell dz",
       "notes": [],
-      "rawText": "Sickle cell dz"
+      "rawText": "Sickle cell dz",
+      "system": "heme"
     },
     {
       "id": "i279",
@@ -5455,7 +5733,8 @@
       "height": 204,
       "headline": "Contact Dermatitis",
       "notes": [],
-      "rawText": "Contact Dermatitis"
+      "rawText": "Contact Dermatitis",
+      "system": "derm"
     },
     {
       "id": "i280",
@@ -5470,7 +5749,8 @@
       "height": 314,
       "headline": "Multiple myeloma",
       "notes": [],
-      "rawText": "Multiple myeloma"
+      "rawText": "Multiple myeloma",
+      "system": "heme"
     },
     {
       "id": "i281",
@@ -5485,7 +5765,8 @@
       "height": 532,
       "headline": "Action of pancreatic enzymes on adipose tissue",
       "notes": [],
-      "rawText": "Action of pancreatic\nenzymes on adipose\ntissue"
+      "rawText": "Action of pancreatic\nenzymes on adipose\ntissue",
+      "system": "gi"
     },
     {
       "id": "i282",
@@ -5500,7 +5781,8 @@
       "height": 374,
       "headline": "Ectopic pregnancy",
       "notes": [],
-      "rawText": "Ectopic pregnancy"
+      "rawText": "Ectopic pregnancy",
+      "system": "repro"
     },
     {
       "id": "i283",
@@ -5526,7 +5808,8 @@
           "blockQnum": 24,
           "era": "new"
         }
-      ]
+      ],
+      "system": "gi"
     },
     {
       "id": "i284",
@@ -5558,7 +5841,8 @@
           "blockQnum": 4,
           "era": "classic"
         }
-      ]
+      ],
+      "system": "renal"
     },
     {
       "id": "i285",
@@ -5573,7 +5857,8 @@
       "height": 208,
       "headline": "Schistosoma mansoni",
       "notes": [],
-      "rawText": "Schistosoma mansoni"
+      "rawText": "Schistosoma mansoni",
+      "system": "micro"
     },
     {
       "id": "i286",
@@ -5588,7 +5873,8 @@
       "height": 292,
       "headline": "Candida (budding)",
       "notes": [],
-      "rawText": "Candida (budding)"
+      "rawText": "Candida (budding)",
+      "system": "micro"
     },
     {
       "id": "i287",
@@ -5614,7 +5900,8 @@
           "blockQnum": 8,
           "era": "new"
         }
-      ]
+      ],
+      "system": "gi"
     },
     {
       "id": "i288",
@@ -5629,7 +5916,8 @@
       "height": 252,
       "headline": "Klinefelter’s syndrome (testicular atrophy) -> you can’t visualize any spermatogonia",
       "notes": [],
-      "rawText": "Klinefelter’s\nsyndrome (testicular\natrophy) -> you can’t\nvisualize any\nspermatogonia"
+      "rawText": "Klinefelter’s\nsyndrome (testicular\natrophy) -> you can’t\nvisualize any\nspermatogonia",
+      "system": "repro"
     },
     {
       "id": "i289",
@@ -5655,7 +5943,8 @@
           "blockQnum": 4,
           "era": "new"
         }
-      ]
+      ],
+      "system": "micro"
     },
     {
       "id": "i290",
@@ -5670,7 +5959,8 @@
       "height": 342,
       "headline": "Epidural Hematoma",
       "notes": [],
-      "rawText": "Epidural Hematoma"
+      "rawText": "Epidural Hematoma",
+      "system": "neuro"
     },
     {
       "id": "i291",
@@ -5685,7 +5975,8 @@
       "height": 214,
       "headline": "These ferruginous bodies react with alveolar macrophages",
       "notes": [],
-      "rawText": "These ferruginous bodies react\nwith alveolar macrophages"
+      "rawText": "These ferruginous bodies react\nwith alveolar macrophages",
+      "system": "pulm"
     },
     {
       "id": "i292",
@@ -5700,7 +5991,8 @@
       "height": 368,
       "headline": "Congenital diaphragmatic hernia = incomplete formation of pleuroperitoneal membrane",
       "notes": [],
-      "rawText": "Congenital diaphragmatic\nhernia = incomplete formation\nof pleuroperitoneal\nmembrane"
+      "rawText": "Congenital diaphragmatic\nhernia = incomplete formation\nof pleuroperitoneal\nmembrane",
+      "system": "pulm"
     },
     {
       "id": "i293",
@@ -5715,7 +6007,8 @@
       "height": 196,
       "headline": "Actinic Keratosis",
       "notes": [],
-      "rawText": "Actinic Keratosis"
+      "rawText": "Actinic Keratosis",
+      "system": "derm"
     },
     {
       "id": "i294",
@@ -5773,7 +6066,8 @@
           "blockQnum": 5,
           "era": "classic"
         }
-      ]
+      ],
+      "system": "renal"
     },
     {
       "id": "i295",
@@ -5788,7 +6082,8 @@
       "height": 362,
       "headline": "HSV-2",
       "notes": [],
-      "rawText": "HSV-2"
+      "rawText": "HSV-2",
+      "system": "micro"
     },
     {
       "id": "i296",
@@ -5803,7 +6098,8 @@
       "height": 178,
       "headline": "Inferior alveolar nerve. Look at that fracture !!!",
       "notes": [],
-      "rawText": "Inferior alveolar\nnerve. Look at that\nfracture !!!"
+      "rawText": "Inferior alveolar\nnerve. Look at that\nfracture !!!",
+      "system": "neuro"
     },
     {
       "id": "i297",
@@ -5818,7 +6114,8 @@
       "height": 274,
       "headline": "Myxoma in left atrium, NOT MITRAL VALVE !!!",
       "notes": [],
-      "rawText": "Myxoma in left\natrium, NOT\nMITRAL VALVE !!!"
+      "rawText": "Myxoma in left\natrium, NOT\nMITRAL VALVE !!!",
+      "system": "cardio"
     },
     {
       "id": "i298",
@@ -5833,7 +6130,8 @@
       "height": 270,
       "headline": "Strangulation",
       "notes": [],
-      "rawText": "Strangulation"
+      "rawText": "Strangulation",
+      "system": "gi"
     },
     {
       "id": "i299",
@@ -5848,7 +6146,8 @@
       "height": 242,
       "headline": "This is gout. Believe it or not !!! Because of that crystal in the middle there",
       "notes": [],
-      "rawText": "This is gout. Believe it or\nnot !!! Because of that\ncrystal in the middle there"
+      "rawText": "This is gout. Believe it or\nnot !!! Because of that\ncrystal in the middle there",
+      "system": "msk"
     },
     {
       "id": "i300",
@@ -5906,7 +6205,8 @@
           "blockQnum": 5,
           "era": "classic"
         }
-      ]
+      ],
+      "system": "renal"
     },
     {
       "id": "i301",
@@ -5921,7 +6221,8 @@
       "height": 320,
       "headline": "Amyloid infiltration in heart",
       "notes": [],
-      "rawText": "Amyloid infiltration in\nheart"
+      "rawText": "Amyloid infiltration in\nheart",
+      "system": "cardio"
     },
     {
       "id": "i302",
@@ -5936,7 +6237,8 @@
       "height": 146,
       "headline": "Ancylostoma/Necator. Vignette helps by saying patient is barefoot. Expect to see microcytic anemia",
       "notes": [],
-      "rawText": "Ancylostoma/Necator.\nVignette helps by saying\npatient is barefoot.\nExpect to see microcytic\nanemia"
+      "rawText": "Ancylostoma/Necator.\nVignette helps by saying\npatient is barefoot.\nExpect to see microcytic\nanemia",
+      "system": "micro"
     },
     {
       "id": "i303",
@@ -5951,7 +6253,8 @@
       "height": 254,
       "headline": "Kaposi Sarcoma",
       "notes": [],
-      "rawText": "Kaposi Sarcoma"
+      "rawText": "Kaposi Sarcoma",
+      "system": "derm"
     },
     {
       "id": "i304",
@@ -5966,7 +6269,8 @@
       "height": 188,
       "headline": "Parkinson’s Dz",
       "notes": [],
-      "rawText": "Parkinson’s Dz"
+      "rawText": "Parkinson’s Dz",
+      "system": "neuro"
     },
     {
       "id": "i305",
@@ -5981,7 +6285,8 @@
       "height": 222,
       "headline": "You get Axillary nerve damage",
       "notes": [],
-      "rawText": "You get Axillary\nnerve damage"
+      "rawText": "You get Axillary\nnerve damage",
+      "system": "msk"
     },
     {
       "id": "i306",
@@ -6007,7 +6312,8 @@
           "blockQnum": 12,
           "era": "new"
         }
-      ]
+      ],
+      "system": "cardio"
     },
     {
       "id": "i307",
@@ -6022,7 +6328,8 @@
       "height": 462,
       "headline": "Granuloma",
       "notes": [],
-      "rawText": "Granuloma"
+      "rawText": "Granuloma",
+      "system": "genpath"
     },
     {
       "id": "i308",
@@ -6037,7 +6344,8 @@
       "height": 466,
       "headline": "Legendary H. pylori Peptic ulcer disease",
       "notes": [],
-      "rawText": "Legendary H. pylori Peptic\nulcer disease"
+      "rawText": "Legendary H. pylori Peptic\nulcer disease",
+      "system": "micro"
     },
     {
       "id": "i309",
@@ -6063,7 +6371,8 @@
           "blockQnum": 20,
           "era": "new"
         }
-      ]
+      ],
+      "system": "micro"
     },
     {
       "id": "i310",
@@ -6078,7 +6387,8 @@
       "height": 324,
       "headline": "Gout",
       "notes": [],
-      "rawText": "Gout"
+      "rawText": "Gout",
+      "system": "msk"
     },
     {
       "id": "i311",
@@ -6093,7 +6403,8 @@
       "height": 240,
       "headline": "Familial Adenomatous Polyposis",
       "notes": [],
-      "rawText": "Familial Adenomatous\nPolyposis"
+      "rawText": "Familial Adenomatous\nPolyposis",
+      "system": "gi"
     },
     {
       "id": "i312",
@@ -6119,7 +6430,8 @@
           "blockQnum": 21,
           "era": "new"
         }
-      ]
+      ],
+      "system": "cardio"
     },
     {
       "id": "i313",
@@ -6137,7 +6449,8 @@
         "Those eyes sure look blue !!!",
         "Problem with scar formation, NOT GRANULATION TISSUE DEPOSITION (REMEMBER IT’S A COLLAGEN 1 PROBLEM)"
       ],
-      "rawText": "Osteogenesis Imperfecta\nThose eyes sure look blue !!!\nProblem with scar formation, NOT\nGRANULATION TISSUE\nDEPOSITION (REMEMBER IT’S A\nCOLLAGE 1 PROBLEM)"
+      "rawText": "Osteogenesis Imperfecta\nThose eyes sure look blue !!!\nProblem with scar formation, NOT\nGRANULATION TISSUE\nDEPOSITION (REMEMBER IT’S A\nCOLLAGE 1 PROBLEM)",
+      "system": "msk"
     },
     {
       "id": "i314",
@@ -6163,7 +6476,8 @@
           "blockQnum": 3,
           "era": "new"
         }
-      ]
+      ],
+      "system": "neuro"
     },
     {
       "id": "i315",
@@ -6178,7 +6492,8 @@
       "height": 460,
       "headline": "Tumor in Rectus Femoris muscle",
       "notes": [],
-      "rawText": "Tumor in Rectus\nFemoris muscle"
+      "rawText": "Tumor in Rectus\nFemoris muscle",
+      "system": "msk"
     },
     {
       "id": "i316",
@@ -6237,7 +6552,8 @@
           "blockQnum": 5,
           "era": "classic"
         }
-      ]
+      ],
+      "system": "renal"
     },
     {
       "id": "i317",
@@ -6252,7 +6568,8 @@
       "height": 310,
       "headline": "Schistosoma mansoni",
       "notes": [],
-      "rawText": "Schistosoma mansoni"
+      "rawText": "Schistosoma mansoni",
+      "system": "micro"
     },
     {
       "id": "i318",
@@ -6267,7 +6584,8 @@
       "height": 288,
       "headline": "Infantile hemangioma",
       "notes": [],
-      "rawText": "Infantile hemangioma"
+      "rawText": "Infantile hemangioma",
+      "system": "derm"
     },
     {
       "id": "i319",
@@ -6293,7 +6611,8 @@
           "blockQnum": 7,
           "era": "new"
         }
-      ]
+      ],
+      "system": "msk"
     },
     {
       "id": "i320",
@@ -6308,7 +6627,8 @@
       "height": 322,
       "headline": "Diverticulitis",
       "notes": [],
-      "rawText": "Diverticulitis"
+      "rawText": "Diverticulitis",
+      "system": "gi"
     },
     {
       "id": "i321",
@@ -6323,7 +6643,8 @@
       "height": 478,
       "headline": "Squamous cell carcinoma of the lung",
       "notes": [],
-      "rawText": "Squamous cell carcinoma of\nthe lung"
+      "rawText": "Squamous cell carcinoma of\nthe lung",
+      "system": "pulm"
     },
     {
       "id": "i322",
@@ -6349,7 +6670,8 @@
           "blockQnum": 18,
           "era": "new"
         }
-      ]
+      ],
+      "system": "micro"
     },
     {
       "id": "i323",
@@ -6364,7 +6686,8 @@
       "height": 268,
       "headline": "PCOS",
       "notes": [],
-      "rawText": "PCOS"
+      "rawText": "PCOS",
+      "system": "repro"
     },
     {
       "id": "i324",
@@ -6379,7 +6702,8 @@
       "height": 262,
       "headline": "Actinic Keratosis",
       "notes": [],
-      "rawText": "Actinic Keratosis"
+      "rawText": "Actinic Keratosis",
+      "system": "derm"
     },
     {
       "id": "i325",
@@ -6405,7 +6729,8 @@
           "blockQnum": 7,
           "era": "new"
         }
-      ]
+      ],
+      "system": "derm"
     },
     {
       "id": "i326",
@@ -6420,7 +6745,8 @@
       "height": 326,
       "headline": "Avascular Necrosis",
       "notes": [],
-      "rawText": "Avascular Necrosis"
+      "rawText": "Avascular Necrosis",
+      "system": "msk"
     },
     {
       "id": "i327",
@@ -6435,7 +6761,8 @@
       "height": 342,
       "headline": "Cleft lip/palate -> Failure of fusion of maxillary and medial nasal prominences",
       "notes": [],
-      "rawText": "Cleft lip/palate -> Failure of fusion\nof maxillary and medial nasal\nprominences"
+      "rawText": "Cleft lip/palate -> Failure of fusion\nof maxillary and medial nasal\nprominences",
+      "system": "genpath"
     },
     {
       "id": "i328",
@@ -6450,7 +6777,8 @@
       "height": 252,
       "headline": "ADPKD",
       "notes": [],
-      "rawText": "ADPKD"
+      "rawText": "ADPKD",
+      "system": "renal"
     },
     {
       "id": "i329",
@@ -6465,7 +6793,8 @@
       "height": 524,
       "headline": "Jejunal intussusception",
       "notes": [],
-      "rawText": "Jejunal intussusception"
+      "rawText": "Jejunal intussusception",
+      "system": "gi"
     },
     {
       "id": "i330",
@@ -6524,7 +6853,8 @@
           "blockQnum": 3,
           "era": "classic"
         }
-      ]
+      ],
+      "system": "renal"
     },
     {
       "id": "i331",
@@ -6539,7 +6869,8 @@
       "height": 276,
       "headline": "Transmitted by Reduviid bug. This is Trypanosoma cruzi",
       "notes": [],
-      "rawText": "Transmitted by Reduviid\nbug. This is Trypanosoma\ncruzi"
+      "rawText": "Transmitted by Reduviid\nbug. This is Trypanosoma\ncruzi",
+      "system": "micro"
     },
     {
       "id": "i332",
@@ -6554,7 +6885,8 @@
       "height": 530,
       "headline": "Pott’s fracture, from forced eversion",
       "notes": [],
-      "rawText": "Pott’s fracture, from\nforced eversion"
+      "rawText": "Pott’s fracture, from\nforced eversion",
+      "system": "msk"
     },
     {
       "id": "i333",
@@ -6580,7 +6912,8 @@
           "blockQnum": 11,
           "era": "new"
         }
-      ]
+      ],
+      "system": "derm"
     },
     {
       "id": "i334",
@@ -6595,7 +6928,8 @@
       "height": 374,
       "headline": "Bed bugs serve as carriers of MRSA. WOW !!!",
       "notes": [],
-      "rawText": "Bed bugs serve\nas carriers of\nMRSA. WOW !!!"
+      "rawText": "Bed bugs serve\nas carriers of\nMRSA. WOW !!!",
+      "system": "micro"
     },
     {
       "id": "i335",
@@ -6610,7 +6944,8 @@
       "height": 222,
       "headline": "Metastasis to the liver",
       "notes": [],
-      "rawText": "Metastasis to the liver"
+      "rawText": "Metastasis to the liver",
+      "system": "gi"
     },
     {
       "id": "i336",
@@ -6625,7 +6960,8 @@
       "height": 350,
       "headline": "Staghorn calculi",
       "notes": [],
-      "rawText": "Staghorn calculi"
+      "rawText": "Staghorn calculi",
+      "system": "renal"
     },
     {
       "id": "i337",
@@ -6651,7 +6987,8 @@
           "blockQnum": 9,
           "era": "new"
         }
-      ]
+      ],
+      "system": "cardio"
     },
     {
       "id": "i338",
@@ -6666,7 +7003,8 @@
       "height": 218,
       "headline": "Capillary Hemangioma",
       "notes": [],
-      "rawText": "Capillary Hemangioma"
+      "rawText": "Capillary Hemangioma",
+      "system": "derm"
     },
     {
       "id": "i339",
@@ -6681,7 +7019,8 @@
       "height": 362,
       "headline": "Painless transilluminating mass -> Ganglion cyst -> resolves on its own",
       "notes": [],
-      "rawText": "Painless transilluminating\nmass -> Ganglion cyst ->\nresolves on its own"
+      "rawText": "Painless transilluminating\nmass -> Ganglion cyst ->\nresolves on its own",
+      "system": "msk"
     },
     {
       "id": "i340",
@@ -6696,7 +7035,8 @@
       "height": 308,
       "headline": "Entrapment of inferior rectus muscle",
       "notes": [],
-      "rawText": "Entrapment of inferior\nrectus muscle"
+      "rawText": "Entrapment of inferior\nrectus muscle",
+      "system": "neuro"
     },
     {
       "id": "i341",
@@ -6711,7 +7051,8 @@
       "height": 344,
       "headline": "This is Malaria. Believe it or not, it will put you at greatest risk of hypoglycemia. Malaria can impair hepatic gluconeogenesis and can also consume glucose for its own metabolic demands. This is one of the hardest NBME Qs in history btw. Truly legendary don’t you guys think??",
       "notes": [],
-      "rawText": "This is Malaria. Believe it or\nnot, it will put you at greatest\nrisk of hypoglycemia. Malaria\ncan impair hepatic\ngluconeogenesis and can also\nconsume glucose for its own\nmetabolic demands. This is\none of the hardest NBME Qs in\nhistory btw. Truly legendary\ndon’t you guys think??"
+      "rawText": "This is Malaria. Believe it or\nnot, it will put you at greatest\nrisk of hypoglycemia. Malaria\ncan impair hepatic\ngluconeogenesis and can also\nconsume glucose for its own\nmetabolic demands. This is\none of the hardest NBME Qs in\nhistory btw. Truly legendary\ndon’t you guys think??",
+      "system": "micro"
     },
     {
       "id": "i342",
@@ -6726,7 +7067,8 @@
       "height": 478,
       "headline": "The cystic structure is a yolk sac",
       "notes": [],
-      "rawText": "The cystic structure\nis a yolk sac"
+      "rawText": "The cystic structure\nis a yolk sac",
+      "system": "repro"
     },
     {
       "id": "i343",
@@ -6741,7 +7083,8 @@
       "height": 422,
       "headline": "Seminoma is the most common testicular tumor. It's a germ cell tumor. Commonly see \"fried egg cells\".",
       "notes": [],
-      "rawText": "Seminoma is the most\ncommon testicular tumor. It's\na germ cell tumor. Commonly\nsee \"fried egg cells\"."
+      "rawText": "Seminoma is the most\ncommon testicular tumor. It's\na germ cell tumor. Commonly\nsee \"fried egg cells\".",
+      "system": "repro"
     },
     {
       "id": "i344",
@@ -6756,7 +7099,8 @@
       "height": 666,
       "headline": "Monosodium urate crystals",
       "notes": [],
-      "rawText": "Monosodium urate\ncrystals"
+      "rawText": "Monosodium urate\ncrystals",
+      "system": "msk"
     },
     {
       "id": "i345",
@@ -6771,7 +7115,8 @@
       "height": 398,
       "headline": "Granulation tissue",
       "notes": [],
-      "rawText": "Granulation tissue"
+      "rawText": "Granulation tissue",
+      "system": "genpath"
     },
     {
       "id": "i346",
@@ -6786,7 +7131,8 @@
       "height": 544,
       "headline": "Niacin deficiency",
       "notes": [],
-      "rawText": "Niacin deficiency"
+      "rawText": "Niacin deficiency",
+      "system": "endo"
     },
     {
       "id": "i347",
@@ -6801,7 +7147,8 @@
       "height": 438,
       "headline": "Aphthous ulcers",
       "notes": [],
-      "rawText": "Aphthous ulcers"
+      "rawText": "Aphthous ulcers",
+      "system": "derm"
     },
     {
       "id": "i348",
@@ -6816,7 +7163,8 @@
       "height": 344,
       "headline": "Abdominal Aortic Aneurysm (Crescent sign)",
       "notes": [],
-      "rawText": "Abdominal Aortic\nAneurysm (Crescent\nsign)"
+      "rawText": "Abdominal Aortic\nAneurysm (Crescent\nsign)",
+      "system": "cardio"
     },
     {
       "id": "i349",
@@ -6831,7 +7179,8 @@
       "height": 476,
       "headline": "Cryptococcus",
       "notes": [],
-      "rawText": "Cryptococcus"
+      "rawText": "Cryptococcus",
+      "system": "micro"
     },
     {
       "id": "i350",
@@ -6846,7 +7195,8 @@
       "height": 474,
       "headline": "Lunate dislocation",
       "notes": [],
-      "rawText": "Lunate\ndislocation"
+      "rawText": "Lunate\ndislocation",
+      "system": "msk"
     },
     {
       "id": "i351",
@@ -6861,9 +7211,96 @@
       "height": 202,
       "headline": "Strongyloides infection",
       "notes": [],
-      "rawText": "Strongyloides infection"
+      "rawText": "Strongyloides infection",
+      "system": "micro"
     }
   ],
   "repeatCount": 78,
-  "repeatGroupCount": 35
+  "repeatGroupCount": 35,
+  "systems": [
+    {
+      "id": "neuro",
+      "short": "Neuro",
+      "name": "Neurology & Special Senses",
+      "count": 42,
+      "repeatCount": 6
+    },
+    {
+      "id": "renal",
+      "short": "Renal/GU",
+      "name": "Renal & Urinary",
+      "count": 40,
+      "repeatCount": 20
+    },
+    {
+      "id": "micro",
+      "short": "Micro/ID",
+      "name": "Microbiology & Infectious Disease",
+      "count": 63,
+      "repeatCount": 14
+    },
+    {
+      "id": "gi",
+      "short": "GI/Hep",
+      "name": "GI & Hepatobiliary",
+      "count": 43,
+      "repeatCount": 14
+    },
+    {
+      "id": "derm",
+      "short": "Derm",
+      "name": "Dermatology",
+      "count": 27,
+      "repeatCount": 6
+    },
+    {
+      "id": "pulm",
+      "short": "Pulm",
+      "name": "Pulmonary",
+      "count": 25,
+      "repeatCount": 2
+    },
+    {
+      "id": "cardio",
+      "short": "Cardio",
+      "name": "Cardiovascular",
+      "count": 22,
+      "repeatCount": 8
+    },
+    {
+      "id": "heme",
+      "short": "Heme/Onc",
+      "name": "Hematology & Oncology",
+      "count": 24,
+      "repeatCount": 2
+    },
+    {
+      "id": "msk",
+      "short": "MSK/Rheum",
+      "name": "MSK & Rheumatology",
+      "count": 31,
+      "repeatCount": 4
+    },
+    {
+      "id": "repro",
+      "short": "Repro",
+      "name": "Reproductive & OB/GYN",
+      "count": 15,
+      "repeatCount": 0
+    },
+    {
+      "id": "endo",
+      "short": "Endo/Nutr",
+      "name": "Endocrine & Nutrition",
+      "count": 6,
+      "repeatCount": 0
+    },
+    {
+      "id": "genpath",
+      "short": "Gen Path",
+      "name": "General Path, Cell Bio & Embryo",
+      "count": 13,
+      "repeatCount": 2
+    }
+  ]
 }
