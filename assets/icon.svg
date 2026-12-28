@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="108" fill="#131923"/>
+  <rect x="28" y="28" width="456" height="456" rx="84" fill="none" stroke="#2c3a4f" stroke-width="10"/>
+  <!-- Clinical image / radiology frame emblem -->
+  <rect x="136" y="88" width="240" height="164" rx="22" fill="#1a2433" stroke="#5ea8ff" stroke-width="10"/>
+  <!-- Subtle radiology/scan horizon inside frame -->
+  <path d="M164 220 L214 168 L254 202 L298 152 L348 220 Z" fill="#25364d"/>
+  <!-- Medical cross accent inside top-left of frame -->
+  <rect x="180" y="114" width="12" height="36" rx="3" fill="#46d39a"/>
+  <rect x="168" y="126" width="36" height="12" rx="3" fill="#46d39a"/>
+  <!-- Focal circle/lens ring (radiology/microscopy spot) -->
+  <circle cx="308" cy="146" r="24" fill="none" stroke="#e6edf5" stroke-width="8"/>
+  <circle cx="308" cy="146" r="7" fill="#5ea8ff"/>
+  <!-- Green HY IMAGES badge -->
+  <rect x="96" y="294" width="320" height="66" rx="14" fill="#153528" stroke="#228658" stroke-width="5"/>
+  <text x="256" y="339" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="36" fill="#46d39a" letter-spacing="1">HY IMAGES</text>
+</svg>
