@@ -13,7 +13,7 @@
   <link rel="manifest" href="manifest.json" />
   <link rel="icon" type="image/svg+xml" href="assets/icon.svg" />
   <link rel="apple-touch-icon" href="assets/icon-192.png" />
-  <link rel="stylesheet" href="styles.css?v=1" />
+  <link rel="stylesheet" href="styles.css?v=2" />
 </head>
 <body>
   <div id="app">
@@ -34,8 +34,14 @@
     <!-- Main Scrollable Reading Area -->
     <main id="content" class="content">
       <article id="cardWrap" class="card-wrap">
-        <!-- Spoiler-Free Context Meta Line -->
-        <div id="cardMeta" class="card-meta"></div>
+        <!-- Spoiler-Free Context Meta Row + Repeat Quick-Filter -->
+        <div class="meta-row">
+          <div id="cardMeta" class="card-meta"></div>
+          <div class="meta-badges">
+            <span id="repeatFrontBadge" class="repeat-badge hidden" title="This exact image appears in multiple NBMEs"></span>
+            <button id="repeatQuickBtn" class="repeat-quick-btn hidden" type="button" aria-pressed="false" title="Filter to repeated NBME images (R)">&#8635; Repeats 78</button>
+          </div>
+        </div>
 
         <!-- Dark-Framed Clinical Image Container -->
         <figure id="cardImgWrap" class="card-img-wrap">
@@ -61,6 +67,7 @@
               <button id="hideAnsBtn" class="hide-ans-btn hidden" type="button">Hide</button>
             </div>
             <div id="headlineZone" class="headline-body" data-hl-zone="headline"></div>
+            <div id="repeatInfo" class="repeat-info hidden"></div>
           </div>
           <div id="notesZone" class="notes-body hidden" data-hl-zone="notes"></div>
         </section>
@@ -114,7 +121,8 @@
 
     <!-- Status Filter Pills -->
     <div id="drawerFilters" class="drawer-filters" role="tablist">
-      <button class="filter-pill active" type="button" data-filter="all">All</button>
+      <button class="filter-pill active" type="button" data-filter="all">All <span id="allCount">351</span></button>
+      <button class="filter-pill filter-pill-repeat" type="button" data-filter="repeats">&#8635; Repeats <span id="repeatCount">78</span></button>
       <button class="filter-pill" type="button" data-filter="starred">&#9733; Starred <span id="starCount">0</span></button>
       <button class="filter-pill" type="button" data-filter="missed">&times; Missed <span id="missedCount">0</span></button>
     </div>
@@ -189,7 +197,7 @@
   <!-- Subtle Toast -->
   <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
 
-  <script src="boot.js?v=1"></script>
-  <script src="app.js?v=1"></script>
+  <script src="boot.js?v=2"></script>
+  <script src="app.js?v=2"></script>
 </body>
 </html>

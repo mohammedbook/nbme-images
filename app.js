@@ -10,6 +10,8 @@
   const contentEl = $("content");
   const cardWrap = $("cardWrap");
   const cardMeta = $("cardMeta");
+  const repeatFrontBadge = $("repeatFrontBadge");
+  const repeatQuickBtn = $("repeatQuickBtn");
   const cardImgWrap = $("cardImgWrap");
   const cardImg = $("cardImg");
   const revealWrap = $("revealWrap");
@@ -18,6 +20,7 @@
   const answerLabel = $("answerLabel");
   const hideAnsBtn = $("hideAnsBtn");
   const headlineZone = $("headlineZone");
+  const repeatInfo = $("repeatInfo");
   const notesZone = $("notesZone");
 
   const prevBtn = $("prevBtn");
@@ -38,6 +41,8 @@
   const drawerClose = $("drawerClose");
   const drawerProgress = $("drawerProgress");
   const drawerFilters = $("drawerFilters");
+  const allCountEl = $("allCount");
+  const repeatCountEl = $("repeatCount");
   const starCountEl = $("starCount");
   const missedCountEl = $("missedCount");
   const eraTabs = $("eraTabs");
@@ -71,12 +76,14 @@
   let shuffledCards = [];
   let newCount = 155;
   let classicCount = 196;
+  let repeatTotalCount = 0;
+  let repeatGroupCount = 0;
   let labsData = [];
   let activeLabTab = "serum";
 
   let drawerEra = "new";      // "new" | "classic"
   let drawerBlock = 1;
-  let drawerFilter = "all";   // "all" | "starred" | "missed"
+  let drawerFilter = "all";   // "all" | "repeats" | "starred" | "missed"
   let currentRevealedId = null;
 
   let pendingSelection = null;   // { zone, start, end }
@@ -104,7 +111,7 @@
   };
 
   const VALID_COLORS = new Set(["y", "g", "b", "p"]);
-  const VALID_FILTERS = new Set(["all", "starred", "missed"]);
+  const VALID_FILTERS = new Set(["all", "repeats", "starred", "missed"]);
   const CID_RE = /^i([1-9]|[1-9][0-9]|[12][0-9]{2}|3[0-4][0-9]|35[01])$/;
   const IMG_PATH_RE = /^assets\/img\/[a-zA-Z0-9_.-]+\.(?:webp|png|jpe?g)$/;
   const MAX_BACKUP_BYTES = 512 * 1024;
@@ -244,8 +251,31 @@
     return cards;
   }
 
+  function isRepeatCard(card) {
+    return Boolean(card && Number(card.repeatCount) > 1);
+  }
+
+  function getSortedRepeats(list) {
+    return list
+      .filter(isRepeatCard)
+      .slice()
+      .sort((a, b) => {
+        if ((b.repeatCount || 0) !== (a.repeatCount || 0)) {
+          return (b.repeatCount || 0) - (a.repeatCount || 0);
+        }
+        const ga = String(a.repeatGroup || "");
+        const gb = String(b.repeatGroup || "");
+        if (ga !== gb) return ga.localeCompare(gb);
+        if (a.era !== b.era) return a.era === "new" ? -1 : 1;
+        return a.qnum - b.qnum;
+      });
+  }
+
   function getActiveQueue() {
     const base = getOrderedBase();
+    if (state.activeFilter === "repeats") {
+      return state.shuffle ? base.filter(isRepeatCard) : getSortedRepeats(base);
+    }
     if (state.activeFilter === "starred") {
       return base.filter((item) => Boolean(state.starred[item.id]));
     }
@@ -612,9 +642,39 @@
     renderCard(false);
   }
 
+  function renderRepeatInfo(card) {
+    if (!repeatInfo) return;
+    if (!isRepeatCard(card) || !Array.isArray(card.repeatAlsoIn) || !card.repeatAlsoIn.length) {
+      repeatInfo.innerHTML = "";
+      repeatInfo.classList.add("hidden");
+      return;
+    }
+    const othersHtml = card.repeatAlsoIn
+      .map(
+        (o) =>
+          `<button class="repeat-chip" type="button" data-jump-qnum="${Number(o.qnum)}">NBME ${escapeHtml(o.nbme)} #${escapeHtml(o.blockQnum)}</button>`
+      )
+      .join("");
+    repeatInfo.innerHTML =
+      `<div class="repeat-info-head">&#8635; Repeated image &middot; Seen ${Number(card.repeatCount)}&times; across NBMEs</div>` +
+      `<div class="repeat-chips">${othersHtml}</div>`;
+    repeatInfo.classList.remove("hidden");
+    repeatInfo.querySelectorAll(".repeat-chip").forEach((chip) => {
+      chip.addEventListener("click", () => {
+        const targetQ = Number(chip.dataset.jumpQnum);
+        if (targetQ >= 1 && targetQ <= cards.length) {
+          navigateTo(targetQ, false);
+        }
+      });
+    });
+  }
+
   function formatCardMeta(card, blk, nav, blindShuffle) {
     if (blindShuffle) {
       const idxText = nav.pos >= 0 ? `${nav.pos + 1} of ${nav.queue.length}` : `of ${nav.queue.length}`;
+      if (state.activeFilter === "repeats") {
+        return `SHUFFLED · \u21bb REPEATS · Card ${idxText}`;
+      }
       if (state.activeFilter === "starred") {
         return `SHUFFLED · ★ STARRED · Card ${idxText}`;
       }
@@ -622,6 +682,11 @@
         return `SHUFFLED · MISSED · Card ${idxText}`;
       }
       return `SHUFFLED DECK · Card ${idxText} · Form hidden until reveal`;
+    }
+    if (state.activeFilter === "repeats") {
+      const eraText = card.era === "new" ? "NEW" : "CLASSIC";
+      const formShort = blk ? blk.short : `NBME ${card.nbme}`;
+      return `MOST-REPEATED FIRST · ${eraText} ${formShort} #${card.blockQnum}`;
     }
     const eraText = card.era === "new" ? "NEW NBME 25\u201330" : "CLASSIC NBME 1\u201324";
     const formShort = blk ? blk.short : `NBME ${card.nbme}`;
@@ -656,12 +721,34 @@
         counterText.textContent = `${card.blockQnum} of ${blk ? blk.count : cards.length}`;
       }
     } else {
-      const prefix = state.activeFilter === "missed" ? "Missed" : "\u2605 Starred";
-      blockLabel.textContent = nav.pos >= 0 ? `${prefix} ${nav.pos + 1} of ${nav.queue.length}` : prefix;
+      const prefix =
+        state.activeFilter === "repeats"
+          ? "\u21bb"
+          : state.activeFilter === "missed"
+          ? "Missed"
+          : "\u2605 Starred";
+      blockLabel.textContent = nav.pos >= 0 ? `${prefix} ${nav.pos + 1}/${nav.queue.length}` : prefix;
       counterText.textContent = blindShuffle ? "Shuffled" : `N${card.nbme} #${card.blockQnum}`;
     }
 
-    // Spoiler-free meta line
+    // Spoiler-free meta line & repeat badge + quick filter button
+    cardMeta.textContent = formatCardMeta(card, blk, nav, blindShuffle);
+    if (repeatFrontBadge) {
+      if (isRepeatCard(card)) {
+        repeatFrontBadge.textContent = `\u21bb Repeat \u00d7${card.repeatCount}`;
+        repeatFrontBadge.classList.remove("hidden");
+      } else {
+        repeatFrontBadge.classList.add("hidden");
+      }
+    }
+    if (repeatQuickBtn) {
+      const hasRepeats = repeatTotalCount > 0;
+      repeatQuickBtn.classList.toggle("hidden", !hasRepeats);
+      const isRepFilter = state.activeFilter === "repeats";
+      repeatQuickBtn.classList.toggle("is-active", isRepFilter);
+      repeatQuickBtn.setAttribute("aria-pressed", String(isRepFilter));
+      repeatQuickBtn.textContent = isRepFilter ? "\u21bb Repeats ON \u00d7" : `\u21bb Repeats ${repeatTotalCount}`;
+    }
     cardMeta.textContent = formatCardMeta(card, blk, nav, blindShuffle);
 
     // Clinical image
@@ -684,12 +771,17 @@
       answerLabel.textContent = state.shuffle && blk ? `Answer · ${blk.short} #${card.blockQnum}` : "Answer";
       hideAnsBtn.classList.toggle("hidden", !state.revealMode);
       renderAnswerZonesOnly(card);
+      renderRepeatInfo(card);
     } else {
       revealWrap.classList.remove("hidden");
       answerSection.classList.add("hidden");
       headlineZone.innerHTML = "";
       notesZone.innerHTML = "";
       notesZone.classList.add("hidden");
+      if (repeatInfo) {
+        repeatInfo.innerHTML = "";
+        repeatInfo.classList.add("hidden");
+      }
     }
 
     // Bottom navigation & Star / Missed / Done toggles
@@ -754,6 +846,29 @@
     currentRevealedId = null;
     saveState();
     renderCard(false);
+  }
+
+  function toggleRepeatsFilter() {
+    if (!repeatTotalCount) return;
+    if (state.activeFilter === "repeats") {
+      state.activeFilter = "all";
+      state.scrollY = Math.round(contentEl.scrollTop);
+      saveState();
+      renderCard(true);
+      showToast("Showing all 351 images");
+    } else {
+      state.activeFilter = "repeats";
+      const queue = getActiveQueue();
+      const cur = getCurrentCard();
+      if (queue.length && (!cur || !isRepeatCard(cur))) {
+        state.qnum = queue[0].qnum;
+      }
+      currentRevealedId = null;
+      state.scrollY = 0;
+      saveState();
+      renderCard(false);
+      showToast(`Repeats ON \u00b7 ${queue.length} cards`);
+    }
   }
 
   function toggleStar() {
@@ -824,6 +939,8 @@
     const totalStarred = Object.values(state.starred).filter(Boolean).length;
     const totalMissed = Object.values(state.missed).filter(Boolean).length;
     drawerProgress.textContent = `${totalDone}/${cards.length} done · ${totalStarred} \u2605 · ${totalMissed} missed`;
+    if (allCountEl) allCountEl.textContent = String(cards.length);
+    if (repeatCountEl) repeatCountEl.textContent = String(repeatTotalCount);
     starCountEl.textContent = String(totalStarred);
     missedCountEl.textContent = String(totalMissed);
     newEraCountEl.textContent = `(${newCount})`;
@@ -875,18 +992,37 @@
     }
 
     itemGrid.innerHTML = "";
-    const list = showFiltered
-      ? cards.filter((c) => (drawerFilter === "starred" ? state.starred[c.id] : state.missed[c.id]))
-      : cards.filter((c) => c.block === drawerBlock);
+    const list =
+      drawerFilter === "repeats"
+        ? getSortedRepeats(cards)
+        : showFiltered
+        ? cards.filter((c) => (drawerFilter === "starred" ? state.starred[c.id] : state.missed[c.id]))
+        : cards.filter((c) => c.block === drawerBlock);
 
     if (!list.length) {
       itemGrid.innerHTML = `<div class="grid-empty">${
-        drawerFilter === "starred" ? "No starred images yet." : "No missed images marked yet."
+        drawerFilter === "repeats"
+          ? "No repeated images found."
+          : drawerFilter === "starred"
+          ? "No starred images yet."
+          : "No missed images marked yet."
       }</div>`;
       return;
     }
 
+    let lastGroup = null;
+    let groupIdx = 0;
     for (const c of list) {
+      if (drawerFilter === "repeats" && c.repeatGroup !== lastGroup) {
+        lastGroup = c.repeatGroup;
+        groupIdx += 1;
+        const gHead = document.createElement("div");
+        gHead.className = "grid-group-head";
+        const gTitle = state.revealMode ? `Repeat #${groupIdx}` : c.repeatLabel || `Repeat #${groupIdx}`;
+        gHead.innerHTML = `<span class="ggh-name">\u21bb ${escapeHtml(gTitle)}</span><span class="ggh-cnt">${Number(c.repeatCount)}\u00d7</span>`;
+        itemGrid.appendChild(gHead);
+      }
+
       const cell = document.createElement("button");
       cell.type = "button";
       cell.className = "grid-item";
@@ -901,11 +1037,18 @@
       const chl = state.highlights[c.id];
       const hasHl = chl && ((chl.headline && chl.headline.length) || (chl.notes && chl.notes.length));
       const isStarred = Boolean(state.starred[c.id]);
+      const isRep = isRepeatCard(c);
       const label = showFiltered ? `N${c.nbme} #${c.blockQnum}` : String(c.blockQnum);
+      const repPip =
+        isRep && drawerFilter !== "repeats"
+          ? `<span class="rep-pip" aria-label="Repeated ${c.repeatCount} times">\u21bb</span>` +
+            (c.repeatCount >= 3 ? `<span class="rep-cnt-pip">${c.repeatCount}\u00d7</span>` : "")
+          : "";
       cell.innerHTML =
         `${isStarred ? '<span class="star-pip" aria-hidden="true">&#9733;</span>' : ""}` +
         `${escapeHtml(label)}` +
-        `${hasHl ? '<span class="hl-pip" aria-hidden="true"></span>' : ""}`;
+        `${hasHl ? '<span class="hl-pip" aria-hidden="true"></span>' : ""}` +
+        repPip;
       cell.addEventListener("click", () => {
         state.activeFilter = drawerFilter;
         navigateTo(c.qnum, false);
@@ -1107,6 +1250,8 @@
     if (src) openLightbox(src, cardImg.alt);
   });
 
+  repeatQuickBtn?.addEventListener("click", toggleRepeatsFilter);
+
   revealBtn?.addEventListener("click", revealCurrentAnswer);
   hideAnsBtn?.addEventListener("click", hideCurrentAnswer);
 
@@ -1274,6 +1419,9 @@
     } else if (e.key === "d" || e.key === "D") {
       e.preventDefault();
       toggleDone();
+    } else if (e.key === "r" || e.key === "R") {
+      e.preventDefault();
+      toggleRepeatsFilter();
     }
   });
 
@@ -1306,6 +1454,12 @@
       classicCount = Number.isInteger(payload.classicCount)
         ? payload.classicCount
         : cards.filter((c) => c.era === "classic").length;
+      repeatTotalCount = Number.isInteger(payload.repeatCount)
+        ? payload.repeatCount
+        : cards.filter(isRepeatCard).length;
+      repeatGroupCount = Number.isInteger(payload.repeatGroupCount)
+        ? payload.repeatGroupCount
+        : new Set(cards.filter(isRepeatCard).map((c) => c.repeatGroup)).size;
       if (state.shuffle) {
         rebuildShuffledOrder();
       }

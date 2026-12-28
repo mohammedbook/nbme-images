@@ -327,7 +327,18 @@
       "height": 350,
       "headline": "Patient undergoing Chemo - Immunocompromised – narrow based budding – Cryptococcus Neoformans – bright red capsules stained with mucicarmine stain or Acid-Schiff stain",
       "notes": [],
-      "rawText": "Patient undergoing Chemo -Immunocompromised – narrow\nbased budding – Cryptococcus Neoformans – bright red\ncapsules stained with mucicarmine stain or Acid-Schiff stain"
+      "rawText": "Patient undergoing Chemo -Immunocompromised – narrow\nbased budding – Cryptococcus Neoformans – bright red\ncapsules stained with mucicarmine stain or Acid-Schiff stain",
+      "repeatGroup": "rep-23",
+      "repeatLabel": "Cryptococcus",
+      "repeatCount": 2,
+      "repeatAlsoIn": [
+        {
+          "qnum": 289,
+          "nbme": 16,
+          "blockQnum": 5,
+          "era": "classic"
+        }
+      ]
     },
     {
       "id": "i5",
@@ -357,7 +368,18 @@
       "height": 622,
       "headline": "HIV affected person - Immunocompromised - Pneumonia symptoms - CMV infection (Owl's Eye appearance) - similar to Hodgkin's Lymphoma",
       "notes": [],
-      "rawText": "HIV affected person - Immunocompromised - Pneumonia\nsymptoms - CMV infection ( Owl's Eye appearance ) - similar\nto Hodgkin's Lymphoma"
+      "rawText": "HIV affected person - Immunocompromised - Pneumonia\nsymptoms - CMV infection ( Owl's Eye appearance ) - similar\nto Hodgkin's Lymphoma",
+      "repeatGroup": "rep-24",
+      "repeatLabel": "CMV (Owl's Eye — Slide 1)",
+      "repeatCount": 2,
+      "repeatAlsoIn": [
+        {
+          "qnum": 170,
+          "nbme": 2,
+          "blockQnum": 4,
+          "era": "classic"
+        }
+      ]
     },
     {
       "id": "i7",
@@ -402,7 +424,18 @@
       "height": 544,
       "headline": "Young female - hypertensive - Renal artery aneurysm - Most common cause - Ans: Fibromuscular dysplasia (also a repeat from NBME 23)",
       "notes": [],
-      "rawText": "Young female - hypertensive - Renal artery aneurysm - Most\ncommon cause - Ans: Fibromuscular dysplasia (also a repeat\nfrom NBME 23)"
+      "rawText": "Young female - hypertensive - Renal artery aneurysm - Most\ncommon cause - Ans: Fibromuscular dysplasia (also a repeat\nfrom NBME 23)",
+      "repeatGroup": "rep-21",
+      "repeatLabel": "Fibromuscular Dysplasia (Angiogram)",
+      "repeatCount": 2,
+      "repeatAlsoIn": [
+        {
+          "qnum": 337,
+          "nbme": 23,
+          "blockQnum": 4,
+          "era": "classic"
+        }
+      ]
     },
     {
       "id": "i10",
@@ -447,7 +480,18 @@
       "height": 660,
       "headline": "Acute viral hepatitis/yellow fever - apoptosis of hepatocytes - via Extrinsic apoptotic pathway - Ballooning hepatocytes & Councilman bodies seen on histology",
       "notes": [],
-      "rawText": "Acute viral hepatitis/yellow fever - apoptosis of hepatocytes -\nvia Extrinsic apoptotic pathway -Ballooning hepatocytes &\nCouncilman bodies seen on histology"
+      "rawText": "Acute viral hepatitis/yellow fever - apoptosis of hepatocytes -\nvia Extrinsic apoptotic pathway -Ballooning hepatocytes &\nCouncilman bodies seen on histology",
+      "repeatGroup": "rep-18",
+      "repeatLabel": "Hepatitis (Councilman Bodies)",
+      "repeatCount": 2,
+      "repeatAlsoIn": [
+        {
+          "qnum": 141,
+          "nbme": 30,
+          "blockQnum": 11,
+          "era": "new"
+        }
+      ]
     },
     {
       "id": "i13",
@@ -492,7 +536,24 @@
       "height": 581,
       "headline": "Pregnant woman - UTI spreading retrograde to Kidney - Dx: Acute Pyelonephritis - histology lymphocytic infiltrates seen inside tubules.",
       "notes": [],
-      "rawText": "Pregnant woman -UTI spreading retrograde to Kidney - Dx.\nAcute Pyelonephritis - histology lymphocytic infiltrates seen\ninside tubules."
+      "rawText": "Pregnant woman -UTI spreading retrograde to Kidney - Dx.\nAcute Pyelonephritis - histology lymphocytic infiltrates seen\ninside tubules.",
+      "repeatGroup": "rep-04",
+      "repeatLabel": "Acute Pyelonephritis (Histo)",
+      "repeatCount": 3,
+      "repeatAlsoIn": [
+        {
+          "qnum": 90,
+          "nbme": 28,
+          "blockQnum": 17,
+          "era": "new"
+        },
+        {
+          "qnum": 242,
+          "nbme": 7,
+          "blockQnum": 10,
+          "era": "classic"
+        }
+      ]
     },
     {
       "id": "i16",
@@ -522,7 +583,18 @@
       "height": 503,
       "headline": "History of high grade fever, rash & Proximal Coronary artery dilation - Dx: Kawasaki disease (Mucocutaneous lymph node syndrome)",
       "notes": [],
-      "rawText": "History of high grade fever,rash & Proximal Coronary artery\ndilation - Dx. Kawasaki disease(Mucocutaneous lymph node\nsyndrome)"
+      "rawText": "History of high grade fever,rash & Proximal Coronary artery\ndilation - Dx. Kawasaki disease(Mucocutaneous lymph node\nsyndrome)",
+      "repeatGroup": "rep-09",
+      "repeatLabel": "Kawasaki Disease (Tongue)",
+      "repeatCount": 2,
+      "repeatAlsoIn": [
+        {
+          "qnum": 267,
+          "nbme": 12,
+          "blockQnum": 11,
+          "era": "classic"
+        }
+      ]
     },
     {
       "id": "i18",
@@ -567,7 +639,18 @@
       "height": 708,
       "headline": "Old age women with proteinuria - long standing hyperglycemia - DM - Diabetic nephropathy",
       "notes": [],
-      "rawText": "Old age women with proteinuria - long standing\nhyperglycemia - DM - Diabetic nephropathy"
+      "rawText": "Old age women with proteinuria - long standing\nhyperglycemia - DM - Diabetic nephropathy",
+      "repeatGroup": "rep-15",
+      "repeatLabel": "Diabetic Glomerulosclerosis",
+      "repeatCount": 2,
+      "repeatAlsoIn": [
+        {
+          "qnum": 244,
+          "nbme": 7,
+          "blockQnum": 12,
+          "era": "classic"
+        }
+      ]
     },
     {
       "id": "i21",
@@ -582,7 +665,18 @@
       "height": 527,
       "headline": "Lady with AAA repaired - 48hrs later needle shaped crystal deposition in small arteries - Cholesterol embolism",
       "notes": [],
-      "rawText": "Lady with AAA repaired - 48hrs later needle shaped crystal\ndeposition in small arteries - Cholesterol embolism"
+      "rawText": "Lady with AAA repaired - 48hrs later needle shaped crystal\ndeposition in small arteries - Cholesterol embolism",
+      "repeatGroup": "rep-07",
+      "repeatLabel": "Cholesterol Emboli (Foot)",
+      "repeatCount": 2,
+      "repeatAlsoIn": [
+        {
+          "qnum": 312,
+          "nbme": 19,
+          "blockQnum": 6,
+          "era": "classic"
+        }
+      ]
     },
     {
       "id": "i22",
@@ -597,7 +691,48 @@
       "height": 305,
       "headline": "Young boy with Duplex Collecting system - ureter obstruction as complication - recurrent UTI",
       "notes": [],
-      "rawText": "Young boy with Duplex Collecting system - ureter\nobstruction as complication - recurrent UTI"
+      "rawText": "Young boy with Duplex Collecting system - ureter\nobstruction as complication - recurrent UTI",
+      "repeatGroup": "rep-01",
+      "repeatLabel": "Bisected Kidney + Ureter",
+      "repeatCount": 7,
+      "repeatAlsoIn": [
+        {
+          "qnum": 63,
+          "nbme": 27,
+          "blockQnum": 12,
+          "era": "new"
+        },
+        {
+          "qnum": 220,
+          "nbme": 6,
+          "blockQnum": 2,
+          "era": "classic"
+        },
+        {
+          "qnum": 294,
+          "nbme": 17,
+          "blockQnum": 5,
+          "era": "classic"
+        },
+        {
+          "qnum": 300,
+          "nbme": 18,
+          "blockQnum": 2,
+          "era": "classic"
+        },
+        {
+          "qnum": 316,
+          "nbme": 20,
+          "blockQnum": 3,
+          "era": "classic"
+        },
+        {
+          "qnum": 330,
+          "nbme": 22,
+          "blockQnum": 5,
+          "era": "classic"
+        }
+      ]
     },
     {
       "id": "i23",
@@ -778,7 +913,18 @@
       "notes": [
         "A: Chondrosarcoma"
       ],
-      "rawText": "Pt w worsening pain in left thigh. INcreased focal areas of calcification. Several cysts\nA: Chondrosarcoma"
+      "rawText": "Pt w worsening pain in left thigh. INcreased focal areas of calcification. Several cysts\nA: Chondrosarcoma",
+      "repeatGroup": "rep-26",
+      "repeatLabel": "Chondrosarcoma (Histo)",
+      "repeatCount": 2,
+      "repeatAlsoIn": [
+        {
+          "qnum": 319,
+          "nbme": 21,
+          "blockQnum": 1,
+          "era": "classic"
+        }
+      ]
     },
     {
       "id": "i34",
@@ -859,7 +1005,18 @@
       "notes": [
         "A: Caused by pulmonary arteriovenous shunting (hereditary hemorrhagic telangiectasia)"
       ],
-      "rawText": "Pt w progressive SOB on exertion + recurrent nosebleeds. Albuterol doesn’t help\nA: Caused by pulmonary arteriovenous shunting (hereditary hemorrhagic telangiectasia)"
+      "rawText": "Pt w progressive SOB on exertion + recurrent nosebleeds. Albuterol doesn’t help\nA: Caused by pulmonary arteriovenous shunting (hereditary hemorrhagic telangiectasia)",
+      "repeatGroup": "rep-22",
+      "repeatLabel": "Osler-Weber-Rendu Syndrome",
+      "repeatCount": 2,
+      "repeatAlsoIn": [
+        {
+          "qnum": 306,
+          "nbme": 18,
+          "blockQnum": 8,
+          "era": "classic"
+        }
+      ]
     },
     {
       "id": "i39",
@@ -906,7 +1063,18 @@
       "notes": [
         "A: type 4 delayed hypersensitivity rxn (sarcoidosis)"
       ],
-      "rawText": "3 mo history of fevers, weakness, night sweats. Biopsy of enlarged axillary lymph nodes,\nnegative acid fast stain\nA: type 4 delayed hypersensitivity rxn (sarcoidosis)"
+      "rawText": "3 mo history of fevers, weakness, night sweats. Biopsy of enlarged axillary lymph nodes,\nnegative acid fast stain\nA: type 4 delayed hypersensitivity rxn (sarcoidosis)",
+      "repeatGroup": "rep-34",
+      "repeatLabel": "Granulomatous Inflammation (Histo)",
+      "repeatCount": 2,
+      "repeatAlsoIn": [
+        {
+          "qnum": 208,
+          "nbme": 5,
+          "blockQnum": 6,
+          "era": "classic"
+        }
+      ]
     },
     {
       "id": "i42",
@@ -1002,7 +1170,24 @@
       "height": 293,
       "headline": "Hydronephrosis",
       "notes": [],
-      "rawText": "Hydronephrosis"
+      "rawText": "Hydronephrosis",
+      "repeatGroup": "rep-02",
+      "repeatLabel": "Hydronephrosis / VUR Kidney",
+      "repeatCount": 3,
+      "repeatAlsoIn": [
+        {
+          "qnum": 180,
+          "nbme": 3,
+          "blockQnum": 4,
+          "era": "classic"
+        },
+        {
+          "qnum": 284,
+          "nbme": 15,
+          "blockQnum": 6,
+          "era": "classic"
+        }
+      ]
     },
     {
       "id": "i48",
@@ -1186,7 +1371,24 @@
       "height": 610,
       "headline": "Staghorn calculi (Proteus mirabilis)",
       "notes": [],
-      "rawText": "Staghorn calculi (Proteus mirabilis)"
+      "rawText": "Staghorn calculi (Proteus mirabilis)",
+      "repeatGroup": "rep-03",
+      "repeatLabel": "Staghorn Calculus (Gross)",
+      "repeatCount": 3,
+      "repeatAlsoIn": [
+        {
+          "qnum": 114,
+          "nbme": 29,
+          "blockQnum": 11,
+          "era": "new"
+        },
+        {
+          "qnum": 201,
+          "nbme": 4,
+          "blockQnum": 11,
+          "era": "classic"
+        }
+      ]
     },
     {
       "id": "i59",
@@ -1233,7 +1435,18 @@
       "height": 148,
       "headline": "Crest syndrome. Calcinosis cutis; Decreased esophageal motility, decreased LES tone (Esophageal dysmotility)",
       "notes": [],
-      "rawText": "Crest syndrome. Calcinosis cutis; Decreased esophageal motility, decreased LES tone (Esophageal\ndysmotility)"
+      "rawText": "Crest syndrome. Calcinosis cutis; Decreased esophageal motility, decreased LES tone (Esophageal\ndysmotility)",
+      "repeatGroup": "rep-13",
+      "repeatLabel": "Scleroderma / CREST (Hand)",
+      "repeatCount": 2,
+      "repeatAlsoIn": [
+        {
+          "qnum": 269,
+          "nbme": 13,
+          "blockQnum": 1,
+          "era": "classic"
+        }
+      ]
     },
     {
       "id": "i62",
@@ -1250,7 +1463,18 @@
       "notes": [
         "\"Does anyone else in the family have an itchy rash like this?\""
       ],
-      "rawText": "Scabies (Sarcoptes scabiei). Transmitted through skin to skin contact.\n\"Does anyone else in the family have an itchy rash like this?\""
+      "rawText": "Scabies (Sarcoptes scabiei). Transmitted through skin to skin contact.\n\"Does anyone else in the family have an itchy rash like this?\"",
+      "repeatGroup": "rep-05",
+      "repeatLabel": "Scabies (Hand)",
+      "repeatCount": 2,
+      "repeatAlsoIn": [
+        {
+          "qnum": 333,
+          "nbme": 22,
+          "blockQnum": 8,
+          "era": "classic"
+        }
+      ]
     },
     {
       "id": "i63",
@@ -1265,7 +1489,48 @@
       "height": 681,
       "headline": "Urothelial carcinoma. Smoking is the biggest risk factor",
       "notes": [],
-      "rawText": "Urothelial carcinoma. Smoking is the biggest risk factor"
+      "rawText": "Urothelial carcinoma. Smoking is the biggest risk factor",
+      "repeatGroup": "rep-01",
+      "repeatLabel": "Bisected Kidney + Ureter",
+      "repeatCount": 7,
+      "repeatAlsoIn": [
+        {
+          "qnum": 22,
+          "nbme": 25,
+          "blockQnum": 22,
+          "era": "new"
+        },
+        {
+          "qnum": 220,
+          "nbme": 6,
+          "blockQnum": 2,
+          "era": "classic"
+        },
+        {
+          "qnum": 294,
+          "nbme": 17,
+          "blockQnum": 5,
+          "era": "classic"
+        },
+        {
+          "qnum": 300,
+          "nbme": 18,
+          "blockQnum": 2,
+          "era": "classic"
+        },
+        {
+          "qnum": 316,
+          "nbme": 20,
+          "blockQnum": 3,
+          "era": "classic"
+        },
+        {
+          "qnum": 330,
+          "nbme": 22,
+          "blockQnum": 5,
+          "era": "classic"
+        }
+      ]
     },
     {
       "id": "i64",
@@ -1355,7 +1620,18 @@
       "height": 539,
       "headline": "Giardia lamblia. Can cause intestinal malabsorption",
       "notes": [],
-      "rawText": "Giardia lamblia. Can cause intestinal malabsorption"
+      "rawText": "Giardia lamblia. Can cause intestinal malabsorption",
+      "repeatGroup": "rep-11",
+      "repeatLabel": "Giardia lamblia",
+      "repeatCount": 2,
+      "repeatAlsoIn": [
+        {
+          "qnum": 322,
+          "nbme": 21,
+          "blockQnum": 4,
+          "era": "classic"
+        }
+      ]
     },
     {
       "id": "i70",
@@ -1483,7 +1759,18 @@
       "notes": [
         "A: Colonic carcinoma"
       ],
-      "rawText": "What is the most likely diagnosis? Image of liver with multiple metastases\nA: Colonic carcinoma"
+      "rawText": "What is the most likely diagnosis? Image of liver with multiple metastases\nA: Colonic carcinoma",
+      "repeatGroup": "rep-12",
+      "repeatLabel": "Liver Metastases (Gross)",
+      "repeatCount": 2,
+      "repeatAlsoIn": [
+        {
+          "qnum": 198,
+          "nbme": 4,
+          "blockQnum": 8,
+          "era": "classic"
+        }
+      ]
     },
     {
       "id": "i78",
@@ -1602,7 +1889,18 @@
       "notes": [
         "A: Tubular adenoma"
       ],
-      "rawText": "Repeat from older NBME. Q mentions that patient had been undergoing eval for occult\nblood in the stool. What is the most likely diagnosis? A: Tubular adenoma"
+      "rawText": "Repeat from older NBME. Q mentions that patient had been undergoing eval for occult\nblood in the stool. What is the most likely diagnosis? A: Tubular adenoma",
+      "repeatGroup": "rep-14",
+      "repeatLabel": "Intraluminal Colon Mass",
+      "repeatCount": 2,
+      "repeatAlsoIn": [
+        {
+          "qnum": 190,
+          "nbme": 3,
+          "blockQnum": 14,
+          "era": "classic"
+        }
+      ]
     },
     {
       "id": "i85",
@@ -1687,7 +1985,18 @@
       "notes": [
         "A: Dural bridging veins (subdural hematoma)"
       ],
-      "rawText": "Trauma to what vascular structures would cause this? A: Dural bridging veins\n(subdural hematoma)"
+      "rawText": "Trauma to what vascular structures would cause this? A: Dural bridging veins\n(subdural hematoma)",
+      "repeatGroup": "rep-16",
+      "repeatLabel": "Subdural Hematoma (CT)",
+      "repeatCount": 2,
+      "repeatAlsoIn": [
+        {
+          "qnum": 250,
+          "nbme": 11,
+          "blockQnum": 6,
+          "era": "classic"
+        }
+      ]
     },
     {
       "id": "i90",
@@ -1704,7 +2013,24 @@
       "notes": [
         "A: Obstructive uropathy. Image shows pyelonephritis from ascending UTI. Pregnant patients at high risk."
       ],
-      "rawText": "Might be a better quality image from an older NBME. Pregnant woman with 4-day\nhistory of fever and back pain (emphasizes that she has been crying frequently).\nHigh temp and CVA tenderness. What mechanism is likely cause? A: Obstructive\nuropathy. Image shows pyelonephritis from ascending UTI. Pregnant patients at\nhigh risk."
+      "rawText": "Might be a better quality image from an older NBME. Pregnant woman with 4-day\nhistory of fever and back pain (emphasizes that she has been crying frequently).\nHigh temp and CVA tenderness. What mechanism is likely cause? A: Obstructive\nuropathy. Image shows pyelonephritis from ascending UTI. Pregnant patients at\nhigh risk.",
+      "repeatGroup": "rep-04",
+      "repeatLabel": "Acute Pyelonephritis (Histo)",
+      "repeatCount": 3,
+      "repeatAlsoIn": [
+        {
+          "qnum": 15,
+          "nbme": 25,
+          "blockQnum": 15,
+          "era": "new"
+        },
+        {
+          "qnum": 242,
+          "nbme": 7,
+          "blockQnum": 10,
+          "era": "classic"
+        }
+      ]
     },
     {
       "id": "i91",
@@ -1721,7 +2047,18 @@
       "notes": [
         "A: Hemolytic disease of the newborn. Shows kernicterus."
       ],
-      "rawText": "From old NBME. Newborn born at 36 weeks gestation dies 3 days later. What is\nthe most likely underlying disease? A: Hemolytic disease of the newborn. Shows\nkernicterus."
+      "rawText": "From old NBME. Newborn born at 36 weeks gestation dies 3 days later. What is\nthe most likely underlying disease? A: Hemolytic disease of the newborn. Shows\nkernicterus.",
+      "repeatGroup": "rep-31",
+      "repeatLabel": "Kernicterus (Brain)",
+      "repeatCount": 2,
+      "repeatAlsoIn": [
+        {
+          "qnum": 247,
+          "nbme": 11,
+          "blockQnum": 3,
+          "era": "classic"
+        }
+      ]
     },
     {
       "id": "i92",
@@ -1755,7 +2092,18 @@
       "notes": [
         "A: Genital herpes"
       ],
-      "rawText": "From old NBME. Sexually active 20-year-old woman has erythematous, vesicular\nlesions on the vulva. Scraping of base of one of the vesicles is shown.\nDiagnosis? A: Genital herpes"
+      "rawText": "From old NBME. Sexually active 20-year-old woman has erythematous, vesicular\nlesions on the vulva. Scraping of base of one of the vesicles is shown.\nDiagnosis? A: Genital herpes",
+      "repeatGroup": "rep-06",
+      "repeatLabel": "Herpes (Tzanck Smear)",
+      "repeatCount": 2,
+      "repeatAlsoIn": [
+        {
+          "qnum": 309,
+          "nbme": 19,
+          "blockQnum": 3,
+          "era": "classic"
+        }
+      ]
     },
     {
       "id": "i94",
@@ -1804,7 +2152,18 @@
       "notes": [
         "A: Renal cell carcinoma."
       ],
-      "rawText": "Old NBME image. Renal biopsy. A: Renal cell carcinoma."
+      "rawText": "Old NBME image. Renal biopsy. A: Renal cell carcinoma.",
+      "repeatGroup": "rep-19",
+      "repeatLabel": "Clear Cell RCC (Biopsy)",
+      "repeatCount": 2,
+      "repeatAlsoIn": [
+        {
+          "qnum": 193,
+          "nbme": 4,
+          "blockQnum": 3,
+          "era": "classic"
+        }
+      ]
     },
     {
       "id": "i97",
@@ -1838,7 +2197,18 @@
       "notes": [
         "A: Perforated viscus (x-ray shows air under diaphragm)"
       ],
-      "rawText": "Patient comes to ED with severe shoulder and abdominal pain. Has high temp\nand shows signs of acute peritonitis. What is the most likely cause of these\nfindings? A: Perforated viscus (x-ray shows air under diaphragm)"
+      "rawText": "Patient comes to ED with severe shoulder and abdominal pain. Has high temp\nand shows signs of acute peritonitis. What is the most likely cause of these\nfindings? A: Perforated viscus (x-ray shows air under diaphragm)",
+      "repeatGroup": "rep-10",
+      "repeatLabel": "Pneumoperitoneum (CXR)",
+      "repeatCount": 2,
+      "repeatAlsoIn": [
+        {
+          "qnum": 266,
+          "nbme": 12,
+          "blockQnum": 10,
+          "era": "classic"
+        }
+      ]
     },
     {
       "id": "i99",
@@ -1855,7 +2225,18 @@
       "notes": [
         "A: Leptospirosis (because it’s a spirochete)"
       ],
-      "rawText": "From old NBME. Vignette describes little girl who gets this rash after a summer\nvacation in Maine (Lyme disease). Q: The likely cause of this patient's infection is\ntaxonomically and morphologically most similar to the infectious agent of which\nof the following conditions? A: Leptospirosis (because it’s a spirochete)"
+      "rawText": "From old NBME. Vignette describes little girl who gets this rash after a summer\nvacation in Maine (Lyme disease). Q: The likely cause of this patient's infection is\ntaxonomically and morphologically most similar to the infectious agent of which\nof the following conditions? A: Leptospirosis (because it’s a spirochete)",
+      "repeatGroup": "rep-08",
+      "repeatLabel": "Lyme Disease (Erythema Migrans)",
+      "repeatCount": 2,
+      "repeatAlsoIn": [
+        {
+          "qnum": 252,
+          "nbme": 11,
+          "blockQnum": 8,
+          "era": "classic"
+        }
+      ]
     },
     {
       "id": "i100",
@@ -2039,7 +2420,18 @@
       "height": 326,
       "headline": "A- Trichotillomania",
       "notes": [],
-      "rawText": "A- Trichotillomania"
+      "rawText": "A- Trichotillomania",
+      "repeatGroup": "rep-27",
+      "repeatLabel": "Trichotillomania (Scalp)",
+      "repeatCount": 2,
+      "repeatAlsoIn": [
+        {
+          "qnum": 325,
+          "nbme": 21,
+          "blockQnum": 7,
+          "era": "classic"
+        }
+      ]
     },
     {
       "id": "i111",
@@ -2108,7 +2500,24 @@
       "notes": [
         "A- Proteus"
       ],
-      "rawText": "Q- Alkaline urine. Cause?\nA- Proteus"
+      "rawText": "Q- Alkaline urine. Cause?\nA- Proteus",
+      "repeatGroup": "rep-03",
+      "repeatLabel": "Staghorn Calculus (Gross)",
+      "repeatCount": 3,
+      "repeatAlsoIn": [
+        {
+          "qnum": 58,
+          "nbme": 27,
+          "blockQnum": 7,
+          "era": "new"
+        },
+        {
+          "qnum": 201,
+          "nbme": 4,
+          "blockQnum": 11,
+          "era": "classic"
+        }
+      ]
     },
     {
       "id": "i115",
@@ -2144,7 +2553,18 @@
         "A- Malrotation",
         "Clue- First image shows air-fluid levels due to obstruction (caused by volvulus). Second image shows small intestine only on right side"
       ],
-      "rawText": "Q- Young adult male with abdominal pain and distension. What developmental anomaly?\nA- Malrotation\nClue- First image shows air-fluid levels due to obstruction (caused by volvulus). Second image\nshows small intestine only on right side"
+      "rawText": "Q- Young adult male with abdominal pain and distension. What developmental anomaly?\nA- Malrotation\nClue- First image shows air-fluid levels due to obstruction (caused by volvulus). Second image\nshows small intestine only on right side",
+      "repeatGroup": "rep-17",
+      "repeatLabel": "Malrotation (X-ray)",
+      "repeatCount": 2,
+      "repeatAlsoIn": [
+        {
+          "qnum": 259,
+          "nbme": 12,
+          "blockQnum": 3,
+          "era": "classic"
+        }
+      ]
     },
     {
       "id": "i117",
@@ -2267,7 +2687,18 @@
         "A- T-lymphocyte",
         "Clue- Basophilic nuclear inclusion bodies (CMV pneumonia)"
       ],
-      "rawText": "Q- Teenager with interstitial pneumonia. Bone marrow transplant 2 months ago. Decreased\nfunction of what predisposed to this condition?\nA- T-lymphocyte\nClue- Basophilic nuclear inclusion bodies (CMV pneumonia)"
+      "rawText": "Q- Teenager with interstitial pneumonia. Bone marrow transplant 2 months ago. Decreased\nfunction of what predisposed to this condition?\nA- T-lymphocyte\nClue- Basophilic nuclear inclusion bodies (CMV pneumonia)",
+      "repeatGroup": "rep-25",
+      "repeatLabel": "CMV (Owl's Eye — Slide 2)",
+      "repeatCount": 2,
+      "repeatAlsoIn": [
+        {
+          "qnum": 194,
+          "nbme": 4,
+          "blockQnum": 4,
+          "era": "classic"
+        }
+      ]
     },
     {
       "id": "i124",
@@ -2434,7 +2865,18 @@
       "height": 474,
       "headline": "Also seen on another NBME → MENINGIOMA - most common adult brain tumor - tumor is well circumscribed, extra axial + compress the parenchyma",
       "notes": [],
-      "rawText": "Also seen on another NBME → MENINGIOMA - most common adult brain tumor - tumor\nis well circumscribed, extra axial + compress the parenchyma"
+      "rawText": "Also seen on another NBME → MENINGIOMA - most common adult brain tumor - tumor\nis well circumscribed, extra axial + compress the parenchyma",
+      "repeatGroup": "rep-32",
+      "repeatLabel": "Meningioma (Brain)",
+      "repeatCount": 2,
+      "repeatAlsoIn": [
+        {
+          "qnum": 314,
+          "nbme": 20,
+          "blockQnum": 1,
+          "era": "classic"
+        }
+      ]
     },
     {
       "id": "i134",
@@ -2449,7 +2891,18 @@
       "height": 398,
       "headline": "Coccidioides immitis → silver stain shows large spherules containing endospores",
       "notes": [],
-      "rawText": "Coccidioides immitis → silver stain shows large spherules containing endospores"
+      "rawText": "Coccidioides immitis → silver stain shows large spherules containing endospores",
+      "repeatGroup": "rep-30",
+      "repeatLabel": "Coccidioides immitis",
+      "repeatCount": 2,
+      "repeatAlsoIn": [
+        {
+          "qnum": 249,
+          "nbme": 11,
+          "blockQnum": 5,
+          "era": "classic"
+        }
+      ]
     },
     {
       "id": "i135",
@@ -2518,7 +2971,18 @@
       "notes": [
         "NBME Explanation: Peutz-Jeghers syndrome is an autosomal dominant polyposis in which hamartomatous polyps occur in the colon and gastrointestinal (GI) tract, and pigmented macules are found in or around the mouth, lips, hands, and genitalia. It is associated with increased risk for breast and GI tract cancers (eg, colorectal, stomach, small bowel, pancreatic). Hamartomatous polyps are characterized by disorganized growth of tissue similar to normal native tissue. When solitary, they are usually benign and do not carry a significant risk for malignant transformation, however when syndromic they are associated with increased risk in gastrointestinal tract cancers. Patients with Peutz-Jeghers syndrome may have intestinal obstruction or intussusception as their presenting symptom, such as in this patient. Polyps can serve as a lead point for intussusception or obstruct the gastrointestinal lumen. Polyps can also cause chronic occult bleeding, leading to a hypochromic microcytic anemia."
       ],
-      "rawText": "Repeat from another NBME → Peutz-Jeghers syndrome\nNBME Explanation: Peutz-Jeghers syndrome is an autosomal dominant polyposis in which hamartomatous polyps occur in the colon and gastrointestinal (GI) tract, and pigmented macules are found in or around the mouth, lips, hands, and genitalia. It is associated with increased risk for breast and GI tract cancers (eg, colorectal, stomach, small bowel, pancreatic). Hamartomatous polyps are characterized by disorganized growth of tissue similar to normal native tissue. When solitary, they are usually benign and do not carry a significant risk for malignant transformation, however when syndromic they are associated with increased risk in gastrointestinal tract cancers. Patients with Peutz-Jeghers syndrome may have intestinal obstruction or intussusception as their presenting symptom, such as in this patient. Polyps can serve as a lead point for intussusception or obstruct the gastrointestinal lumen. Polyps can also cause chronic occult bleeding, leading to a hypochromic microcytic anemia."
+      "rawText": "Repeat from another NBME → Peutz-Jeghers syndrome\nNBME Explanation: Peutz-Jeghers syndrome is an autosomal dominant polyposis in which hamartomatous polyps occur in the colon and gastrointestinal (GI) tract, and pigmented macules are found in or around the mouth, lips, hands, and genitalia. It is associated with increased risk for breast and GI tract cancers (eg, colorectal, stomach, small bowel, pancreatic). Hamartomatous polyps are characterized by disorganized growth of tissue similar to normal native tissue. When solitary, they are usually benign and do not carry a significant risk for malignant transformation, however when syndromic they are associated with increased risk in gastrointestinal tract cancers. Patients with Peutz-Jeghers syndrome may have intestinal obstruction or intussusception as their presenting symptom, such as in this patient. Polyps can serve as a lead point for intussusception or obstruct the gastrointestinal lumen. Polyps can also cause chronic occult bleeding, leading to a hypochromic microcytic anemia.",
+      "repeatGroup": "rep-29",
+      "repeatLabel": "Peutz-Jeghers Syndrome (Lips)",
+      "repeatCount": 2,
+      "repeatAlsoIn": [
+        {
+          "qnum": 287,
+          "nbme": 16,
+          "blockQnum": 3,
+          "era": "classic"
+        }
+      ]
     },
     {
       "id": "i139",
@@ -2563,7 +3027,18 @@
       "height": 610,
       "headline": "Hepatitis → apoptosis, can see councilman bodies (eosinophilic cytoplasm in lower left quadrant of slide) which represents hepatocytes in a state of apoptosis or necrosis.",
       "notes": [],
-      "rawText": "Hepatitis → apoptosis, can see councilman bodies ( eosinophilic cytoplasm in lower left\nquadrant of slide) which represents hepatocytes in a state of apoptosis or necrosis."
+      "rawText": "Hepatitis → apoptosis, can see councilman bodies ( eosinophilic cytoplasm in lower left\nquadrant of slide) which represents hepatocytes in a state of apoptosis or necrosis.",
+      "repeatGroup": "rep-18",
+      "repeatLabel": "Hepatitis (Councilman Bodies)",
+      "repeatCount": 2,
+      "repeatAlsoIn": [
+        {
+          "qnum": 12,
+          "nbme": 25,
+          "blockQnum": 12,
+          "era": "new"
+        }
+      ]
     },
     {
       "id": "i142",
@@ -2692,7 +3167,18 @@
       "height": 453,
       "headline": "Cafe au lait spot. When by itself usually benign.",
       "notes": [],
-      "rawText": "Cafe au lait spot. When by itself usually benign."
+      "rawText": "Cafe au lait spot. When by itself usually benign.",
+      "repeatGroup": "rep-33",
+      "repeatLabel": "Café-au-lait Spot (Skin)",
+      "repeatCount": 2,
+      "repeatAlsoIn": [
+        {
+          "qnum": 163,
+          "nbme": 1,
+          "blockQnum": 8,
+          "era": "classic"
+        }
+      ]
     },
     {
       "id": "i150",
@@ -2707,7 +3193,18 @@
       "height": 455,
       "headline": "Repeat from another NBME. Bullet in spleen",
       "notes": [],
-      "rawText": "Repeat from another NBME. Bullet in spleen"
+      "rawText": "Repeat from another NBME. Bullet in spleen",
+      "repeatGroup": "rep-28",
+      "repeatLabel": "Bullet in Spleen (CT)",
+      "repeatCount": 2,
+      "repeatAlsoIn": [
+        {
+          "qnum": 253,
+          "nbme": 11,
+          "blockQnum": 9,
+          "era": "classic"
+        }
+      ]
     },
     {
       "id": "i151",
@@ -2769,7 +3266,18 @@
       "height": 575,
       "headline": "Infamous NBME repeat - external hemorrhoid",
       "notes": [],
-      "rawText": "Infamous NBME repeat - external hemorrhoid"
+      "rawText": "Infamous NBME repeat - external hemorrhoid",
+      "repeatGroup": "rep-20",
+      "repeatLabel": "External Hemorrhoid (Thrombosed)",
+      "repeatCount": 2,
+      "repeatAlsoIn": [
+        {
+          "qnum": 283,
+          "nbme": 15,
+          "blockQnum": 5,
+          "era": "classic"
+        }
+      ]
     },
     {
       "id": "i155",
@@ -2904,7 +3412,18 @@
       "height": 200,
       "headline": "Neurofibromatosis (NF-1)",
       "notes": [],
-      "rawText": "Neurofibromatosis (NF-1)"
+      "rawText": "Neurofibromatosis (NF-1)",
+      "repeatGroup": "rep-33",
+      "repeatLabel": "Café-au-lait Spot (Skin)",
+      "repeatCount": 2,
+      "repeatAlsoIn": [
+        {
+          "qnum": 149,
+          "nbme": 30,
+          "blockQnum": 19,
+          "era": "new"
+        }
+      ]
     },
     {
       "id": "i164",
@@ -2979,7 +3498,18 @@
       "height": 360,
       "headline": "Pulmonary infarct",
       "notes": [],
-      "rawText": "Pulmonary infarct"
+      "rawText": "Pulmonary infarct",
+      "repeatGroup": "rep-35",
+      "repeatLabel": "Pulmonary Infarct (Gross)",
+      "repeatCount": 2,
+      "repeatAlsoIn": [
+        {
+          "qnum": 216,
+          "nbme": 5,
+          "blockQnum": 14,
+          "era": "classic"
+        }
+      ]
     },
     {
       "id": "i169",
@@ -3009,7 +3539,18 @@
       "height": 288,
       "headline": "CMV",
       "notes": [],
-      "rawText": "CMV"
+      "rawText": "CMV",
+      "repeatGroup": "rep-24",
+      "repeatLabel": "CMV (Owl's Eye — Slide 1)",
+      "repeatCount": 2,
+      "repeatAlsoIn": [
+        {
+          "qnum": 6,
+          "nbme": 25,
+          "blockQnum": 6,
+          "era": "new"
+        }
+      ]
     },
     {
       "id": "i171",
@@ -3159,7 +3700,24 @@
       "height": 214,
       "headline": "Girl with chronic renal insufficiency -> what is the cause of that insufficiency from the picture -> Vesicoureteral reflux. (Tbh I hate this pic !!!)",
       "notes": [],
-      "rawText": "Girl with chronic renal\ninsufficiency -> what is\nthe cause of that\ninsufficiency from the\npicture ->\nVesicoureteral reflux.\n(Tbh I hate this pic !!!)"
+      "rawText": "Girl with chronic renal\ninsufficiency -> what is\nthe cause of that\ninsufficiency from the\npicture ->\nVesicoureteral reflux.\n(Tbh I hate this pic !!!)",
+      "repeatGroup": "rep-02",
+      "repeatLabel": "Hydronephrosis / VUR Kidney",
+      "repeatCount": 3,
+      "repeatAlsoIn": [
+        {
+          "qnum": 47,
+          "nbme": 26,
+          "blockQnum": 21,
+          "era": "new"
+        },
+        {
+          "qnum": 284,
+          "nbme": 15,
+          "blockQnum": 6,
+          "era": "classic"
+        }
+      ]
     },
     {
       "id": "i181",
@@ -3309,7 +3867,18 @@
       "height": 384,
       "headline": "Intraluminal mass in transverse colon -> most likely adenocarcinoma. Vignette helps, because it can also look like adenoma",
       "notes": [],
-      "rawText": "Intraluminal mass in\ntransverse colon -> most\nlikely adenocarcinoma.\nVignette helps, because it\ncan also look like adenoma"
+      "rawText": "Intraluminal mass in\ntransverse colon -> most\nlikely adenocarcinoma.\nVignette helps, because it\ncan also look like adenoma",
+      "repeatGroup": "rep-14",
+      "repeatLabel": "Intraluminal Colon Mass",
+      "repeatCount": 2,
+      "repeatAlsoIn": [
+        {
+          "qnum": 84,
+          "nbme": 28,
+          "blockQnum": 11,
+          "era": "new"
+        }
+      ]
     },
     {
       "id": "i191",
@@ -3354,7 +3923,18 @@
       "height": 316,
       "headline": "Solid cystic mass in right kidney ->> RCC",
       "notes": [],
-      "rawText": "Solid cystic mass in right\nkidney ->> RCC"
+      "rawText": "Solid cystic mass in right\nkidney ->> RCC",
+      "repeatGroup": "rep-19",
+      "repeatLabel": "Clear Cell RCC (Biopsy)",
+      "repeatCount": 2,
+      "repeatAlsoIn": [
+        {
+          "qnum": 96,
+          "nbme": 28,
+          "blockQnum": 23,
+          "era": "new"
+        }
+      ]
     },
     {
       "id": "i194",
@@ -3369,7 +3949,18 @@
       "height": 320,
       "headline": "CMV",
       "notes": [],
-      "rawText": "CMV"
+      "rawText": "CMV",
+      "repeatGroup": "rep-25",
+      "repeatLabel": "CMV (Owl's Eye — Slide 2)",
+      "repeatCount": 2,
+      "repeatAlsoIn": [
+        {
+          "qnum": 123,
+          "nbme": 29,
+          "blockQnum": 20,
+          "era": "new"
+        }
+      ]
     },
     {
       "id": "i195",
@@ -3429,7 +4020,18 @@
       "height": 216,
       "headline": "Bloodborne metastasis to liver",
       "notes": [],
-      "rawText": "Bloodborne metastasis\nto liver"
+      "rawText": "Bloodborne metastasis\nto liver",
+      "repeatGroup": "rep-12",
+      "repeatLabel": "Liver Metastases (Gross)",
+      "repeatCount": 2,
+      "repeatAlsoIn": [
+        {
+          "qnum": 77,
+          "nbme": 28,
+          "blockQnum": 4,
+          "era": "new"
+        }
+      ]
     },
     {
       "id": "i199",
@@ -3474,7 +4076,24 @@
       "height": 324,
       "headline": "Staghorn calculus",
       "notes": [],
-      "rawText": "Staghorn calculus"
+      "rawText": "Staghorn calculus",
+      "repeatGroup": "rep-03",
+      "repeatLabel": "Staghorn Calculus (Gross)",
+      "repeatCount": 3,
+      "repeatAlsoIn": [
+        {
+          "qnum": 58,
+          "nbme": 27,
+          "blockQnum": 7,
+          "era": "new"
+        },
+        {
+          "qnum": 114,
+          "nbme": 29,
+          "blockQnum": 11,
+          "era": "new"
+        }
+      ]
     },
     {
       "id": "i202",
@@ -3579,7 +4198,18 @@
       "height": 468,
       "headline": "Granulomatous inflammation",
       "notes": [],
-      "rawText": "Granulomatous\ninflammation"
+      "rawText": "Granulomatous\ninflammation",
+      "repeatGroup": "rep-34",
+      "repeatLabel": "Granulomatous Inflammation (Histo)",
+      "repeatCount": 2,
+      "repeatAlsoIn": [
+        {
+          "qnum": 41,
+          "nbme": 26,
+          "blockQnum": 15,
+          "era": "new"
+        }
+      ]
     },
     {
       "id": "i209",
@@ -3699,7 +4329,18 @@
       "height": 446,
       "headline": "Pulmonary infarct",
       "notes": [],
-      "rawText": "Pulmonary infarct"
+      "rawText": "Pulmonary infarct",
+      "repeatGroup": "rep-35",
+      "repeatLabel": "Pulmonary Infarct (Gross)",
+      "repeatCount": 2,
+      "repeatAlsoIn": [
+        {
+          "qnum": 168,
+          "nbme": 2,
+          "blockQnum": 2,
+          "era": "classic"
+        }
+      ]
     },
     {
       "id": "i217",
@@ -3761,7 +4402,48 @@
       "notes": [
         "Ureteral obstruction (autopsy of 69-yr-old)"
       ],
-      "rawText": "And here is the\nlegendary NBME\npicture, which everyone\nloves\nUreteral obstruction\n(autopsy of 69-yr-old)"
+      "rawText": "And here is the\nlegendary NBME\npicture, which everyone\nloves\nUreteral obstruction\n(autopsy of 69-yr-old)",
+      "repeatGroup": "rep-01",
+      "repeatLabel": "Bisected Kidney + Ureter",
+      "repeatCount": 7,
+      "repeatAlsoIn": [
+        {
+          "qnum": 22,
+          "nbme": 25,
+          "blockQnum": 22,
+          "era": "new"
+        },
+        {
+          "qnum": 63,
+          "nbme": 27,
+          "blockQnum": 12,
+          "era": "new"
+        },
+        {
+          "qnum": 294,
+          "nbme": 17,
+          "blockQnum": 5,
+          "era": "classic"
+        },
+        {
+          "qnum": 300,
+          "nbme": 18,
+          "blockQnum": 2,
+          "era": "classic"
+        },
+        {
+          "qnum": 316,
+          "nbme": 20,
+          "blockQnum": 3,
+          "era": "classic"
+        },
+        {
+          "qnum": 330,
+          "nbme": 22,
+          "blockQnum": 5,
+          "era": "classic"
+        }
+      ]
     },
     {
       "id": "i221",
@@ -4091,7 +4773,24 @@
       "height": 454,
       "headline": "Acute Pyelonephritis",
       "notes": [],
-      "rawText": "Acute Pyelonephritis"
+      "rawText": "Acute Pyelonephritis",
+      "repeatGroup": "rep-04",
+      "repeatLabel": "Acute Pyelonephritis (Histo)",
+      "repeatCount": 3,
+      "repeatAlsoIn": [
+        {
+          "qnum": 15,
+          "nbme": 25,
+          "blockQnum": 15,
+          "era": "new"
+        },
+        {
+          "qnum": 90,
+          "nbme": 28,
+          "blockQnum": 17,
+          "era": "new"
+        }
+      ]
     },
     {
       "id": "i243",
@@ -4121,7 +4820,18 @@
       "height": 558,
       "headline": "Diabetic Glomerulosclerosis",
       "notes": [],
-      "rawText": "Diabetic Glomerulosclerosis"
+      "rawText": "Diabetic Glomerulosclerosis",
+      "repeatGroup": "rep-15",
+      "repeatLabel": "Diabetic Glomerulosclerosis",
+      "repeatCount": 2,
+      "repeatAlsoIn": [
+        {
+          "qnum": 20,
+          "nbme": 25,
+          "blockQnum": 20,
+          "era": "new"
+        }
+      ]
     },
     {
       "id": "i245",
@@ -4166,7 +4876,18 @@
       "height": 302,
       "headline": "Kernicterus from unconjugated hyperbilirubinemia",
       "notes": [],
-      "rawText": "Kernicterus from\nunconjugated\nhyperbilirubinemia"
+      "rawText": "Kernicterus from\nunconjugated\nhyperbilirubinemia",
+      "repeatGroup": "rep-31",
+      "repeatLabel": "Kernicterus (Brain)",
+      "repeatCount": 2,
+      "repeatAlsoIn": [
+        {
+          "qnum": 91,
+          "nbme": 28,
+          "blockQnum": 18,
+          "era": "new"
+        }
+      ]
     },
     {
       "id": "i248",
@@ -4196,7 +4917,18 @@
       "height": 228,
       "headline": "Coccidioides immitis",
       "notes": [],
-      "rawText": "Coccidioides immitis"
+      "rawText": "Coccidioides immitis",
+      "repeatGroup": "rep-30",
+      "repeatLabel": "Coccidioides immitis",
+      "repeatCount": 2,
+      "repeatAlsoIn": [
+        {
+          "qnum": 134,
+          "nbme": 30,
+          "blockQnum": 4,
+          "era": "new"
+        }
+      ]
     },
     {
       "id": "i250",
@@ -4211,7 +4943,18 @@
       "height": 310,
       "headline": "Subdural hematoma",
       "notes": [],
-      "rawText": "Subdural hematoma"
+      "rawText": "Subdural hematoma",
+      "repeatGroup": "rep-16",
+      "repeatLabel": "Subdural Hematoma (CT)",
+      "repeatCount": 2,
+      "repeatAlsoIn": [
+        {
+          "qnum": 89,
+          "nbme": 28,
+          "blockQnum": 16,
+          "era": "new"
+        }
+      ]
     },
     {
       "id": "i251",
@@ -4241,7 +4984,18 @@
       "height": 324,
       "headline": "Lyme disease and leptospirosis (Spirochete infections)",
       "notes": [],
-      "rawText": "Lyme disease and\nleptospirosis\n(Spirochete infections)"
+      "rawText": "Lyme disease and\nleptospirosis\n(Spirochete infections)",
+      "repeatGroup": "rep-08",
+      "repeatLabel": "Lyme Disease (Erythema Migrans)",
+      "repeatCount": 2,
+      "repeatAlsoIn": [
+        {
+          "qnum": 99,
+          "nbme": 28,
+          "blockQnum": 26,
+          "era": "new"
+        }
+      ]
     },
     {
       "id": "i253",
@@ -4256,7 +5010,18 @@
       "height": 292,
       "headline": "Spleen is damaged from gun shot",
       "notes": [],
-      "rawText": "Spleen is damaged from\ngun shot"
+      "rawText": "Spleen is damaged from\ngun shot",
+      "repeatGroup": "rep-28",
+      "repeatLabel": "Bullet in Spleen (CT)",
+      "repeatCount": 2,
+      "repeatAlsoIn": [
+        {
+          "qnum": 150,
+          "nbme": 30,
+          "blockQnum": 20,
+          "era": "new"
+        }
+      ]
     },
     {
       "id": "i254",
@@ -4346,7 +5111,18 @@
       "height": 332,
       "headline": "Malrotation",
       "notes": [],
-      "rawText": "Malrotation"
+      "rawText": "Malrotation",
+      "repeatGroup": "rep-17",
+      "repeatLabel": "Malrotation (X-ray)",
+      "repeatCount": 2,
+      "repeatAlsoIn": [
+        {
+          "qnum": 116,
+          "nbme": 29,
+          "blockQnum": 13,
+          "era": "new"
+        }
+      ]
     },
     {
       "id": "i260",
@@ -4451,7 +5227,18 @@
       "height": 312,
       "headline": "Perforated viscus -> causing pneumoperitoneum",
       "notes": [],
-      "rawText": "Perforated viscus -> causing\npneumoperitoneum"
+      "rawText": "Perforated viscus -> causing\npneumoperitoneum",
+      "repeatGroup": "rep-10",
+      "repeatLabel": "Pneumoperitoneum (CXR)",
+      "repeatCount": 2,
+      "repeatAlsoIn": [
+        {
+          "qnum": 98,
+          "nbme": 28,
+          "blockQnum": 25,
+          "era": "new"
+        }
+      ]
     },
     {
       "id": "i267",
@@ -4466,7 +5253,18 @@
       "height": 326,
       "headline": "1-week history of fever -> So you guys already know -> Kawasaki disease or mucocutaneous lymph node syndrome",
       "notes": [],
-      "rawText": "1-week history of fever -\n> So you guys already\nknow -> Kawasaki\ndisease or\nmucocutaneous lymph\nnode syndrome"
+      "rawText": "1-week history of fever -\n> So you guys already\nknow -> Kawasaki\ndisease or\nmucocutaneous lymph\nnode syndrome",
+      "repeatGroup": "rep-09",
+      "repeatLabel": "Kawasaki Disease (Tongue)",
+      "repeatCount": 2,
+      "repeatAlsoIn": [
+        {
+          "qnum": 17,
+          "nbme": 25,
+          "blockQnum": 17,
+          "era": "new"
+        }
+      ]
     },
     {
       "id": "i268",
@@ -4496,7 +5294,18 @@
       "height": 200,
       "headline": "Scleroderma/CREST",
       "notes": [],
-      "rawText": "Scleroderma/CREST"
+      "rawText": "Scleroderma/CREST",
+      "repeatGroup": "rep-13",
+      "repeatLabel": "Scleroderma / CREST (Hand)",
+      "repeatCount": 2,
+      "repeatAlsoIn": [
+        {
+          "qnum": 61,
+          "nbme": 27,
+          "blockQnum": 10,
+          "era": "new"
+        }
+      ]
     },
     {
       "id": "i270",
@@ -4706,7 +5515,18 @@
       "height": 416,
       "headline": "The legendary external hemorrhoid picture (with thrombosis)",
       "notes": [],
-      "rawText": "The legendary external\nhemorrhoid picture (with\nthrombosis)"
+      "rawText": "The legendary external\nhemorrhoid picture (with\nthrombosis)",
+      "repeatGroup": "rep-20",
+      "repeatLabel": "External Hemorrhoid (Thrombosed)",
+      "repeatCount": 2,
+      "repeatAlsoIn": [
+        {
+          "qnum": 154,
+          "nbme": 30,
+          "blockQnum": 24,
+          "era": "new"
+        }
+      ]
     },
     {
       "id": "i284",
@@ -4721,7 +5541,24 @@
       "height": 294,
       "headline": "Same exact picture as in NBME 3, but different vignette. Now this is hydronephrosis. Can’t they even afford to have better pictures !!!",
       "notes": [],
-      "rawText": "Same exact picture as in\nNBME 3, but different\nvignette. Now this is\nhydronephrosis. Can’t\nthey even afford to have\nbetter pictures !!!"
+      "rawText": "Same exact picture as in\nNBME 3, but different\nvignette. Now this is\nhydronephrosis. Can’t\nthey even afford to have\nbetter pictures !!!",
+      "repeatGroup": "rep-02",
+      "repeatLabel": "Hydronephrosis / VUR Kidney",
+      "repeatCount": 3,
+      "repeatAlsoIn": [
+        {
+          "qnum": 47,
+          "nbme": 26,
+          "blockQnum": 21,
+          "era": "new"
+        },
+        {
+          "qnum": 180,
+          "nbme": 3,
+          "blockQnum": 4,
+          "era": "classic"
+        }
+      ]
     },
     {
       "id": "i285",
@@ -4766,7 +5603,18 @@
       "height": 220,
       "headline": "Peutz-Jeghers Syndrome",
       "notes": [],
-      "rawText": "Peutz-Jeghers Syndrome"
+      "rawText": "Peutz-Jeghers Syndrome",
+      "repeatGroup": "rep-29",
+      "repeatLabel": "Peutz-Jeghers Syndrome (Lips)",
+      "repeatCount": 2,
+      "repeatAlsoIn": [
+        {
+          "qnum": 138,
+          "nbme": 30,
+          "blockQnum": 8,
+          "era": "new"
+        }
+      ]
     },
     {
       "id": "i288",
@@ -4796,7 +5644,18 @@
       "height": 328,
       "headline": "Cryptococcus",
       "notes": [],
-      "rawText": "Cryptococcus"
+      "rawText": "Cryptococcus",
+      "repeatGroup": "rep-23",
+      "repeatLabel": "Cryptococcus",
+      "repeatCount": 2,
+      "repeatAlsoIn": [
+        {
+          "qnum": 4,
+          "nbme": 25,
+          "blockQnum": 4,
+          "era": "new"
+        }
+      ]
     },
     {
       "id": "i290",
@@ -4873,7 +5732,48 @@
       "notes": [
         "Congenital Ureteral obstruction. Phew !! Not that different from the last one (NBME 4)"
       ],
-      "rawText": "Here comes the legendary\npicture again !!! But what\ncould it be this time\naround??\nCongenital Ureteral\nobstruction. Phew !! Not\nthat different from the last\none (NBME 4)"
+      "rawText": "Here comes the legendary\npicture again !!! But what\ncould it be this time\naround??\nCongenital Ureteral\nobstruction. Phew !! Not\nthat different from the last\none (NBME 4)",
+      "repeatGroup": "rep-01",
+      "repeatLabel": "Bisected Kidney + Ureter",
+      "repeatCount": 7,
+      "repeatAlsoIn": [
+        {
+          "qnum": 22,
+          "nbme": 25,
+          "blockQnum": 22,
+          "era": "new"
+        },
+        {
+          "qnum": 63,
+          "nbme": 27,
+          "blockQnum": 12,
+          "era": "new"
+        },
+        {
+          "qnum": 220,
+          "nbme": 6,
+          "blockQnum": 2,
+          "era": "classic"
+        },
+        {
+          "qnum": 300,
+          "nbme": 18,
+          "blockQnum": 2,
+          "era": "classic"
+        },
+        {
+          "qnum": 316,
+          "nbme": 20,
+          "blockQnum": 3,
+          "era": "classic"
+        },
+        {
+          "qnum": 330,
+          "nbme": 22,
+          "blockQnum": 5,
+          "era": "classic"
+        }
+      ]
     },
     {
       "id": "i295",
@@ -4965,7 +5865,48 @@
       "notes": [
         "Now the answer is diffuse cortical necrosis lol. Vignette goes with tubular atrophy because of posterior urethral valves"
       ],
-      "rawText": "Oh no !! What now??\nNow the answer is diffuse\ncortical necrosis lol. Vignette\ngoes with tubular atrophy\nbecause of posterior urethral\nvalves"
+      "rawText": "Oh no !! What now??\nNow the answer is diffuse\ncortical necrosis lol. Vignette\ngoes with tubular atrophy\nbecause of posterior urethral\nvalves",
+      "repeatGroup": "rep-01",
+      "repeatLabel": "Bisected Kidney + Ureter",
+      "repeatCount": 7,
+      "repeatAlsoIn": [
+        {
+          "qnum": 22,
+          "nbme": 25,
+          "blockQnum": 22,
+          "era": "new"
+        },
+        {
+          "qnum": 63,
+          "nbme": 27,
+          "blockQnum": 12,
+          "era": "new"
+        },
+        {
+          "qnum": 220,
+          "nbme": 6,
+          "blockQnum": 2,
+          "era": "classic"
+        },
+        {
+          "qnum": 294,
+          "nbme": 17,
+          "blockQnum": 5,
+          "era": "classic"
+        },
+        {
+          "qnum": 316,
+          "nbme": 20,
+          "blockQnum": 3,
+          "era": "classic"
+        },
+        {
+          "qnum": 330,
+          "nbme": 22,
+          "blockQnum": 5,
+          "era": "classic"
+        }
+      ]
     },
     {
       "id": "i301",
@@ -5055,7 +5996,18 @@
       "height": 282,
       "headline": "Osler-Weber-Rendu Syndrome",
       "notes": [],
-      "rawText": "Osler-Weber-\nRendu Syndrome"
+      "rawText": "Osler-Weber-\nRendu Syndrome",
+      "repeatGroup": "rep-22",
+      "repeatLabel": "Osler-Weber-Rendu Syndrome",
+      "repeatCount": 2,
+      "repeatAlsoIn": [
+        {
+          "qnum": 38,
+          "nbme": 26,
+          "blockQnum": 12,
+          "era": "new"
+        }
+      ]
     },
     {
       "id": "i307",
@@ -5100,7 +6052,18 @@
       "height": 338,
       "headline": "Herpes",
       "notes": [],
-      "rawText": "Herpes"
+      "rawText": "Herpes",
+      "repeatGroup": "rep-06",
+      "repeatLabel": "Herpes (Tzanck Smear)",
+      "repeatCount": 2,
+      "repeatAlsoIn": [
+        {
+          "qnum": 93,
+          "nbme": 28,
+          "blockQnum": 20,
+          "era": "new"
+        }
+      ]
     },
     {
       "id": "i310",
@@ -5145,7 +6108,18 @@
       "height": 352,
       "headline": "Cholesterol Emboli",
       "notes": [],
-      "rawText": "Cholesterol Emboli"
+      "rawText": "Cholesterol Emboli",
+      "repeatGroup": "rep-07",
+      "repeatLabel": "Cholesterol Emboli (Foot)",
+      "repeatCount": 2,
+      "repeatAlsoIn": [
+        {
+          "qnum": 21,
+          "nbme": 25,
+          "blockQnum": 21,
+          "era": "new"
+        }
+      ]
     },
     {
       "id": "i313",
@@ -5178,7 +6152,18 @@
       "height": 646,
       "headline": "Mass of meningeal origin",
       "notes": [],
-      "rawText": "Mass of meningeal\norigin"
+      "rawText": "Mass of meningeal\norigin",
+      "repeatGroup": "rep-32",
+      "repeatLabel": "Meningioma (Brain)",
+      "repeatCount": 2,
+      "repeatAlsoIn": [
+        {
+          "qnum": 133,
+          "nbme": 30,
+          "blockQnum": 3,
+          "era": "new"
+        }
+      ]
     },
     {
       "id": "i315",
@@ -5211,7 +6196,48 @@
         "Ok what is it now??",
         "Ok I guess now it is urothelial cancer. Thank you, biopsy, I love you so much."
       ],
-      "rawText": "AGAIN ????\nOk what is it now??\nOk I guess now it is\nurothelial cancer. Thank\nyou, biopsy, I love you\nso much."
+      "rawText": "AGAIN ????\nOk what is it now??\nOk I guess now it is\nurothelial cancer. Thank\nyou, biopsy, I love you\nso much.",
+      "repeatGroup": "rep-01",
+      "repeatLabel": "Bisected Kidney + Ureter",
+      "repeatCount": 7,
+      "repeatAlsoIn": [
+        {
+          "qnum": 22,
+          "nbme": 25,
+          "blockQnum": 22,
+          "era": "new"
+        },
+        {
+          "qnum": 63,
+          "nbme": 27,
+          "blockQnum": 12,
+          "era": "new"
+        },
+        {
+          "qnum": 220,
+          "nbme": 6,
+          "blockQnum": 2,
+          "era": "classic"
+        },
+        {
+          "qnum": 294,
+          "nbme": 17,
+          "blockQnum": 5,
+          "era": "classic"
+        },
+        {
+          "qnum": 300,
+          "nbme": 18,
+          "blockQnum": 2,
+          "era": "classic"
+        },
+        {
+          "qnum": 330,
+          "nbme": 22,
+          "blockQnum": 5,
+          "era": "classic"
+        }
+      ]
     },
     {
       "id": "i317",
@@ -5256,7 +6282,18 @@
       "height": 480,
       "headline": "Chondrosarcoma",
       "notes": [],
-      "rawText": "Chondrosarcoma"
+      "rawText": "Chondrosarcoma",
+      "repeatGroup": "rep-26",
+      "repeatLabel": "Chondrosarcoma (Histo)",
+      "repeatCount": 2,
+      "repeatAlsoIn": [
+        {
+          "qnum": 33,
+          "nbme": 26,
+          "blockQnum": 7,
+          "era": "new"
+        }
+      ]
     },
     {
       "id": "i320",
@@ -5301,7 +6338,18 @@
       "height": 404,
       "headline": "Giardia Lamblia",
       "notes": [],
-      "rawText": "Giardia Lamblia"
+      "rawText": "Giardia Lamblia",
+      "repeatGroup": "rep-11",
+      "repeatLabel": "Giardia lamblia",
+      "repeatCount": 2,
+      "repeatAlsoIn": [
+        {
+          "qnum": 69,
+          "nbme": 27,
+          "blockQnum": 18,
+          "era": "new"
+        }
+      ]
     },
     {
       "id": "i323",
@@ -5346,7 +6394,18 @@
       "height": 234,
       "headline": "Trichotillomania",
       "notes": [],
-      "rawText": "Trichotillomania"
+      "rawText": "Trichotillomania",
+      "repeatGroup": "rep-27",
+      "repeatLabel": "Trichotillomania (Scalp)",
+      "repeatCount": 2,
+      "repeatAlsoIn": [
+        {
+          "qnum": 110,
+          "nbme": 29,
+          "blockQnum": 7,
+          "era": "new"
+        }
+      ]
     },
     {
       "id": "i326",
@@ -5424,7 +6483,48 @@
         "Anyway, answer this time around is interstitial inflammation.",
         "Vesicoureteric Reflux (VR) can lead to Reflux Nephropathy, which is characterized by chronic tubulointerstitial inflammation."
       ],
-      "rawText": "EXCUSE ME???\nCAN YOU STOP??\nAnyway, answer this time around is interstitial\ninflammation\nVesicouteric Reflux (VR) can lead to Reflux\nNephropathy, which is characterized by chronic\ntubulointerstitial inflammation"
+      "rawText": "EXCUSE ME???\nCAN YOU STOP??\nAnyway, answer this time around is interstitial\ninflammation\nVesicouteric Reflux (VR) can lead to Reflux\nNephropathy, which is characterized by chronic\ntubulointerstitial inflammation",
+      "repeatGroup": "rep-01",
+      "repeatLabel": "Bisected Kidney + Ureter",
+      "repeatCount": 7,
+      "repeatAlsoIn": [
+        {
+          "qnum": 22,
+          "nbme": 25,
+          "blockQnum": 22,
+          "era": "new"
+        },
+        {
+          "qnum": 63,
+          "nbme": 27,
+          "blockQnum": 12,
+          "era": "new"
+        },
+        {
+          "qnum": 220,
+          "nbme": 6,
+          "blockQnum": 2,
+          "era": "classic"
+        },
+        {
+          "qnum": 294,
+          "nbme": 17,
+          "blockQnum": 5,
+          "era": "classic"
+        },
+        {
+          "qnum": 300,
+          "nbme": 18,
+          "blockQnum": 2,
+          "era": "classic"
+        },
+        {
+          "qnum": 316,
+          "nbme": 20,
+          "blockQnum": 3,
+          "era": "classic"
+        }
+      ]
     },
     {
       "id": "i331",
@@ -5469,7 +6569,18 @@
       "height": 292,
       "headline": "Scabies",
       "notes": [],
-      "rawText": "Scabies"
+      "rawText": "Scabies",
+      "repeatGroup": "rep-05",
+      "repeatLabel": "Scabies (Hand)",
+      "repeatCount": 2,
+      "repeatAlsoIn": [
+        {
+          "qnum": 62,
+          "nbme": 27,
+          "blockQnum": 11,
+          "era": "new"
+        }
+      ]
     },
     {
       "id": "i334",
@@ -5529,7 +6640,18 @@
       "height": 390,
       "headline": "Renal angiogram showing fibromuscular dysplasia",
       "notes": [],
-      "rawText": "Renal angiogram showing\nfibromuscular dysplasia"
+      "rawText": "Renal angiogram showing\nfibromuscular dysplasia",
+      "repeatGroup": "rep-21",
+      "repeatLabel": "Fibromuscular Dysplasia (Angiogram)",
+      "repeatCount": 2,
+      "repeatAlsoIn": [
+        {
+          "qnum": 9,
+          "nbme": 25,
+          "blockQnum": 9,
+          "era": "new"
+        }
+      ]
     },
     {
       "id": "i338",
@@ -5741,5 +6863,7 @@
       "notes": [],
       "rawText": "Strongyloides infection"
     }
-  ]
+  ],
+  "repeatCount": 78,
+  "repeatGroupCount": 35
 }

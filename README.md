@@ -8,6 +8,7 @@
 
 ## Features
 - **All 351 High-Yield NBME Clinical Images** (26 NBME forms split into **New 25–30** and **Classic 1–24** decks)
+- **Repeated Images Filter (`↻ Repeats 78`)** — visually verified **35 recycled NBME images (78 cards)** sorted most-repeated first (**7× → 3× → 2×**), with spoiler-free `↻ Repeat ×N` badges and one-tap cross-form jump chips inside revealed cards
 - **Spoiler-Free Active Recall** — Tap-to-Reveal answers & notes (hidden by default; toggleable in Item Review)
 - **Crisp Responsive Clinical Viewer + Tap-to-Zoom Lightbox** with automatic next-image preloading
 - **Shuffle Mode** — test yourself across forms without knowing which NBME is next
