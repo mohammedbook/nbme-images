@@ -51,6 +51,7 @@
   const systemEraCountEl = $("systemEraCount");
   const blockTabs = $("blockTabs");
   const systemModeBar = $("systemModeBar");
+  const systemEraBar = $("systemEraBar");
   const drawerFormTitle = $("drawerFormTitle");
   const itemGrid = $("itemGrid");
   const revealModeToggle = $("revealModeToggle");
@@ -88,6 +89,7 @@
   let drawerBlock = 1;
   let drawerSystem = "renal";
   let drawerSystemMode = "split"; // "split" | "mixed" | "repeats"
+  let drawerSystemEra = "all";    // "all" | "new" | "classic"
   let drawerFilter = "all";       // "all" | "repeats" | "starred" | "missed" | "system"
   let currentRevealedId = null;
 
@@ -111,6 +113,7 @@
     activeFilter: "all",
     activeSystem: "renal",
     systemMode: "split", // "split" | "mixed" | "repeats"
+    systemEra: "all",    // "all" | "new" | "classic"
     reviewed: {},   // { [cid]: true }
     starred: {},    // { [cid]: true }
     missed: {},     // { [cid]: true }
@@ -120,6 +123,7 @@
   const VALID_COLORS = new Set(["y", "g", "b", "p"]);
   const VALID_FILTERS = new Set(["all", "repeats", "starred", "missed", "system"]);
   const VALID_SYSTEM_MODES = new Set(["split", "mixed", "repeats"]);
+  const VALID_SYSTEM_ERAS = new Set(["all", "new", "classic"]);
   const VALID_SYSTEM_IDS = new Set([
     "neuro", "renal", "micro", "gi", "derm", "pulm",
     "cardio", "heme", "msk", "repro", "endo", "genpath",
@@ -190,6 +194,7 @@
       activeFilter: "all",
       activeSystem: "renal",
       systemMode: "split",
+      systemEra: "all",
       reviewed: {},
       starred: {},
       missed: {},
@@ -213,6 +218,9 @@
     }
     if (typeof raw.systemMode === "string" && VALID_SYSTEM_MODES.has(raw.systemMode)) {
       clean.systemMode = raw.systemMode;
+    }
+    if (typeof raw.systemEra === "string" && VALID_SYSTEM_ERAS.has(raw.systemEra)) {
+      clean.systemEra = raw.systemEra;
     }
 
     clean.reviewed = sanitizeFlagMap(raw.reviewed);
@@ -295,15 +303,20 @@
       });
   }
 
-  function getSystemCards(baseList, sysId, mode) {
-    const sysCards = baseList.filter((c) => c.system === sysId);
+  function getSystemCards(baseList, sysId, mode, era = "all") {
+    let sysCards = baseList.filter((c) => c.system === sysId);
+    if (era === "new" || era === "classic") {
+      sysCards = sysCards.filter((c) => c.era === era);
+    }
     if (mode === "repeats") {
       return state.shuffle ? sysCards.filter(isRepeatCard) : getSortedRepeats(sysCards);
     }
     if (mode === "split" && !state.shuffle) {
       const reps = getSortedRepeats(sysCards);
-      const others = sysCards.filter((c) => !isRepeatCard(c));
-      return reps.concat(others);
+      const nonReps = sysCards.filter((c) => !isRepeatCard(c));
+      const newOthers = nonReps.filter((c) => c.era === "new");
+      const oldOthers = nonReps.filter((c) => c.era === "classic");
+      return reps.concat(newOthers, oldOthers);
     }
     return sysCards;
   }
@@ -311,7 +324,7 @@
   function getActiveQueue() {
     const base = getOrderedBase();
     if (state.activeFilter === "system") {
-      return getSystemCards(base, state.activeSystem, state.systemMode);
+      return getSystemCards(base, state.activeSystem, state.systemMode, state.systemEra);
     }
     if (state.activeFilter === "repeats") {
       return state.shuffle ? base.filter(isRepeatCard) : getSortedRepeats(base);
@@ -728,6 +741,12 @@
     }
     if (state.activeFilter === "system") {
       const sys = getSystem(state.activeSystem);
+      const eraLbl =
+        state.systemEra === "new"
+          ? "NEW 25\u201330"
+          : state.systemEra === "classic"
+          ? "OLD 1\u201324"
+          : "";
       const modeLbl =
         state.systemMode === "repeats"
           ? "REPEATS ONLY"
@@ -735,7 +754,7 @@
           ? "REPEATS FIRST"
           : "MIXED";
       const formShort = blk ? blk.short : `NBME ${card.nbme}`;
-      return `${(sys ? sys.short : "SYSTEM").toUpperCase()} · ${modeLbl} · ${formShort} #${card.blockQnum}`;
+      return `${(sys ? sys.short : "SYSTEM").toUpperCase()}${eraLbl ? ` · ${eraLbl}` : ""} · ${modeLbl} · ${formShort} #${card.blockQnum}`;
     }
     if (state.activeFilter === "repeats") {
       const eraText = card.era === "new" ? "NEW" : "CLASSIC";
@@ -981,6 +1000,7 @@
       drawerEra = "system";
       drawerSystem = state.activeSystem || (cur && cur.system) || "renal";
       drawerSystemMode = state.systemMode || "split";
+      drawerSystemEra = state.systemEra || "all";
       drawerFilter = "all";
     } else {
       if (cur) {
@@ -989,6 +1009,7 @@
         drawerSystem = cur.system || state.activeSystem || "renal";
       }
       drawerSystemMode = state.systemMode || "split";
+      drawerSystemEra = state.systemEra || "all";
       drawerFilter = state.activeFilter || "all";
     }
     revealModeToggle.checked = state.revealMode;
@@ -1055,6 +1076,7 @@
     eraTabs.classList.toggle("hidden", showTopFiltered);
     blockTabs.classList.toggle("hidden", showTopFiltered);
     systemModeBar?.classList.toggle("hidden", !showSystemView);
+    systemEraBar?.classList.toggle("hidden", !showSystemView);
     drawerFormTitle.classList.toggle("hidden", showTopFiltered);
     itemGrid.classList.toggle("is-filtered", showTopFiltered || showSystemView);
 
@@ -1069,13 +1091,17 @@
         }
         blockTabs.innerHTML = "";
         for (const sys of systems) {
-          const sCards = cards.filter((c) => c.system === sys.id);
+          let sCards = cards.filter((c) => c.system === sys.id);
+          if (drawerSystemEra === "new" || drawerSystemEra === "classic") {
+            sCards = sCards.filter((c) => c.era === drawerSystemEra);
+          }
           const sDone = sCards.filter((c) => state.reviewed[c.id]).length;
+          const sRepCount = sCards.filter(isRepeatCard).length;
           const isComplete = sCards.length > 0 && sDone === sCards.length;
           const tab = document.createElement("button");
           tab.type = "button";
           tab.className = `block-tab${sys.id === drawerSystem ? " active" : ""}${isComplete ? " is-complete" : ""}`;
-          const repMeta = sys.repeatCount > 0 ? ` · <span class="bt-rep">\u21bb${sys.repeatCount}</span>` : "";
+          const repMeta = sRepCount > 0 ? ` · <span class="bt-rep">\u21bb${sRepCount}</span>` : "";
           tab.innerHTML = `<span class="bt-name">${escapeHtml(sys.short)}</span><span class="bt-meta">${sDone}/${sCards.length}${repMeta}</span>`;
           tab.addEventListener("click", () => {
             drawerSystem = sys.id;
@@ -1087,12 +1113,25 @@
         systemModeBar?.querySelectorAll(".sys-mode-btn").forEach((btn) => {
           btn.classList.toggle("active", btn.dataset.sysMode === drawerSystemMode);
         });
+        systemEraBar?.querySelectorAll(".sys-era-btn").forEach((btn) => {
+          btn.classList.toggle("active", btn.dataset.sysEra === drawerSystemEra);
+        });
 
         const activeSys = getSystem(drawerSystem);
         if (activeSys) {
-          const sCards = cards.filter((c) => c.system === activeSys.id);
+          let sCards = cards.filter((c) => c.system === activeSys.id);
+          if (drawerSystemEra === "new" || drawerSystemEra === "classic") {
+            sCards = sCards.filter((c) => c.era === drawerSystemEra);
+          }
           const sDone = sCards.filter((c) => state.reviewed[c.id]).length;
-          drawerFormTitle.textContent = `${activeSys.name} · ${sDone}/${sCards.length} done · \u21bb ${activeSys.repeatCount}`;
+          const sReps = sCards.filter(isRepeatCard).length;
+          const eraSuffix =
+            drawerSystemEra === "new"
+              ? " (New 25\u201330)"
+              : drawerSystemEra === "classic"
+              ? " (Old 1\u201324)"
+              : "";
+          drawerFormTitle.textContent = `${activeSys.name}${eraSuffix} · ${sDone}/${sCards.length} done · \u21bb ${sReps}`;
         } else {
           drawerFormTitle.textContent = "";
         }
@@ -1130,80 +1169,82 @@
 
     itemGrid.innerHTML = "";
 
-    // By System view (Split / Mixed / Repeats Only)
+    // By System view (Split / Mixed / Repeats Only + All / New 25-30 / Old 1-24)
     if (showSystemView) {
-      const sysAll = cards.filter((c) => c.system === drawerSystem);
+      let sysAll = cards.filter((c) => c.system === drawerSystem);
+      if (drawerSystemEra === "new" || drawerSystemEra === "classic") {
+        sysAll = sysAll.filter((c) => c.era === drawerSystemEra);
+      }
       const sysReps = getSortedRepeats(sysAll);
-      const sysOthers = sysAll.filter((c) => !isRepeatCard(c));
+      const sysNonReps = sysAll.filter((c) => !isRepeatCard(c));
+      const sysNewOthers = sysNonReps.filter((c) => c.era === "new");
+      const sysOldOthers = sysNonReps.filter((c) => c.era === "classic");
+
+      const bindSystemCell = (cell, cardObj) => {
+        cell.addEventListener("click", () => {
+          state.activeFilter = "system";
+          state.activeSystem = drawerSystem;
+          state.systemMode = drawerSystemMode;
+          state.systemEra = drawerSystemEra;
+          navigateTo(cardObj.qnum, false);
+          closeDrawer();
+        });
+        itemGrid.appendChild(cell);
+      };
 
       if (drawerSystemMode === "repeats") {
         if (!sysReps.length) {
-          itemGrid.innerHTML = `<div class="grid-empty">No repeated images in this system. Switch to Split or Mixed to review all ${sysAll.length}.</div>`;
+          itemGrid.innerHTML = `<div class="grid-empty">No repeated images in this view. Try All Eras or Split/Mixed.</div>`;
           return;
         }
         for (const c of sysReps) {
-          const cell = renderGridCell(c, true, false);
-          cell.addEventListener("click", () => {
-            state.activeFilter = "system";
-            state.activeSystem = drawerSystem;
-            state.systemMode = "repeats";
-            navigateTo(c.qnum, false);
-            closeDrawer();
-          });
-          itemGrid.appendChild(cell);
+          bindSystemCell(renderGridCell(c, true, false), c);
         }
         return;
       }
 
       if (drawerSystemMode === "split") {
+        if (!sysAll.length) {
+          itemGrid.innerHTML = `<div class="grid-empty">No images in this system for the selected NBME era.</div>`;
+          return;
+        }
         if (sysReps.length) {
           const repHead = document.createElement("div");
           repHead.className = "grid-group-head";
           repHead.innerHTML = `<span class="ggh-name">\u21bb Repeated</span><span class="ggh-cnt">${sysReps.length}</span>`;
           itemGrid.appendChild(repHead);
           for (const c of sysReps) {
-            const cell = renderGridCell(c, true, false);
-            cell.addEventListener("click", () => {
-              state.activeFilter = "system";
-              state.activeSystem = drawerSystem;
-              state.systemMode = "split";
-              navigateTo(c.qnum, false);
-              closeDrawer();
-            });
-            itemGrid.appendChild(cell);
+            bindSystemCell(renderGridCell(c, true, false), c);
           }
         }
-        if (sysOthers.length) {
-          const othHead = document.createElement("div");
-          othHead.className = "grid-group-head is-other";
-          othHead.innerHTML = `<span class="ggh-name">Other Images</span><span class="ggh-cnt">${sysOthers.length}</span>`;
-          itemGrid.appendChild(othHead);
-          for (const c of sysOthers) {
-            const cell = renderGridCell(c, true, false);
-            cell.addEventListener("click", () => {
-              state.activeFilter = "system";
-              state.activeSystem = drawerSystem;
-              state.systemMode = "split";
-              navigateTo(c.qnum, false);
-              closeDrawer();
-            });
-            itemGrid.appendChild(cell);
+        if (sysNewOthers.length) {
+          const newHead = document.createElement("div");
+          newHead.className = "grid-group-head is-new";
+          newHead.innerHTML = `<span class="ggh-name">New NBME 25\u201330</span><span class="ggh-cnt">${sysNewOthers.length}</span>`;
+          itemGrid.appendChild(newHead);
+          for (const c of sysNewOthers) {
+            bindSystemCell(renderGridCell(c, true, false), c);
+          }
+        }
+        if (sysOldOthers.length) {
+          const oldHead = document.createElement("div");
+          oldHead.className = "grid-group-head is-old";
+          oldHead.innerHTML = `<span class="ggh-name">Old NBME 1\u201324</span><span class="ggh-cnt">${sysOldOthers.length}</span>`;
+          itemGrid.appendChild(oldHead);
+          for (const c of sysOldOthers) {
+            bindSystemCell(renderGridCell(c, true, false), c);
           }
         }
         return;
       }
 
-      // Mixed mode (all cards together in deck order, repeats still show amber ↻ dot)
+      // Mixed mode (all matching cards together, repeats still show amber ↻ dot)
+      if (!sysAll.length) {
+        itemGrid.innerHTML = `<div class="grid-empty">No images in this system for the selected NBME era.</div>`;
+        return;
+      }
       for (const c of sysAll) {
-        const cell = renderGridCell(c, true, false);
-        cell.addEventListener("click", () => {
-          state.activeFilter = "system";
-          state.activeSystem = drawerSystem;
-          state.systemMode = "mixed";
-          navigateTo(c.qnum, false);
-          closeDrawer();
-        });
-        itemGrid.appendChild(cell);
+        bindSystemCell(renderGridCell(c, true, false), c);
       }
       return;
     }
@@ -1446,6 +1487,26 @@
       drawerSystemMode = mode;
       if (state.activeFilter === "system" && state.activeSystem === drawerSystem) {
         state.systemMode = mode;
+        const queue = getActiveQueue();
+        const cur = getCurrentCard();
+        if (queue.length && (!cur || !queue.some((c) => c.id === cur.id))) {
+          state.qnum = queue[0].qnum;
+          currentRevealedId = null;
+        }
+        saveState();
+        renderCard(false);
+      }
+      renderDrawer();
+    });
+  });
+
+  systemEraBar?.querySelectorAll(".sys-era-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const era = btn.dataset.sysEra;
+      if (!VALID_SYSTEM_ERAS.has(era)) return;
+      drawerSystemEra = era;
+      if (state.activeFilter === "system" && state.activeSystem === drawerSystem) {
+        state.systemEra = era;
         const queue = getActiveQueue();
         const cur = getCurrentCard();
         if (queue.length && (!cur || !queue.some((c) => c.id === cur.id))) {

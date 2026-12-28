@@ -807,9 +807,67 @@ mark.hl.hl-focus {
   color: #fde68a;
 }
 
+/* System Era Split Bar (All Eras / New 25-30 / Old 1-24) */
+.sys-era-bar {
+  flex: 0 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 5px;
+  padding: 4px 14px 3px;
+}
+
+.sys-era-btn {
+  height: 27px;
+  padding: 0 6px;
+  border-radius: 4px;
+  border: 1px solid #2b3649;
+  background: #151b26;
+  color: var(--text-muted);
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.sys-era-btn.active {
+  background: #1b2a47;
+  border-color: #4c6ef5;
+  color: #e6eeff;
+}
+
+.sys-era-btn[data-sys-era="new"].active {
+  background: #122d26;
+  border-color: #2fa67a;
+  color: #a7f3d0;
+}
+
+.sys-era-btn[data-sys-era="classic"].active {
+  background: #272238;
+  border-color: #7c6db3;
+  color: #ddd6fe;
+}
+
 .block-tab .bt-rep {
   color: #fbbf24;
   font-weight: 700;
+}
+
+.grid-group-head.is-new {
+  color: #6ee7b7;
+  border-bottom-color: rgba(52, 211, 153, 0.25);
+}
+
+.grid-group-head.is-new .ggh-cnt {
+  color: #a7f3d0;
+}
+
+.grid-group-head.is-old {
+  color: #c4b5fd;
+  border-bottom-color: rgba(167, 139, 250, 0.25);
+}
+
+.grid-group-head.is-old .ggh-cnt {
+  color: #ddd6fe;
 }
 
 .grid-group-head.is-other {
