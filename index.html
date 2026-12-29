@@ -13,7 +13,7 @@
   <link rel="manifest" href="manifest.json" />
   <link rel="icon" type="image/svg+xml" href="assets/icon.svg" />
   <link rel="apple-touch-icon" href="assets/icon-192.png" />
-  <link rel="stylesheet" href="styles.css?v=4" />
+  <link rel="stylesheet" href="styles.css?v=5" />
 </head>
 <body>
   <div id="app">
@@ -34,17 +34,12 @@
     <!-- Main Scrollable Reading Area -->
     <main id="content" class="content">
       <article id="cardWrap" class="card-wrap">
-        <!-- Spoiler-Free Context Meta Row + Repeat Quick-Filter -->
-        <div class="meta-row">
-          <div id="cardMeta" class="card-meta"></div>
-          <div class="meta-badges">
-            <span id="repeatFrontBadge" class="repeat-badge hidden" title="This exact image appears in multiple NBMEs"></span>
-            <button id="repeatQuickBtn" class="repeat-quick-btn hidden" type="button" aria-pressed="false" title="Filter to repeated NBME images (R)">&#8635; Repeats 78</button>
-          </div>
-        </div>
+        <!-- Spoiler-Free Context Meta Line -->
+        <div id="cardMeta" class="card-meta"></div>
 
         <!-- Dark-Framed Clinical Image Container -->
         <figure id="cardImgWrap" class="card-img-wrap">
+          <span id="repeatFrontBadge" class="img-repeat-badge hidden" title="This exact image appears in multiple NBMEs"></span>
           <div class="card-img-frame">
             <img id="cardImg" class="card-img" alt="NBME clinical image" decoding="async" />
           </div>
@@ -116,48 +111,65 @@
         <h2 class="drawer-title">Item Review</h2>
         <span id="drawerProgress" class="drawer-sub">0/351 done &middot; 0 &#9733; &middot; 0 missed</span>
       </div>
-      <button id="drawerClose" class="icon-close" type="button" aria-label="Close">&times;</button>
+      <div class="drawer-head-actions">
+        <button id="backupToggleBtn" class="icon-gear" type="button" aria-expanded="false" aria-label="Backup options" title="Export / Import Backup">&#9881;</button>
+        <button id="drawerClose" class="icon-close" type="button" aria-label="Close">&times;</button>
+      </div>
     </div>
 
-    <!-- Status Filter Pills -->
+    <!-- Collapsible Backup Bar (toggled via gear icon) -->
+    <div id="backupDrawerBar" class="backup-drawer-bar hidden">
+      <button id="exportBtn" class="ghost-btn" type="button">Export Backup</button>
+      <button id="importBtn" class="ghost-btn" type="button">Import Backup</button>
+      <input id="importFile" type="file" accept="application/json" class="hidden" />
+    </div>
+
+    <!-- Single-Row Compact Status Filter Bar -->
     <div id="drawerFilters" class="drawer-filters" role="tablist">
-      <button class="filter-pill active" type="button" data-filter="all">All <span id="allCount">351</span></button>
-      <button class="filter-pill filter-pill-repeat" type="button" data-filter="repeats">&#8635; Repeats <span id="repeatCount">78</span></button>
-      <button class="filter-pill" type="button" data-filter="starred">&#9733; Starred <span id="starCount">0</span></button>
-      <button class="filter-pill" type="button" data-filter="missed">&times; Missed <span id="missedCount">0</span></button>
+      <button class="filter-pill active" type="button" data-filter="all">All</button>
+      <button class="filter-pill filter-pill-repeat" type="button" data-filter="repeats">&#8635; <span id="repeatCount">78</span></button>
+      <button class="filter-pill" type="button" data-filter="starred">&#9733; <span id="starCount">0</span></button>
+      <button class="filter-pill" type="button" data-filter="missed">&times; <span id="missedCount">0</span></button>
     </div>
 
-    <!-- Era / Deck Switcher Tabs -->
-    <div id="eraTabs" class="era-tabs" role="tablist">
-      <button class="era-tab active" type="button" data-era="new">New 25&ndash;30 <span id="newEraCount" class="era-count">(155)</span></button>
-      <button class="era-tab" type="button" data-era="classic">Classic 1&ndash;24 <span id="classicEraCount" class="era-count">(196)</span></button>
-      <button class="era-tab" type="button" data-era="system">By System <span id="systemEraCount" class="era-count">(12)</span></button>
+    <!-- Clean 2-Tab View Switcher (By Form | By System) -->
+    <div id="viewTabs" class="view-tabs" role="tablist">
+      <button class="view-tab active" type="button" data-view="form">By Form</button>
+      <button class="view-tab" type="button" data-view="system">By System</button>
     </div>
 
-    <!-- NBME Form Tabs Grid (or 12 System Tiles) -->
-    <div id="blockTabs" class="block-tabs" role="tablist"></div>
+    <!-- Collapsible Form / System Picker Trigger -->
+    <button id="pickerToggleBtn" class="picker-toggle" type="button" aria-expanded="false">
+      <span id="pickerToggleTitle" class="picker-toggle-title">NBME 25 &middot; New 25&ndash;30</span>
+      <span class="picker-toggle-right">
+        <span id="pickerToggleMeta" class="picker-toggle-meta">0/26</span>
+        <span id="pickerCaret" class="picker-caret" aria-hidden="true">&#9662;</span>
+      </span>
+    </button>
 
-    <!-- System Repeat Mode Toggle (shown only in By System view) -->
-    <div id="systemModeBar" class="sys-mode-bar hidden" role="group" aria-label="Repeat display mode">
-      <button class="sys-mode-btn active" type="button" data-sys-mode="split">Split</button>
-      <button class="sys-mode-btn" type="button" data-sys-mode="mixed">Mixed</button>
-      <button class="sys-mode-btn" type="button" data-sys-mode="repeats">&#8635; Repeats Only</button>
+    <!-- Collapsible Form / System Tile Picker Panel -->
+    <div id="pickerPanel" class="picker-panel hidden">
+      <div id="blockTabs" class="block-tabs" role="tablist"></div>
     </div>
 
-    <!-- System Era Split Toggle (shown only in By System view) -->
-    <div id="systemEraBar" class="sys-era-bar hidden" role="group" aria-label="NBME era filter">
-      <button class="sys-era-btn active" type="button" data-sys-era="all">All Eras</button>
-      <button class="sys-era-btn" type="button" data-sys-era="new">New 25&ndash;30</button>
-      <button class="sys-era-btn" type="button" data-sys-era="classic">Old 1&ndash;24</button>
+    <!-- Single-Row System Toolbar (Split|Mix|↻ + All|New|Old) -->
+    <div id="sysToolbar" class="sys-toolbar hidden">
+      <div id="systemModeBar" class="seg-group" role="group" aria-label="Repeat layout">
+        <button class="seg-btn active" type="button" data-sys-mode="split">Split</button>
+        <button class="seg-btn" type="button" data-sys-mode="mixed">Mix</button>
+        <button class="seg-btn seg-btn-rep" type="button" data-sys-mode="repeats" title="Repeats only">&#8635;</button>
+      </div>
+      <div id="systemEraBar" class="seg-group" role="group" aria-label="NBME era">
+        <button class="seg-btn active" type="button" data-sys-era="all">All</button>
+        <button class="seg-btn seg-btn-new" type="button" data-sys-era="new">New</button>
+        <button class="seg-btn seg-btn-old" type="button" data-sys-era="classic">Old</button>
+      </div>
     </div>
-
-    <!-- Selected Form Title -->
-    <div id="drawerFormTitle" class="drawer-form-title"></div>
 
     <!-- Item Number Grid -->
     <div id="itemGrid" class="item-grid"></div>
 
-    <!-- Lean Controls Footer -->
+    <!-- Minimal Controls Footer -->
     <div class="drawer-footer">
       <label class="mode-toggle">
         <input id="revealModeToggle" type="checkbox" checked />
@@ -170,12 +182,6 @@
           <span>Shuffle order (hide form until revealed)</span>
         </label>
         <button id="reshuffleBtn" class="reshuffle-btn hidden" type="button">Reshuffle</button>
-      </div>
-
-      <div class="backup-row">
-        <button id="exportBtn" class="ghost-btn" type="button">Export Backup</button>
-        <button id="importBtn" class="ghost-btn" type="button">Import Backup</button>
-        <input id="importFile" type="file" accept="application/json" class="hidden" />
       </div>
     </div>
   </aside>
@@ -212,7 +218,7 @@
   <!-- Subtle Toast -->
   <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
 
-  <script src="boot.js?v=4"></script>
-  <script src="app.js?v=4"></script>
+  <script src="boot.js?v=5"></script>
+  <script src="app.js?v=5"></script>
 </body>
 </html>

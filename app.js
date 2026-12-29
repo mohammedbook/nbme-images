@@ -11,7 +11,6 @@
   const cardWrap = $("cardWrap");
   const cardMeta = $("cardMeta");
   const repeatFrontBadge = $("repeatFrontBadge");
-  const repeatQuickBtn = $("repeatQuickBtn");
   const cardImgWrap = $("cardImgWrap");
   const cardImg = $("cardImg");
   const revealWrap = $("revealWrap");
@@ -39,20 +38,22 @@
   const drawerBackdrop = $("drawerBackdrop");
   const drawer = $("drawer");
   const drawerClose = $("drawerClose");
+  const backupToggleBtn = $("backupToggleBtn");
+  const backupDrawerBar = $("backupDrawerBar");
   const drawerProgress = $("drawerProgress");
   const drawerFilters = $("drawerFilters");
-  const allCountEl = $("allCount");
   const repeatCountEl = $("repeatCount");
   const starCountEl = $("starCount");
   const missedCountEl = $("missedCount");
-  const eraTabs = $("eraTabs");
-  const newEraCountEl = $("newEraCount");
-  const classicEraCountEl = $("classicEraCount");
-  const systemEraCountEl = $("systemEraCount");
+  const viewTabs = $("viewTabs");
+  const pickerToggleBtn = $("pickerToggleBtn");
+  const pickerToggleTitle = $("pickerToggleTitle");
+  const pickerToggleMeta = $("pickerToggleMeta");
+  const pickerPanel = $("pickerPanel");
   const blockTabs = $("blockTabs");
+  const sysToolbar = $("sysToolbar");
   const systemModeBar = $("systemModeBar");
   const systemEraBar = $("systemEraBar");
-  const drawerFormTitle = $("drawerFormTitle");
   const itemGrid = $("itemGrid");
   const revealModeToggle = $("revealModeToggle");
   const shuffleModeToggle = $("shuffleModeToggle");
@@ -85,7 +86,9 @@
   let labsData = [];
   let activeLabTab = "serum";
 
-  let drawerEra = "new";         // "new" | "classic" | "system"
+  let drawerView = "form";        // "form" | "system"
+  let drawerPickerOpen = false;
+  let drawerBackupOpen = false;
   let drawerBlock = 1;
   let drawerSystem = "renal";
   let drawerSystemMode = "split"; // "split" | "mixed" | "repeats"
@@ -811,23 +814,15 @@
       counterText.textContent = blindShuffle ? "Shuffled" : `N${card.nbme} #${card.blockQnum}`;
     }
 
-    // Spoiler-free meta line & repeat badge + quick filter button
+    // Spoiler-free meta line & corner repeat badge on image frame
     cardMeta.textContent = formatCardMeta(card, blk, nav, blindShuffle);
     if (repeatFrontBadge) {
       if (isRepeatCard(card)) {
-        repeatFrontBadge.textContent = `\u21bb Repeat \u00d7${card.repeatCount}`;
+        repeatFrontBadge.textContent = `\u21bb ${card.repeatCount}\u00d7`;
         repeatFrontBadge.classList.remove("hidden");
       } else {
         repeatFrontBadge.classList.add("hidden");
       }
-    }
-    if (repeatQuickBtn) {
-      const hasRepeats = repeatTotalCount > 0;
-      repeatQuickBtn.classList.toggle("hidden", !hasRepeats);
-      const isRepFilter = state.activeFilter === "repeats";
-      repeatQuickBtn.classList.toggle("is-active", isRepFilter);
-      repeatQuickBtn.setAttribute("aria-pressed", String(isRepFilter));
-      repeatQuickBtn.textContent = isRepFilter ? "\u21bb Repeats ON \u00d7" : `\u21bb Repeats ${repeatTotalCount}`;
     }
     cardMeta.textContent = formatCardMeta(card, blk, nav, blindShuffle);
 
@@ -993,18 +988,20 @@
     renderCard(true);
   }
 
-  // ---------- Drawer (Item Review & Era / System Picker) ----------
+  // ---------- Drawer (Item Review & Collapsible Form / System Picker) ----------
   function openDrawer() {
     const cur = getCurrentCard();
+    drawerPickerOpen = false;
+    drawerBackupOpen = false;
     if (state.activeFilter === "system") {
-      drawerEra = "system";
+      drawerView = "system";
       drawerSystem = state.activeSystem || (cur && cur.system) || "renal";
       drawerSystemMode = state.systemMode || "split";
       drawerSystemEra = state.systemEra || "all";
       drawerFilter = "all";
     } else {
+      drawerView = "form";
       if (cur) {
-        drawerEra = cur.era || "new";
         drawerBlock = cur.block || 1;
         drawerSystem = cur.system || state.activeSystem || "renal";
       }
@@ -1059,64 +1056,40 @@
     const totalStarred = Object.values(state.starred).filter(Boolean).length;
     const totalMissed = Object.values(state.missed).filter(Boolean).length;
     drawerProgress.textContent = `${totalDone}/${cards.length} done · ${totalStarred} \u2605 · ${totalMissed} missed`;
-    if (allCountEl) allCountEl.textContent = String(cards.length);
     if (repeatCountEl) repeatCountEl.textContent = String(repeatTotalCount);
     starCountEl.textContent = String(totalStarred);
     missedCountEl.textContent = String(totalMissed);
-    newEraCountEl.textContent = `(${newCount})`;
-    classicEraCountEl.textContent = `(${classicCount})`;
-    if (systemEraCountEl) systemEraCountEl.textContent = `(${systems.length})`;
+
+    if (backupDrawerBar && backupToggleBtn) {
+      backupDrawerBar.classList.toggle("hidden", !drawerBackupOpen);
+      backupToggleBtn.classList.toggle("active", drawerBackupOpen);
+      backupToggleBtn.setAttribute("aria-expanded", String(drawerBackupOpen));
+    }
 
     drawerFilters.querySelectorAll(".filter-pill").forEach((pill) => {
       pill.classList.toggle("active", pill.dataset.filter === drawerFilter);
     });
 
     const showTopFiltered = drawerFilter !== "all";
-    const showSystemView = !showTopFiltered && drawerEra === "system";
-    eraTabs.classList.toggle("hidden", showTopFiltered);
-    blockTabs.classList.toggle("hidden", showTopFiltered);
-    systemModeBar?.classList.toggle("hidden", !showSystemView);
-    systemEraBar?.classList.toggle("hidden", !showSystemView);
-    drawerFormTitle.classList.toggle("hidden", showTopFiltered);
+    const showSystemView = !showTopFiltered && drawerView === "system";
+
+    viewTabs?.classList.toggle("hidden", showTopFiltered);
+    pickerToggleBtn?.classList.toggle("hidden", showTopFiltered);
+    pickerPanel?.classList.toggle("hidden", showTopFiltered || !drawerPickerOpen);
+    sysToolbar?.classList.toggle("hidden", !showSystemView);
     itemGrid.classList.toggle("is-filtered", showTopFiltered || showSystemView);
 
     if (!showTopFiltered) {
-      eraTabs.querySelectorAll(".era-tab").forEach((tab) => {
-        tab.classList.toggle("active", tab.dataset.era === drawerEra);
+      viewTabs?.querySelectorAll(".view-tab").forEach((tab) => {
+        tab.classList.toggle("active", tab.dataset.view === drawerView);
       });
+      pickerToggleBtn?.classList.toggle("is-open", drawerPickerOpen);
+      pickerToggleBtn?.setAttribute("aria-expanded", String(drawerPickerOpen));
 
       if (showSystemView) {
         if (!systems.some((s) => s.id === drawerSystem) && systems.length) {
           drawerSystem = systems[0].id;
         }
-        blockTabs.innerHTML = "";
-        for (const sys of systems) {
-          let sCards = cards.filter((c) => c.system === sys.id);
-          if (drawerSystemEra === "new" || drawerSystemEra === "classic") {
-            sCards = sCards.filter((c) => c.era === drawerSystemEra);
-          }
-          const sDone = sCards.filter((c) => state.reviewed[c.id]).length;
-          const sRepCount = sCards.filter(isRepeatCard).length;
-          const isComplete = sCards.length > 0 && sDone === sCards.length;
-          const tab = document.createElement("button");
-          tab.type = "button";
-          tab.className = `block-tab${sys.id === drawerSystem ? " active" : ""}${isComplete ? " is-complete" : ""}`;
-          const repMeta = sRepCount > 0 ? ` · <span class="bt-rep">\u21bb${sRepCount}</span>` : "";
-          tab.innerHTML = `<span class="bt-name">${escapeHtml(sys.short)}</span><span class="bt-meta">${sDone}/${sCards.length}${repMeta}</span>`;
-          tab.addEventListener("click", () => {
-            drawerSystem = sys.id;
-            renderDrawer();
-          });
-          blockTabs.appendChild(tab);
-        }
-
-        systemModeBar?.querySelectorAll(".sys-mode-btn").forEach((btn) => {
-          btn.classList.toggle("active", btn.dataset.sysMode === drawerSystemMode);
-        });
-        systemEraBar?.querySelectorAll(".sys-era-btn").forEach((btn) => {
-          btn.classList.toggle("active", btn.dataset.sysEra === drawerSystemEra);
-        });
-
         const activeSys = getSystem(drawerSystem);
         if (activeSys) {
           let sCards = cards.filter((c) => c.system === activeSys.id);
@@ -1125,44 +1098,78 @@
           }
           const sDone = sCards.filter((c) => state.reviewed[c.id]).length;
           const sReps = sCards.filter(isRepeatCard).length;
-          const eraSuffix =
-            drawerSystemEra === "new"
-              ? " (New 25\u201330)"
-              : drawerSystemEra === "classic"
-              ? " (Old 1\u201324)"
-              : "";
-          drawerFormTitle.textContent = `${activeSys.name}${eraSuffix} · ${sDone}/${sCards.length} done · \u21bb ${sReps}`;
-        } else {
-          drawerFormTitle.textContent = "";
+          pickerToggleTitle.textContent = activeSys.name;
+          pickerToggleMeta.innerHTML = `${sDone}/${sCards.length}${sReps > 0 ? ` · <span class="bt-rep">\u21bb${sReps}</span>` : ""}`;
         }
+
+        if (drawerPickerOpen) {
+          blockTabs.innerHTML = "";
+          for (const sys of systems) {
+            let sCards = cards.filter((c) => c.system === sys.id);
+            if (drawerSystemEra === "new" || drawerSystemEra === "classic") {
+              sCards = sCards.filter((c) => c.era === drawerSystemEra);
+            }
+            const sDone = sCards.filter((c) => state.reviewed[c.id]).length;
+            const sRepCount = sCards.filter(isRepeatCard).length;
+            const isComplete = sCards.length > 0 && sDone === sCards.length;
+            const tab = document.createElement("button");
+            tab.type = "button";
+            tab.className = `block-tab${sys.id === drawerSystem ? " active" : ""}${isComplete ? " is-complete" : ""}`;
+            const repMeta = sRepCount > 0 ? ` · <span class="bt-rep">\u21bb${sRepCount}</span>` : "";
+            tab.innerHTML = `<span class="bt-name">${escapeHtml(sys.short)}</span><span class="bt-meta">${sDone}/${sCards.length}${repMeta}</span>`;
+            tab.addEventListener("click", () => {
+              drawerSystem = sys.id;
+              drawerPickerOpen = false;
+              renderDrawer();
+            });
+            blockTabs.appendChild(tab);
+          }
+        }
+
+        systemModeBar?.querySelectorAll(".seg-btn").forEach((btn) => {
+          btn.classList.toggle("active", btn.dataset.sysMode === drawerSystemMode);
+        });
+        systemEraBar?.querySelectorAll(".seg-btn").forEach((btn) => {
+          btn.classList.toggle("active", btn.dataset.sysEra === drawerSystemEra);
+        });
       } else {
-        const eraBlocks = blocks.filter((b) => b.era === drawerEra);
-        if (!eraBlocks.some((b) => b.id === drawerBlock) && eraBlocks.length) {
-          drawerBlock = eraBlocks[0].id;
+        if (!blocks.some((b) => b.id === drawerBlock) && blocks.length) {
+          drawerBlock = blocks[0].id;
         }
-
-        blockTabs.innerHTML = "";
-        for (const blk of eraBlocks) {
-          const bCards = cards.filter((c) => c.block === blk.id);
-          const bDone = bCards.filter((c) => state.reviewed[c.id]).length;
-          const isComplete = bCards.length > 0 && bDone === bCards.length;
-          const tab = document.createElement("button");
-          tab.type = "button";
-          tab.className = `block-tab${blk.id === drawerBlock ? " active" : ""}${isComplete ? " is-complete" : ""}`;
-          tab.innerHTML = `<span class="bt-name">${escapeHtml(blk.short)}</span><span class="bt-meta">${bDone}/${bCards.length}</span>`;
-          tab.addEventListener("click", () => {
-            drawerBlock = blk.id;
-            renderDrawer();
-          });
-          blockTabs.appendChild(tab);
-        }
-
         const activeBlk = getBlock(drawerBlock);
         if (activeBlk) {
           const activeDone = cards.filter((c) => c.block === activeBlk.id && state.reviewed[c.id]).length;
-          drawerFormTitle.textContent = `${activeBlk.name} · ${activeDone}/${activeBlk.count} done`;
-        } else {
-          drawerFormTitle.textContent = "";
+          pickerToggleTitle.textContent = activeBlk.name;
+          pickerToggleMeta.textContent = `${activeDone}/${activeBlk.count}`;
+        }
+
+        if (drawerPickerOpen) {
+          blockTabs.innerHTML = "";
+          const groups = [
+            { label: `New NBME 25\u201330 (${newCount})`, items: blocks.filter((b) => b.era === "new") },
+            { label: `Old NBME 1\u201324 (${classicCount})`, items: blocks.filter((b) => b.era === "classic") },
+          ];
+          for (const grp of groups) {
+            const h = document.createElement("div");
+            h.className = "picker-subhead";
+            h.textContent = grp.label;
+            blockTabs.appendChild(h);
+            for (const blk of grp.items) {
+              const bCards = cards.filter((c) => c.block === blk.id);
+              const bDone = bCards.filter((c) => state.reviewed[c.id]).length;
+              const isComplete = bCards.length > 0 && bDone === bCards.length;
+              const tab = document.createElement("button");
+              tab.type = "button";
+              tab.className = `block-tab${blk.id === drawerBlock ? " active" : ""}${isComplete ? " is-complete" : ""}`;
+              tab.innerHTML = `<span class="bt-name">${escapeHtml(blk.short)}</span><span class="bt-meta">${bDone}/${bCards.length}</span>`;
+              tab.addEventListener("click", () => {
+                drawerBlock = blk.id;
+                drawerPickerOpen = false;
+                renderDrawer();
+              });
+              blockTabs.appendChild(tab);
+            }
+          }
         }
       }
     }
@@ -1454,33 +1461,42 @@
   drawerClose?.addEventListener("click", closeDrawer);
   drawerBackdrop?.addEventListener("click", closeDrawer);
 
+  backupToggleBtn?.addEventListener("click", () => {
+    drawerBackupOpen = !drawerBackupOpen;
+    renderDrawer();
+  });
+
   drawerFilters?.querySelectorAll(".filter-pill").forEach((pill) => {
     pill.addEventListener("click", () => {
       drawerFilter = pill.dataset.filter || "all";
+      drawerPickerOpen = false;
       renderDrawer();
     });
   });
 
-  eraTabs?.querySelectorAll(".era-tab").forEach((tab) => {
+  viewTabs?.querySelectorAll(".view-tab").forEach((tab) => {
     tab.addEventListener("click", () => {
-      const era = tab.dataset.era;
-      if (era !== "new" && era !== "classic" && era !== "system") return;
-      if (drawerEra === era) return;
-      drawerEra = era;
+      const v = tab.dataset.view === "system" ? "system" : "form";
+      if (drawerView === v) return;
+      drawerView = v;
       const cur = getCurrentCard();
-      if (era === "system") {
+      if (v === "system") {
         drawerSystem = state.activeSystem || (cur && cur.system) || "renal";
-      } else if (cur && cur.era === era) {
-        drawerBlock = cur.block;
+        drawerPickerOpen = true;
       } else {
-        const firstBlk = blocks.find((b) => b.era === era);
-        if (firstBlk) drawerBlock = firstBlk.id;
+        if (cur) drawerBlock = cur.block;
+        drawerPickerOpen = false;
       }
       renderDrawer();
     });
   });
 
-  systemModeBar?.querySelectorAll(".sys-mode-btn").forEach((btn) => {
+  pickerToggleBtn?.addEventListener("click", () => {
+    drawerPickerOpen = !drawerPickerOpen;
+    renderDrawer();
+  });
+
+  systemModeBar?.querySelectorAll(".seg-btn").forEach((btn) => {
     btn.addEventListener("click", () => {
       const mode = btn.dataset.sysMode;
       if (!VALID_SYSTEM_MODES.has(mode)) return;
@@ -1500,7 +1516,7 @@
     });
   });
 
-  systemEraBar?.querySelectorAll(".sys-era-btn").forEach((btn) => {
+  systemEraBar?.querySelectorAll(".seg-btn").forEach((btn) => {
     btn.addEventListener("click", () => {
       const era = btn.dataset.sysEra;
       if (!VALID_SYSTEM_ERAS.has(era)) return;
@@ -1524,8 +1540,6 @@
     const src = cardImg.getAttribute("src");
     if (src) openLightbox(src, cardImg.alt);
   });
-
-  repeatQuickBtn?.addEventListener("click", toggleRepeatsFilter);
 
   revealBtn?.addEventListener("click", revealCurrentAnswer);
   hideAnsBtn?.addEventListener("click", hideCurrentAnswer);

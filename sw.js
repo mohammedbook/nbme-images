@@ -1,10 +1,10 @@
-const CACHE_NAME = "nbme-images-v4";
+const CACHE_NAME = "nbme-images-v5";
 const CORE_ASSETS = [
   "./",
   "./index.html",
-  "./styles.css?v=4",
-  "./boot.js?v=4",
-  "./app.js?v=4",
+  "./styles.css?v=5",
+  "./boot.js?v=5",
+  "./app.js?v=5",
   "./manifest.json",
   "./data/cards.json",
   "./data/labs.json",
